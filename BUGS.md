@@ -108,3 +108,9 @@ Registro de bugs resueltos. Una entrada por bug, completada en Fase 6 del protoc
 
 ## Backlog menor (QA v3, 2026-11-25)
 - Plural "1 ejercicios"/"1 exercises" en la pantalla final; /en/login redirige a /es/dashboard; etiqueta "Tema" sin traducir en /en/settings; etiqueta S{n} de las tarjetas de reps sin i18n; refactor de session-runner.tsx (914 L, ~7 bloques saveSnapshot repetidos).
+
+## Backlog menor (audit pre-push 2026-11-25)
+- [medio] lib/session/runner-persistence.ts:67-69 clearWithPrefix sin try/catch (storage bloqueado lanza al cerrar sesion).
+- [medio, a11y] aria-live=polite en contadores que cambian cada segundo (NotchGauge, RestScreen, ReadyScreen): anuncia la cuenta atras continuamente; usar role=timer/aria-live=off.
+- [bajo] useRunnerAdvance: setState never + cast; renombrar a makeRunnerAdvance (no usa hooks); restore.ts:101 duration_seconds ?? 0 en lado 2; restore.ts:145 onEnd del ultimo descanso; saveAvatarUrl acepta cualquier sufijo bajo el prefijo propio.
+- [bajo, estetico] en /en la serie '· Set 2 of 3' queda con el punto al inicio de la linea al bajar de renglon.
