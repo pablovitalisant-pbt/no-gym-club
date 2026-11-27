@@ -94,6 +94,6 @@ Las de `PBRAVOT-DISENO.md` sección 5, más:
 
 ## Plan de aplicación
 
-- **D1 (sin cambio visual):** mover a tokens los colores en duro (11 literales y ~32 clases de la paleta por defecto de Tailwind). Criterio: `verificar.ps1` con `diseno=OK`.
+- **D1 (sin cambio visual):** mover a tokens los colores en duro: 57 usos de la paleta por defecto de Tailwind en 19 archivos de UI y 6 literales hex de metadatos (centralizados en `lib/theme.ts`, único lugar permitido). Se parte en D1a (tokens, metadatos y test) y D1b (los 19 archivos). Los 8 tokens nuevos (`positive`, `negative`, `negative-soft`, `caution`, `info`, `cardio`, `finisher`, `scrim`) son transitorios: equivalen al color actual y se consolidan con `success`/`error`/`primary` al corregir cada pantalla. Criterio: `verificar.ps1` con `diseno=OK`.
 - **D2 (visible, global):** poner los valores destino de la tabla en `globals.css`, radio único y escala tipográfica. Revisión visual del Director en móvil y escritorio, ambos temas.
 - **Luego:** una pantalla por ciclo pBravoT (Fase A con Contrato de UI) en el orden del mapa.

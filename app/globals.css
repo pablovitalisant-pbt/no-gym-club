@@ -32,6 +32,15 @@
     --c-on-error: 255 255 255;
     --c-on-error-container: 255 218 214;
     --c-success: 74 222 128;
+    /* Transitorios (D1): equivalen a la paleta por defecto de Tailwind que usaban las pantallas; se consolidan con success/error/primary al corregir cada pantalla (DESIGN.md) */
+    --c-positive: 34 197 94;
+    --c-negative: 239 68 68;
+    --c-negative-soft: 248 113 113;
+    --c-caution: 234 179 8;
+    --c-info: 59 130 246;
+    --c-cardio: 168 85 247;
+    --c-finisher: 249 115 22;
+    --c-scrim: 0 0 0;
     /* Reproductor v3-04: descanso a pantalla completa y controles solidos */
     --c-rest-bg: 6 38 58;
     --c-rest-fg: 240 249 255;
@@ -82,6 +91,15 @@
     --c-on-error: 255 255 255;
     --c-on-error-container: 127 29 29;
     --c-success: 22 163 74;
+    /* Transitorios (D1): equivalen a la paleta por defecto de Tailwind que usaban las pantallas; se consolidan con success/error/primary al corregir cada pantalla (DESIGN.md) */
+    --c-positive: 34 197 94;
+    --c-negative: 239 68 68;
+    --c-negative-soft: 248 113 113;
+    --c-caution: 234 179 8;
+    --c-info: 59 130 246;
+    --c-cardio: 168 85 247;
+    --c-finisher: 249 115 22;
+    --c-scrim: 0 0 0;
     /* Reproductor v3-04: descanso a pantalla completa y controles solidos */
     --c-rest-bg: 204 231 255;
     --c-rest-fg: 8 30 45;
