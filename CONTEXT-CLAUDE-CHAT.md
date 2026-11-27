@@ -10,7 +10,7 @@ App de calistenia ("La calle es mi gimnasio"), bilingüe ES/EN, multi-tenant. **
 
 Next.js 14 App Router + TS + Tailwind · Supabase (Auth, Postgres+RLS, Storage, pgvector) · DeepSeek `deepseek-flash` (thinking activo, maxTokens 8192, ver Bug #4) · Embeddings NVIDIA NIM `nv-embedqa-e5-v5` (1024d) · next-intl · Vercel.
 
-Diseño: fondo #0a0a0a, superficies #111/#1a1a1a, acento #e8570a, texto #f5f5f5/#888, borde #2a2a2a, Inter, lucide-react.
+Diseño: dirección C "Marcador" aprobada por Pablo 2026-11-27; tokens, mapa de pantallas y reglas en DESIGN.md (manda). Los valores anteriores (fondo #0a0a0a, acento #e8570a) rigen hasta aplicar el slice D2. Inter, lucide-react.
 
 ## Operación (Modo PowerShell)
 
@@ -51,3 +51,8 @@ Diseño: fondo #0a0a0a, superficies #111/#1a1a1a, acento #e8570a, texto #f5f5f5/
 ## Estado 2026-11-25 00:xx UTC (21:xx Chile)
 - Release v3 del motor de sesion publicado (push a main): pantalla de descanso propia, reps serie a serie, modo Auto/Manual, controles legibles, resumen con tarjetas de reps, RPE grande, pantalla final "Sesion guardada" y reanudacion (flag session_done_screen=true). Audit v3 corregido. Contador ponytail: 0.
 - Pendientes: refactor session-runner.tsx (914 L); BUGS.md #13; humoProd en qa-entorno.json; Fase E sin simulacion de red (QA-02 offline); 4 archivos untracked ajenos (scripts/import-exercisedb-bodyweight.ts, scripts/seed-corpus-json.ts, supabase/corpus.json, supabase/seed-corpus-embeddings-clean.sql). Programador en horario caro de DeepSeek: sonnet (deep.ps1 -Programador sonnet).
+
+## Estado 2026-11-27 20:50 Chile (etapa de diseño, PBRAVOT-DISENO.md sección 7)
+- Diagnóstico de UI hecho (pantallas saturadas, flujo poco claro, 5 pestañas sin jerarquía). Pablo eligió la dirección C. DESIGN.md escrito.
+- Pendiente de Pablo: confirmar la reorganización a 4 pestañas (Hoy, Programa, Progreso, Comunidad; Ejercicios dentro de Programa; Reporte dentro de Progreso). Hasta entonces ningún ciclo cambia la navegación.
+- Plan: D1 (colores en duro a tokens, sin cambio visual) → D2 (aplicar valores C a globals.css) → pantallas en orden: Hoy, motor de sesión, evaluación, ejercicios, comunidad, progreso+reporte, configuración, landing y acceso.

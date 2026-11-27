@@ -108,6 +108,10 @@ Toda decision de producto, alcance del MVP, fuentes de datos y zonas de riesgo v
 
 ---
 
+## Diseno de UI
+
+Toda UI se disena y corrige segun `DESIGN.md` (direccion C aprobada 2026-11-27: tokens, mapa de pantallas, reglas anti-slop). Protocolo: `~/.claude/PBRAVOT-DISENO.md`; guias: `~/.claude/diseno/INDICE.md`. Cero colores en duro (solo clases de token), sin `uppercase`, un solo radio, un CTA por pantalla. Todo Contrato de UI cita reglas de la guia.
+
 ## Debugging
 
 Protocolo en `~/.claude/skills/pbt-ia-debugging.md`
