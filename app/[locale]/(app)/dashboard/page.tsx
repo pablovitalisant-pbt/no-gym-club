@@ -3,7 +3,6 @@ import { getFlag } from '@/lib/flags';
 import { createClient } from '@/lib/supabase/server';
 import DashboardClient from './dashboard-client';
 import PlanDashboard, { type PlanRow } from '@/components/plan/PlanDashboard';
-import { parseDayParam } from '@/lib/plan/calendar';
 import { buildMediaIndex, type MediaIndex } from '@/lib/exercises/media-index';
 import type { PlanData } from '@/lib/types/plan';
 import type { SessionData } from '@/lib/types/session';
@@ -11,12 +10,11 @@ import { greetingText } from '@/lib/settings/greeting';
 
 export default async function DashboardPage({
   params: { locale },
-  searchParams,
 }: {
   params: { locale: string };
-  searchParams?: { day?: string };
 }) {
   const t = await getTranslations({ locale, namespace: 'dashboard' });
+  const th = await getTranslations({ locale, namespace: 'home' });
   const showDashboard = getFlag('dashboard');
 
   if (!showDashboard) {
@@ -110,17 +108,23 @@ export default async function DashboardPage({
   }
 
   const greeting = greetingText(t.raw('greeting'), displayName);
+  const today = new Intl.DateTimeFormat(locale, {
+    weekday: 'long',
+    day: 'numeric',
+    month: 'long',
+  }).format(new Date());
 
   return (
-    <div>
+    <div className="mx-auto max-w-[1020px]">
       {greeting && (
-        <p className="font-label-bold text-label-bold text-primary uppercase mb-xs">
+        <p className="font-label-bold text-label-bold text-primary mb-xs">
           {greeting}
         </p>
       )}
-      <h1 className="text-2xl font-bold text-text-primary mb-6">
-        Dashboard
+      <h1 className="text-2xl font-bold text-text-primary">
+        {th('title')}
       </h1>
+      <p className="mb-6 mt-xs text-label-sm text-text-muted">{today}</p>
 
       {showPlanV2 ? (
         <PlanDashboard
@@ -128,9 +132,7 @@ export default async function DashboardPage({
           plan={planRow}
           hasAssessment={hasAssessment}
           assessmentHref={parqCleared ? '/assessment/test' : '/assessment'}
-          initialDay={parseDayParam(searchParams?.day)}
           startEnabled={getFlag('plan_session_runner')}
-          todayCardEnabled={getFlag('plan_today_card')}
           generatingMessagesEnabled={getFlag('plan_generating_messages')}
           mediaIndex={mediaIndex}
         />

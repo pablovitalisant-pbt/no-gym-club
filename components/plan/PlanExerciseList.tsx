@@ -8,7 +8,7 @@ import { displayExerciseName } from '@/lib/exercises/display-name';
 import { sectionExercises, sectionMinutes, SESSION_SECTIONS } from '@/lib/plan/session-summary';
 import type { SessionData, SessionExercise } from '@/lib/types/session';
 
-function exerciseAmount(ex: SessionExercise): string {
+export function exerciseAmount(ex: SessionExercise): string {
   if (ex.sets != null && ex.reps) return `${ex.sets} × ${ex.reps}`;
   if (ex.sets != null && ex.duration_seconds != null) return `${ex.sets} × ${ex.duration_seconds}s`;
   if (ex.reps) return ex.reps;

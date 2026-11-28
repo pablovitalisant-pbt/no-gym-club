@@ -6,6 +6,10 @@ import type { PlanDayView } from '../lib/plan/day-view';
 import type { SessionData } from '../lib/types/session';
 
 const DICT: Record<string, string> = {
+  planSummary: 'Ver el plan de hoy · {count} ejercicios',
+  weekCta: 'Ver la semana',
+  progressCta: 'Ver progreso',
+  doneBody: 'Tu sesión de hoy ya está registrada.',
   weekDay: 'Semana {week} · Día {day}',
   previousDay: 'Día anterior',
   nextDay: 'Día siguiente',
@@ -103,10 +107,11 @@ function render(props: Partial<Parameters<typeof DayView>[0]> = {}) {
 }
 
 describe('Slice v2-15 — dashboard claro: qué hacer', () => {
-  it('el CTA primario aparece antes de la lista y dispara la sesión', () => {
+  it('el CTA primario aparece antes del plan plegado y dispara la sesión', () => {
     const html = render();
     expect(html).toContain('Empezar entrenamiento');
-    expect(html.indexOf('Empezar entrenamiento')).toBeLessThan(html.indexOf('Calentamiento'));
+    // C1b: Hoy ya no despliega la lista; el CTA va antes del <details> del plan
+    expect(html.indexOf('Empezar entrenamiento')).toBeLessThan(html.indexOf('Ver el plan de hoy'));
     const src = readFileSync(resolve(__dirname, '../components/plan/TodayCard.tsx'), 'utf-8');
     expect(src).toMatch(/onClick=\{onStart\}/);
   });
@@ -128,11 +133,11 @@ describe('Slice v2-15 — dashboard claro: qué hacer', () => {
     expect(render()).not.toContain('>push<');
   });
 
-  it('secciones plegadas por defecto con resumen N ejercicios · ~M min', () => {
+  it('plan de hoy plegado por defecto con resumen Ver el plan de hoy · N ejercicios', () => {
     const html = render();
     expect(html).toContain('<details');
     expect(html).not.toContain('<details open');
-    expect(html).toContain('1 ejercicios · ~1 min');
+    expect(html).toContain('Ver el plan de hoy · 2 ejercicios');
   });
 
   it('si el día visto no es el actual, el CTA invita a ir al día actual', () => {
@@ -141,11 +146,13 @@ describe('Slice v2-15 — dashboard claro: qué hacer', () => {
     expect(html).not.toContain('Empezar entrenamiento');
   });
 
-  it('día de descanso: tarjeta con "Hoy descansas" y botón para marcarlo', () => {
+  it('día de descanso: tarjeta con "Hoy descansas" y acción "Ver la semana"', () => {
     const html = render({
       view: view({ day: { type: 'rest', label_es: 'Descanso', label_en: 'Rest', session: null }, isRest: true }),
     });
     expect(html).toContain('Hoy descansas');
-    expect(html).toContain('Marcar descanso como hecho');
+    // C1b: marcar descanso/gestión vive en Programa; Hoy solo invita a la semana
+    expect(html).toContain('Ver la semana');
+    expect(html).not.toContain('Marcar descanso como hecho');
   });
 });

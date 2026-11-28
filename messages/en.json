@@ -197,6 +197,23 @@
       }
     }
   },
+  "home": {
+    "title": "Today",
+    "planSummary": "See today's plan · {count} exercises",
+    "weekTitle": "Your week",
+    "weekCta": "See the week",
+    "programLink": "See the full program",
+    "progressCta": "See progress",
+    "doneBody": "Today's session is already logged.",
+    "retry": "Try again",
+    "errorTitle": "We couldn't load your day",
+    "errorBody": "Check your connection and try again.",
+    "cellAria": "Week {week}, day {day}: {status}",
+    "statusDone": "Done",
+    "statusCurrent": "Today",
+    "statusRest": "Rest",
+    "statusPending": "Pending"
+  },
   "catalog": {
     "fallback": "Catalog — coming soon",
     "title": "Exercise Catalog",

@@ -15,8 +15,8 @@ describe('Slice v2-08 — tarjeta de fase siguiente', () => {
     expect(needsNextPhase(plan(1), { current_day_index: 28, completed_day_indexes: [] })).toBe(true);
   });
 
-  it('PlanDashboard muestra la tarjeta cuando needsNextPhase', () => {
-    const src = read(resolve(root, 'components/plan/PlanDashboard.tsx'));
+  it('la tarjeta de fase siguiente vive en Programa (PlanCalendarInline) cuando needsNextPhase', () => {
+    const src = read(resolve(root, 'components/plan/PlanCalendarInline.tsx'));
     expect(src).toContain('needsNextPhase');
     expect(src).toMatch(/<CreatePlanCard[^>]*phaseIndex/);
   });

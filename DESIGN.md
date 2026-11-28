@@ -60,7 +60,7 @@ Un solo color de acción (naranja). El color nunca es la única señal [Guía 2.
 
 Problema declarado por Pablo: pantallas saturadas y flujo poco claro. Principios, ya aprobados con la dirección: una acción principal por pantalla [Guía 3.2]; lo secundario se ve secundario o se oculta tras divulgación progresiva [Guía 5.16]; la evaluación es un flujo enfocado sin barra inferior.
 
-**Navegación: pendiente de confirmación de Pablo.** Propuesta: 4 pestañas (Hoy, Programa, Progreso, Comunidad); Ejercicios como biblioteca dentro de Programa; Reporte dentro de Progreso; Ajustes en la cabecera [Guía 3.1: 3–5 destinos]. Hasta que Pablo confirme, ningún ciclo de pantalla cambia la navegación; el mapa de abajo usa las rutas actuales.
+**Navegación (confirmada por Pablo el 2026-11-27):** 4 pestañas — Hoy (`/dashboard`), Programa (`/program`, activa también en `/exercises`), Progreso (`/progress`, activa también en `/weekly-report`) y Comunidad (`/community`). Ejercicios es la biblioteca dentro de Programa; el Reporte se abre desde Progreso; Ajustes en la cabecera [Guía 3.1: 3–5 destinos]. Implementada en C1a; Hoy en C1b.
 
 ## Mapa de pantallas (rutas actuales; orden = orden de corrección por impacto)
 

@@ -32,11 +32,11 @@ export default function DayView({
   locale: string;
   mediaIndex?: MediaIndex;
   todayCard?: boolean;
-  onPrev: () => void;
-  onNext: () => void;
-  onComplete: () => void;
-  onSetCurrent: () => void;
-  onGoToCurrent: () => void;
+  onPrev?: () => void;
+  onNext?: () => void;
+  onComplete?: () => void;
+  onSetCurrent?: () => void;
+  onGoToCurrent?: () => void;
   onStart?: () => void;
   completing: boolean;
 }) {
@@ -44,6 +44,24 @@ export default function DayView({
   const isCurrent = idx === currentDayIndex;
   const isCompleted = completedDayIndexes.includes(idx);
   const session = view.day?.session;
+
+  // Modo Hoy: solo la tarjeta del día. La gestión vive en Programa.
+  if (todayCard) {
+    return view.day ? (
+      <TodayCard
+        view={view}
+        locale={locale}
+        isCurrent={isCurrent}
+        isCompleted={isCompleted}
+        startEnabled={Boolean(onStart)}
+        completing={completing}
+        onStart={onStart}
+        onGoToCurrent={onGoToCurrent}
+      />
+    ) : (
+      <p className="text-on-surface-variant font-body-md">{t('phaseNotGenerated')}</p>
+    );
+  }
 
   return (
     <div className="space-y-md">
@@ -58,12 +76,12 @@ export default function DayView({
           <ChevronLeft size={20} />
         </button>
         <div className="text-center">
-          <p className="font-label-bold text-label-bold uppercase text-primary">
+          <p className="font-label-bold text-label-bold text-primary">
             {t('weekDay', { week: view.week, day: view.dayNumber })}
           </p>
           {view.phaseName && <p className="text-label-sm text-text-muted">{view.phaseName}</p>}
           {view.day && (
-            <span className="inline-block mt-1 px-3 py-1 bg-surface-800 border border-outline font-label-bold text-label-sm uppercase text-on-surface-variant">
+            <span className="inline-block mt-1 px-3 py-1 bg-surface-800 border border-outline font-label-bold text-label-sm text-on-surface-variant">
               {t(`dayTypes.${view.day.type}`)}
             </span>
           )}
@@ -85,20 +103,7 @@ export default function DayView({
         </div>
       )}
 
-      {view.day && todayCard && (
-        <TodayCard
-          view={view}
-          isCurrent={isCurrent}
-          isCompleted={isCompleted}
-          startEnabled={Boolean(onStart)}
-          completing={completing}
-          onStart={onStart}
-          onGoToCurrent={onGoToCurrent}
-          onComplete={onComplete}
-        />
-      )}
-
-      {view.day && !todayCard && view.isRest && (
+      {view.day && view.isRest && (
         <div className="brutalist-border bg-surface-800 p-md text-center space-y-sm">
           <Moon className="mx-auto text-primary" size={28} />
           <h2 className="font-headline-md text-headline-md text-on-surface">{t('restDay')}</h2>
@@ -110,31 +115,27 @@ export default function DayView({
 
       <div className="flex flex-wrap items-center gap-sm pt-sm">
         {isCurrent ? (
-          <span className="font-label-bold text-label-bold uppercase text-primary">
-            ● {t('currentDay')}
-          </span>
+          <span className="font-label-bold text-label-bold text-primary">● {t('currentDay')}</span>
         ) : (
           view.day && (
-            <Button variant="ghost" onClick={onSetCurrent} className="uppercase">
-              {t('markCurrentDay')}
-            </Button>
+            <Button variant="ghost" onClick={onSetCurrent}>{t('markCurrentDay')}</Button>
           )
         )}
 
-        {view.day && (!todayCard || !view.isRest) && (
-          <Button variant="ghost" onClick={onComplete} disabled={completing || isCompleted} className="uppercase">
+        {view.day && (
+          <Button variant="ghost" onClick={onComplete} disabled={completing || isCompleted}>
             {isCompleted ? t('completedDay') : completing ? t('completing') : t('completeWithoutLog')}
             {isCompleted && <Check size={18} className="ml-2" />}
           </Button>
         )}
 
-        {session && !todayCard && (
+        {session && (
           onStart ? (
-            <Button onClick={onStart} disabled={completing} iconRight={Play} className="uppercase">
+            <Button onClick={onStart} disabled={completing} iconRight={Play}>
               {t('startSessionComingSoon')}
             </Button>
           ) : (
-            <Button variant="ghost" disabled iconRight={Play} className="uppercase opacity-50">
+            <Button variant="ghost" disabled iconRight={Play} className="opacity-50">
               {t('startSessionComingSoon')}
             </Button>
           )

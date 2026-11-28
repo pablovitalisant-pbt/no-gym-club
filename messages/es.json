@@ -197,6 +197,23 @@
       }
     }
   },
+  "home": {
+    "title": "Hoy",
+    "planSummary": "Ver el plan de hoy · {count} ejercicios",
+    "weekTitle": "Tu semana",
+    "weekCta": "Ver la semana",
+    "programLink": "Ver el programa completo",
+    "progressCta": "Ver progreso",
+    "doneBody": "Tu sesión de hoy ya está registrada.",
+    "retry": "Reintentar",
+    "errorTitle": "No pudimos cargar tu día",
+    "errorBody": "Revisa tu conexión e inténtalo de nuevo.",
+    "cellAria": "Semana {week}, día {day}: {status}",
+    "statusDone": "Hecho",
+    "statusCurrent": "Hoy",
+    "statusRest": "Descanso",
+    "statusPending": "Pendiente"
+  },
   "catalog": {
     "fallback": "Catálogo — próximamente",
     "title": "Catálogo de ejercicios",

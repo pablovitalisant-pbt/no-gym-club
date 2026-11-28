@@ -1,76 +1,96 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { Check, Moon, Play } from 'lucide-react';
+import { Moon, Play } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
+import { exerciseAmount } from '@/components/plan/PlanExerciseList';
 import { estimateSessionMinutes, sessionExercises } from '@/lib/plan/session-summary';
+import { displayExerciseName } from '@/lib/exercises/display-name';
 import type { PlanDayView } from '@/lib/plan/day-view';
 
 export default function TodayCard({
   view,
+  locale,
   isCurrent,
   isCompleted,
   startEnabled,
   completing,
   onStart,
   onGoToCurrent,
-  onComplete,
 }: {
   view: PlanDayView;
+  locale: string;
   isCurrent: boolean;
   isCompleted: boolean;
   startEnabled: boolean;
   completing: boolean;
   onStart?: () => void;
-  onGoToCurrent: () => void;
-  onComplete: () => void;
+  onGoToCurrent?: () => void;
 }) {
   const t = useTranslations('dashboard.plan');
+  const th = useTranslations('home');
   if (!view.day) return null;
 
   if (view.isRest || !view.day.session) {
     return (
       <div className="brutalist-border bg-surface-800 p-md text-center space-y-sm">
-        <p className="font-label-bold text-label-sm uppercase text-primary">{t('restDay')}</p>
         <Moon className="mx-auto text-primary" size={28} />
         <h2 className="font-headline-md text-headline-md text-on-surface">{t('todayRestTitle')}</h2>
         <p className="text-on-surface-variant font-body-md">{t('restBody')}</p>
-        <Button onClick={onComplete} disabled={completing || isCompleted} className="w-full uppercase">
-          {isCompleted ? t('completedDay') : t('markRestDone')}
-          {isCompleted && <Check size={18} className="ml-2" />}
-        </Button>
+        <Button as="a" href={`/${locale}/program`} className="w-full">{th('weekCta')}</Button>
       </div>
     );
   }
 
   const session = view.day.session;
   const minutes = estimateSessionMinutes(session);
-  const count = sessionExercises(session).length;
+  const exercises = sessionExercises(session);
+
+  if (isCompleted) {
+    return (
+      <div className="brutalist-border bg-surface-800 p-md space-y-sm border-l-4 border-l-success">
+        <h2 className="font-headline-md text-headline-md text-on-surface">{t('todayTitle')}</h2>
+        <p className="text-on-surface-variant font-body-md">{th('doneBody')}</p>
+        <Button as="a" href={`/${locale}/progress`} className="w-full">{th('progressCta')}</Button>
+      </div>
+    );
+  }
 
   return (
     <div className="brutalist-border bg-surface-800 p-md space-y-sm border-l-4 border-l-primary">
-      <span className="inline-block px-3 py-1 bg-surface-900 border border-outline font-label-bold text-label-sm uppercase text-primary">
+      <span className="inline-block px-3 py-1 bg-surface-900 border border-outline font-label-bold text-label-sm text-primary">
         {t(`dayTypes.${view.day.type}`)}
       </span>
       <h2 className="font-headline-md text-headline-md text-on-surface">{t('todayTitle')}</h2>
       <p className="text-on-surface-variant font-body-md">
-        {t('estimatedMinutes', { minutes })} · {t('exerciseCount', { count })}
+        {t('estimatedMinutes', { minutes })} · {t('exerciseCount', { count: exercises.length })}
       </p>
       {isCurrent ? (
         onStart && startEnabled ? (
-          <Button onClick={onStart} disabled={completing} iconRight={Play} className="w-full uppercase !py-5 !text-body-lg">
+          <Button onClick={onStart} disabled={completing} iconRight={Play} className="w-full !py-5 !text-body-lg">
             {t('startTraining')}
           </Button>
         ) : (
-          <Button disabled iconRight={Play} className="w-full uppercase opacity-50">
+          <Button disabled iconRight={Play} className="w-full opacity-50">
             {t('startSessionComingSoon')}
           </Button>
         )
       ) : (
-        <Button onClick={onGoToCurrent} className="w-full uppercase !py-5 !text-body-lg">
-          {t('goToCurrentDay')}
-        </Button>
+        <Button onClick={onGoToCurrent} className="w-full !py-5 !text-body-lg">{t('goToCurrentDay')}</Button>
       )}
+      <details className="border-t border-border pt-sm">
+        <summary className="flex min-h-[48px] cursor-pointer list-none items-center text-label-bold text-text-primary">
+          {th('planSummary', { count: exercises.length })}
+        </summary>
+        <ul className="divide-y divide-border">
+          {exercises.map((ex, i) => (
+            <li key={i} className="flex items-center justify-between gap-sm py-xs text-label-sm">
+              <span className="text-on-surface">{displayExerciseName(ex.exercise)}</span>
+              <span className="text-on-surface-variant">{exerciseAmount(ex)}</span>
+            </li>
+          ))}
+        </ul>
+      </details>
     </div>
   );
 }
