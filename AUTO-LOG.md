@@ -148,3 +148,5 @@ Registro de slices ejecutados en Modo PowerShell (Director → Programador). Una
 - 2026-11-28 c10 pulido 2: Programa con fase actual expandida, Hoy con encabezados de bloque, Evaluacion paso 1 con Siguiente habilitado y errores por campo. Verificado: tsc/lint/test(1360)/build=0, diseno=OK. Tests autorizados: c3b-assessment-steps:197-207, assessment-profile-ranges:99-103.
 
 - 2026-11-28 c11 bloqueantes Senal 3 (ponytail-audit: 0 criticos, 3 altos): maxDuration=60 en rutas LLM, flags con try/catch + outputFileTracingIncludes, CAS por updated_at en generate-phase (409), sin volcado de payload en generate-session, redirect en layout (app), 5 img warnings corregidos, CLAUDE.md env. Verificado: tsc/lint/test(1368)/build=0, diseno=OK. Quedan 6 warnings react-hooks en session-runner.
+
+- 2026-11-28 c12: lint con cero warnings (runner con latest-ref, 1 eslint-disable justificado), saveTestResults idempotente (reuso de fila <60 s), startPlanSession maneja 23505, migracion 0016 (indice unico de sesion abierta por dia de plan) escrita y NO aplicada. Verificado: tsc/lint/test(1373)/build=0, diseno=OK.

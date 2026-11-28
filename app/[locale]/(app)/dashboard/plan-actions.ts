@@ -95,6 +95,18 @@ export async function startPlanSession(planId: string, dayIndex: number) {
     .select('id')
     .single();
   if (insertError || !inserted) {
+    // 23505 = índice único parcial ya aplicado y otra petición ganó la carrera.
+    if (insertError?.code === '23505') {
+      const { data: existing } = await supabase
+        .from('workout_sessions')
+        .select('id')
+        .eq('user_id', user.id)
+        .eq('plan_id', planId)
+        .eq('plan_day_index', dayIndex)
+        .is('completed_at', null)
+        .maybeSingle();
+      if (existing) return { success: true as const, sessionId: existing.id as string };
+    }
     return { success: false as const, error: insertError?.message ?? 'Insert failed' };
   }
 

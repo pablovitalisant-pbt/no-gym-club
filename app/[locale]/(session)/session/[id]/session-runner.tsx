@@ -102,9 +102,16 @@ export default function SessionRunner({
   const [audioEnabled, toggleAudio] = useAudioPreference();
   const audioRef = useRef(audioEnabled);
   audioRef.current = audioEnabled;
-  const { advance, finishExercise } = useRunnerAdvance({
+  const { advance: advanceLatest, finishExercise: finishExerciseLatest } = useRunnerAdvance({
     saveSnap, setState, setIndex, playDone, playTransition, audioRef, total: allExercises.length,
   });
+  // Latest ref: callbacks estables para las deps de los useCallback de abajo.
+  const advanceRef = useRef(advanceLatest);
+  const finishExerciseRef = useRef(finishExerciseLatest);
+  advanceRef.current = advanceLatest;
+  finishExerciseRef.current = finishExerciseLatest;
+  const advance = useCallback((i: number) => advanceRef.current(i), []);
+  const finishExercise = useCallback((i: number) => finishExerciseRef.current(i), []);
   sideRef.current = side;
 
   // Reset image error on exercise change
@@ -152,6 +159,7 @@ export default function SessionRunner({
       playTick,
       playTransition,
     });
+    // Solo en montaje: restaurar de nuevo ante cada cambio de estado pisaría el progreso.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -185,7 +193,7 @@ export default function SessionRunner({
         recordedReps: recordedRepsRef.current ?? undefined,
       });
     }
-  }, [state, sessionId, index]);
+  }, [state, sessionId, index, saveSnap]);
 
   // Refrescar para que la pantalla de guardado lea la sesión completada.
   useEffect(() => {
@@ -232,7 +240,7 @@ export default function SessionRunner({
       });
       saveSnap('rest', index, { restEndsAt: endsAt });
     },
-    [allExercises.length, index, recordActualRest, sessionId],
+    [allExercises.length, index, recordActualRest, saveSnap],
   );
 
   const handleDone = useCallback(() => {
@@ -258,7 +266,7 @@ export default function SessionRunner({
     } else {
       advance(index);
     }
-  }, [current, index, isLast, sessionId, startRest]);
+  }, [current, index, isLast, startRest, advance]);
 
   const handleConfirmReps = useCallback(() => {
     if (repsSubmittedRef.current) return;
@@ -291,7 +299,7 @@ export default function SessionRunner({
     } else {
       advance(index);
     }
-  }, [current, index, isLast, repsInputs, startRest, sessionId]);
+  }, [current, index, isLast, repsInputs, startRest, sessionId, advance, saveSnap]);
 
   const handleSkipRest = useCallback(() => {
     if (timerRef.current) {
@@ -307,7 +315,7 @@ export default function SessionRunner({
     } else {
       advance(index);
     }
-  }, [index, isLast, recordActualRest, sessionId]);
+  }, [index, isLast, recordActualRest, advance]);
 
   const handleStartTimer = useCallback(() => {
     if (!current?.duration_seconds) return;
@@ -348,7 +356,7 @@ export default function SessionRunner({
       },
     });
     saveSnap('timing', index, { currentSide: newSide, timingEndsAt: endsAt });
-  }, [current, handleDone, index, sessionId]);
+  }, [current, handleDone, index, saveSnap]);
 
   const nextEx = allExercises[index + 1];
   const restMins = Math.floor(restSeconds / 60);

@@ -11,6 +11,7 @@ interface AdvanceDeps {
 }
 
 // Sin hooks de React adentro: se recrea en cada render y es testeable sin DOM.
+// El runner lo envuelve con refs estables (latest ref) para sus deps.
 export function useRunnerAdvance(d: AdvanceDeps) {
   const set = d.setState as (s: string) => void;
   /** Avance con snapshot 'active' (handleDone / handleConfirmReps / handleSkipRest). */

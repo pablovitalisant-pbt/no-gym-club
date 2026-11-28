@@ -45,21 +45,35 @@ export async function saveTestResults(data: TestResults) {
     return { success: false, error: v2.error };
   }
 
-  const { error: insertError } = await supabase
+  // Idempotencia sin clave natural: si existe una fila de este usuario en los
+  // últimos 60 s, es un reenvío del mismo test; se reutiliza (no se duplica).
+  const since = new Date(Date.now() - 60_000).toISOString();
+  const { data: recent } = await supabase
     .from('assessment_results')
-    .insert({
-      user_id: user.id,
-      max_pushups: data.max_pushups,
-      max_pullups: data.max_pullups,
-      max_squats: data.max_squats,
-      max_dips: data.max_dips,
-      plank_seconds: data.plank_seconds,
-      notes: data.notes || null,
-      ...(v2?.ok ? v2.value : {}),
-    });
+    .select('id')
+    .eq('user_id', user.id)
+    .gte('assessed_at', since)
+    .order('assessed_at', { ascending: false })
+    .limit(1)
+    .maybeSingle();
 
-  if (insertError) {
-    return { success: false, error: insertError.message };
+  if (!recent) {
+    const { error: insertError } = await supabase
+      .from('assessment_results')
+      .insert({
+        user_id: user.id,
+        max_pushups: data.max_pushups,
+        max_pullups: data.max_pullups,
+        max_squats: data.max_squats,
+        max_dips: data.max_dips,
+        plank_seconds: data.plank_seconds,
+        notes: data.notes || null,
+        ...(v2?.ok ? v2.value : {}),
+      });
+
+    if (insertError) {
+      return { success: false, error: insertError.message };
+    }
   }
 
   // marcar assessment como completado
@@ -69,7 +83,11 @@ export async function saveTestResults(data: TestResults) {
     .eq('id', user.id);
 
   if (updateError) {
-    return { success: false, error: updateError.message };
+    // La fila reciente hace que un reintento sea seguro (no duplica el resultado).
+    return {
+      success: false,
+      error: 'No se pudo marcar la evaluación como completada. Reintenta.',
+    };
   }
 
   return { success: true };
