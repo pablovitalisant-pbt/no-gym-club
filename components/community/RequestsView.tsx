@@ -7,6 +7,7 @@ import { Link } from '@/i18n/navigation';
 import { Button } from '@/components/ui/Button';
 import { communityErrorKey } from '@/lib/community/errors';
 import CommunityAvatar from './CommunityAvatar';
+import CommunitySectionHeader from './CommunitySectionHeader';
 import {
   cancelConnection,
   respondConnection,
@@ -51,27 +52,24 @@ export default function RequestsView({ received, sent }: Props) {
   const empty = tab === 'received' ? t('emptyReceived') : t('emptySent');
 
   return (
-    <div className="space-y-lg max-w-2xl">
-      <div className="flex items-center justify-between gap-sm">
-        <h1 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase">
-          {t('requestsTitle')}
-        </h1>
-        <Link href="/community" className="text-on-surface-variant font-label-sm underline">
-          {t('back')}
-        </Link>
-      </div>
+    <div className="max-w-2xl space-y-lg">
+      <h1 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+        {t('requestsTitle')}
+      </h1>
 
-      <div role="tablist" className="flex gap-sm">
+      <CommunitySectionHeader active="requests" />
+
+      <div role="tablist" className="flex flex-wrap gap-xs">
         {(['received', 'sent'] as const).map((key) => (
           <button
             key={key}
             role="tab"
             aria-selected={tab === key}
             onClick={() => setTab(key)}
-            className={`px-4 py-2 border-2 font-semibold ${
+            className={`inline-flex min-h-[48px] items-center rounded px-4 font-label-bold text-label-bold transition-colors ${
               tab === key
-                ? 'bg-accent text-surface-900 border-accent'
-                : 'border-outline text-on-surface hover:bg-surface-700'
+                ? 'bg-surface-700 text-on-surface'
+                : 'text-on-surface-variant hover:bg-surface-800 hover:text-on-surface'
             }`}
           >
             {key === 'received' ? t('tabReceived') : t('tabSent')}
@@ -82,17 +80,31 @@ export default function RequestsView({ received, sent }: Props) {
       {error && <p className="text-error font-label-sm">{error}</p>}
 
       {items.length === 0 ? (
-        <p className="brutalist-border bg-surface-800 p-md text-on-surface-variant">{empty}</p>
+        <div className="space-y-sm rounded bg-surface-800 p-md text-center">
+          <p className="font-body-md text-on-surface-variant">{empty}</p>
+          <Link
+            href="/community"
+            className="inline-flex min-h-[48px] items-center justify-center rounded border border-outline-variant px-6 font-label-bold text-label-bold text-on-surface hover:bg-surface-700"
+          >
+            {t('emptyRequestsCta')}
+          </Link>
+        </div>
       ) : (
         <ul className="space-y-sm">
           {items.map((item) => {
             const name = item.displayName?.trim() || '?';
             const level = item.level && LEVELS.includes(item.level) ? t(`levels.${item.level}`) : null;
             return (
-              <li key={item.connectionId} className="brutalist-border bg-surface-800 p-md flex flex-wrap items-center gap-md">
+              <li
+                key={item.connectionId}
+                className="flex flex-wrap items-center gap-md rounded border border-outline-variant bg-surface-800 p-md"
+              >
                 <CommunityAvatar url={item.avatarUrl} name={name} />
                 <div className="min-w-0 flex-1 space-y-xs">
-                  <Link href={`/community/${item.otherUserId}`} className="font-label-bold text-label-bold text-on-surface truncate block">
+                  <Link
+                    href={`/community/${item.otherUserId}`}
+                    className="block truncate font-label-bold text-label-bold text-on-surface hover:underline"
+                  >
                     {name}
                   </Link>
                   {level && <p className="text-on-surface-variant text-label-sm">{t('level')}: {level}</p>}

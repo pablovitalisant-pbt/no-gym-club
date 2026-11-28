@@ -12,13 +12,13 @@ export default function CommunityAvatar({ url, name, size = 'sm' }: Props) {
       <img
         src={url}
         alt={name}
-        className={`${cls} rounded-full object-cover border-2 border-outline shrink-0`}
+        className={`${cls} rounded border border-outline object-cover shrink-0`}
       />
     );
   }
   return (
     <div
-      className={`${cls} rounded-full bg-surface-900 border-2 border-outline flex items-center justify-center font-headline-md text-headline-md text-primary uppercase shrink-0`}
+      className={`${cls} flex items-center justify-center rounded border border-outline bg-surface-900 font-headline-md text-headline-md text-on-surface-variant shrink-0`}
     >
       {name.charAt(0)}
     </div>

@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { getFlag } from '@/lib/flags';
 import { createClient } from '@/lib/supabase/server';
+import CommunityState from '@/components/community/CommunityState';
 import ChatsList, { type ChatItem } from '@/components/community/ChatsList';
 import { listConnections } from '../connections-actions';
 import type { CommunityPerson, ConnectionSummary } from '@/lib/community/types';
@@ -29,18 +30,20 @@ export default async function CommunityChatsPage({
 
   if (!user) {
     return (
-      <div className="flex items-center justify-center py-24">
-        <p className="text-negative-soft text-sm">Unauthorized</p>
-      </div>
+      <CommunityState
+        message={t('errors.unauthorized')}
+        action={{ label: t('signIn'), href: '/login' }}
+      />
     );
   }
 
   const res = await listConnections();
   if (!res.success) {
     return (
-      <div className="flex items-center justify-center py-24">
-        <p className="text-negative-soft text-sm">{t('errors.generic')}</p>
-      </div>
+      <CommunityState
+        message={t('errors.generic')}
+        action={{ label: t('retry'), href: '/community/chats' }}
+      />
     );
   }
 

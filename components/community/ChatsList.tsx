@@ -3,6 +3,7 @@
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import CommunityAvatar from './CommunityAvatar';
+import CommunitySectionHeader from './CommunitySectionHeader';
 
 export interface ChatItem {
   connectionId: string;
@@ -23,26 +24,29 @@ export default function ChatsList({ items }: Props) {
 
   return (
     <div className="max-w-2xl space-y-lg">
-      <div className="flex items-center justify-between gap-sm">
-        <h1 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase">
-          {t('chatsTitle')}
-        </h1>
-        <Link href="/community" className="text-on-surface-variant font-label-sm underline">
-          {t('back')}
-        </Link>
-      </div>
+      <h1 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+        {t('chatsTitle')}
+      </h1>
+
+      <CommunitySectionHeader active="chats" />
 
       {items.length === 0 ? (
-        <p className="brutalist-border bg-surface-800 p-md text-on-surface-variant">
-          {t('chatsEmpty')}
-        </p>
+        <div className="space-y-sm rounded bg-surface-800 p-md text-center">
+          <p className="font-body-md text-on-surface-variant">{t('chatsEmpty')}</p>
+          <Link
+            href="/community"
+            className="inline-flex min-h-[48px] items-center justify-center rounded border border-outline-variant px-6 font-label-bold text-label-bold text-on-surface hover:bg-surface-700"
+          >
+            {t('emptyChatsCta')}
+          </Link>
+        </div>
       ) : (
         <ul className="space-y-sm">
           {items.map((item) => (
             <li key={item.connectionId}>
               <Link
                 href={`/community/chat/${item.connectionId}`}
-                className="brutalist-border bg-surface-800 p-md flex items-center gap-md"
+                className="flex min-h-[56px] items-center gap-md rounded border border-outline-variant bg-surface-800 p-md transition-colors hover:bg-surface-700"
               >
                 <CommunityAvatar url={item.avatarUrl} name={item.name} />
                 <div className="min-w-0 flex-1">
@@ -51,13 +55,13 @@ export default function ChatsList({ items }: Props) {
                   </p>
                   <p className="text-on-surface-variant text-label-sm truncate">{item.excerpt}</p>
                 </div>
-                <div className="flex flex-col items-end gap-xs shrink-0">
+                <div className="flex shrink-0 flex-col items-end gap-xs">
                   <span className="text-on-surface-variant text-label-sm">{item.time}</span>
                   {item.unread > 0 && (
                     <span
                       data-unread="true"
                       aria-label={t('messagesLink', { count: item.unread })}
-                      className="min-w-[20px] h-5 px-1 rounded-full bg-accent text-surface-900 text-label-sm font-bold flex items-center justify-center"
+                      className="flex h-6 min-w-[24px] items-center justify-center rounded bg-accent px-1 font-label-bold text-label-sm text-on-primary"
                     >
                       {item.unread}
                     </span>

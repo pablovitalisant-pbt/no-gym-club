@@ -16,17 +16,17 @@ export default function ProfileCard({ person }: { person: CommunityPerson }) {
   return (
     <Link
       href={`/community/${person.user_id}`}
-      className="brutalist-border bg-surface-800 p-md flex items-center gap-md hover:bg-surface-700 transition-colors"
+      className="flex items-center gap-md rounded border border-outline-variant bg-surface-800 p-md transition-colors hover:bg-surface-700"
     >
       {person.avatar_url ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={person.avatar_url}
           alt={name}
-          className="w-14 h-14 rounded-full object-cover border-2 border-outline shrink-0"
+          className="h-14 w-14 shrink-0 rounded border border-outline object-cover"
         />
       ) : (
-        <div className="w-14 h-14 rounded-full bg-surface-900 border-2 border-outline flex items-center justify-center font-headline-md text-headline-md text-primary uppercase shrink-0">
+        <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded border border-outline bg-surface-900 font-headline-md text-headline-md text-on-surface-variant">
           {name.charAt(0)}
         </div>
       )}

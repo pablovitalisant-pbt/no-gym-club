@@ -59,14 +59,16 @@ describe('v2-23b solicitudes — UI', () => {
     expect(page).toContain("getFlag('community_chat')");
   });
 
-  it('accesos de solicitudes y mensajes arriba de Cerca de ti', () => {
+  it('accesos de solicitudes y mensajes en la cabecera de seccion', () => {
     const list = read('components/community/NearbyList.tsx');
-    expect(list).toContain('/community/requests');
-    expect(list).toContain('/community/chat');
-    expect(list).toContain("t('requestsLink'");
-    expect(list).toContain("t('messagesLink'");
+    expect(list).toContain('CommunitySectionHeader');
+    const header = read('components/community/CommunitySectionHeader.tsx');
+    expect(header).toContain('/community/requests');
+    expect(header).toContain('/community/chat');
+    expect(header).toContain("label: 'sectionRequests'");
+    expect(header).toContain("label: 'sectionChats'");
     const page = read('app/[locale]/(app)/community/page.tsx');
-    expect(page).toContain('fetchCommunityCounts');
+    expect(page).not.toContain('fetchCommunityCounts');
   });
 
   it('badge con conteo en BottomNavBar solo con los flags encendidos', () => {

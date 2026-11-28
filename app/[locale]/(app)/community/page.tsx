@@ -2,9 +2,9 @@ import { getTranslations } from 'next-intl/server';
 import { getFlag } from '@/lib/flags';
 import { createClient } from '@/lib/supabase/server';
 import CommunityOptIn from '@/components/community/CommunityOptIn';
+import CommunityState from '@/components/community/CommunityState';
 import NearbyList from '@/components/community/NearbyList';
 import { RADIUS_OPTIONS, communityMode } from '@/lib/community/validate';
-import { fetchCommunityCounts } from '@/lib/community/counts';
 import type { CommunityPerson, OwnCommunityProfile } from '@/lib/community/types';
 
 export const dynamic = 'force-dynamic';
@@ -33,9 +33,10 @@ export default async function CommunityPage({
 
   if (!user) {
     return (
-      <div className="flex items-center justify-center py-24">
-        <p className="text-negative-soft text-sm">Unauthorized</p>
-      </div>
+      <CommunityState
+        message={t('errors.unauthorized')}
+        action={{ label: t('signIn'), href: '/login' }}
+      />
     );
   }
 
@@ -58,9 +59,5 @@ export default async function CommunityPage({
   const { data } = await supabase.rpc('nearby_community_profiles', { radius_km: radius });
   const people = (data ?? []) as CommunityPerson[];
 
-  const counts = getFlag('community_chat')
-    ? await fetchCommunityCounts(supabase, user.id)
-    : null;
-
-  return <NearbyList people={people} radius={radius} counts={counts} />;
+  return <NearbyList people={people} radius={radius} />;
 }
