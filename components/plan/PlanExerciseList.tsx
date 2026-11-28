@@ -33,6 +33,7 @@ function ExerciseItem({
     <>
       <span className="w-12 h-12 shrink-0 bg-surface-900 border border-outline flex items-center justify-center overflow-hidden">
         {media.src ? (
+          // eslint-disable-next-line @next/next/no-img-element
           <img src={media.src} alt="" className="w-full h-full object-cover" />
         ) : (
           <Dumbbell size={20} className="text-on-surface-variant" />

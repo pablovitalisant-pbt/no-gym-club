@@ -150,6 +150,7 @@
         ]
       },
       "createError": "No pudimos crear el programa. Inténtalo de nuevo.",
+      "inProgress": "Generación en curso, reintenta en unos segundos.",
       "assessmentTitle": "Primero, conoce tu punto de partida",
       "assessmentBody": "Completa la evaluación inicial para generar un programa adaptado a ti.",
       "assessmentCta": "Hacer la evaluación",

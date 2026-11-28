@@ -18,13 +18,13 @@ export default function CreatePlanCard({
   const router = useRouter();
   const sending = useRef(false);
   const [loading, setLoading] = useState(false);
-  const [error, setError] = useState(false);
+  const [error, setError] = useState<'none' | 'generic' | 'inProgress'>('none');
 
   async function createPlan() {
     if (sending.current) return;
     sending.current = true;
     setLoading(true);
-    setError(false);
+    setError('none');
     try {
       const res = await fetch('/api/generate-phase', {
         method: 'POST',
@@ -32,12 +32,12 @@ export default function CreatePlanCard({
         body: JSON.stringify({ phase_index: phaseIndex }),
       });
       if (!res.ok) {
-        setError(true);
+        setError(res.status === 409 ? 'inProgress' : 'generic');
         return;
       }
       router.refresh();
     } catch {
-      setError(true);
+      setError('generic');
     } finally {
       sending.current = false;
       setLoading(false);
@@ -69,7 +69,11 @@ export default function CreatePlanCard({
           {t('createCta')}
         </Button>
       )}
-      {error && <p className="text-error font-body-md">{t('createError')}</p>}
+      {error !== 'none' && (
+        <p className="text-error font-body-md">
+          {error === 'inProgress' ? t('inProgress') : t('createError')}
+        </p>
+      )}
     </div>
   );
 }

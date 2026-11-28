@@ -48,6 +48,7 @@ export default function ActiveScreen({
       {/* Exercise image / placeholder */}
       <div className="flex justify-center mb-md">
         {current.gif_url && !imageError ? (
+          // eslint-disable-next-line @next/next/no-img-element
           <img
             src={current.gif_url}
             alt={resolveName(current.exercise)}

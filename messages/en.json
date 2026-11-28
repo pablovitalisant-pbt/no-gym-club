@@ -150,6 +150,7 @@
         ]
       },
       "createError": "We could not create the program. Please try again.",
+      "inProgress": "Generation in progress, try again in a few seconds.",
       "assessmentTitle": "First, find your starting point",
       "assessmentBody": "Complete the initial assessment to generate a program adapted to you.",
       "assessmentCta": "Take the assessment",

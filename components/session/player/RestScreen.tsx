@@ -74,6 +74,7 @@ export default function RestScreen({
                   {gifFailed ? (
                     <p>{t('noImage')}</p>
                   ) : (
+                    // eslint-disable-next-line @next/next/no-img-element
                     <img src={nextGifUrl} loading="lazy" alt={t('nextExerciseGifAlt', { name: nextLabel })} className="max-h-[40vh] object-contain bg-surface-900 rounded" onError={() => setGifFailed(true)} />
                   )}
                 </div>

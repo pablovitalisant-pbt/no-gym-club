@@ -7,6 +7,8 @@ const h = vi.hoisted(() => ({
   plan: null as Record<string, unknown> | null,
   planInserts: [] as Record<string, unknown>[],
   planUpdates: [] as Record<string, unknown>[],
+  planUpdateEqs: [] as [string, unknown][],
+  planUpdateRows: null as unknown[] | null,
   deepseekResponses: [] as string[],
   deepseekCalls: [] as { messages: { role: string; content: string }[]; options: unknown }[],
   rpcCalls: [] as { name: string; args: Record<string, unknown> }[],
@@ -43,11 +45,22 @@ vi.mock('@/lib/supabase/server', () => {
           const p = chain(() => ({ data: h.plan, error: null })) as Record<string, unknown>;
           p.insert = (row: Record<string, unknown>) => {
             h.planInserts.push(row);
-            return chain(() => ({ data: { id: 'plan-1', ...row }, error: null }));
+            return chain(() => ({
+              data: { id: 'plan-1', updated_at: '2026-01-01T00:00:00Z', ...row },
+              error: null,
+            }));
           };
           p.update = (patch: Record<string, unknown>) => {
             h.planUpdates.push(patch);
-            return chain(() => ({ data: null, error: null }));
+            const u = {
+              eq: (col: string, val: unknown) => {
+                h.planUpdateEqs.push([col, val]);
+                return u;
+              },
+              select: () =>
+                Promise.resolve({ data: h.planUpdateRows, error: null }),
+            };
+            return u;
           };
           return p;
         }
@@ -190,6 +203,8 @@ beforeEach(() => {
   h.plan = null;
   h.planInserts.length = 0;
   h.planUpdates.length = 0;
+  h.planUpdateEqs.length = 0;
+  h.planUpdateRows = [{ id: 'plan-1' }];
   h.deepseekResponses.length = 0;
   h.deepseekCalls.length = 0;
   h.rpcCalls.length = 0;
@@ -209,6 +224,7 @@ describe('POST /api/generate-phase', () => {
     h.plan = {
       id: 'plan-1',
       start_level: 'untrained_extreme',
+      updated_at: '2026-01-01T00:00:00Z',
       plan_data: { version: 2, total_weeks: 12, phase_weeks: 4, phases: [validPhase(0)] },
     };
     const res = await POST(request());
@@ -276,6 +292,22 @@ describe('POST /api/generate-phase', () => {
     expect(JSON.stringify(body)).not.toContain('detalle sensible');
     expect(spy).toHaveBeenCalled();
     spy.mockRestore();
+  });
+
+  it('409 si el CAS sobre updated_at afecta 0 filas (generacion concurrente)', async () => {
+    h.plan = {
+      id: 'plan-1',
+      start_level: 'untrained_extreme',
+      updated_at: '2026-01-01T00:00:00Z',
+      plan_data: { version: 2, total_weeks: 12, phase_weeks: 4, phases: [] },
+    };
+    h.deepseekResponses = [JSON.stringify(validPhase(0))];
+    h.planUpdateRows = [];
+    const res = await POST(request());
+    expect(res.status).toBe(409);
+    expect(await res.text()).toContain('generation_in_progress');
+    const casEq = h.planUpdateEqs.find(([col]) => col === 'updated_at');
+    expect(casEq?.[1]).toBe('2026-01-01T00:00:00Z');
   });
 
   it('pide 49152 tokens de salida (Bug #11: 6 dias no caben en 16384)', async () => {

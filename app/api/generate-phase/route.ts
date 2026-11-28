@@ -60,6 +60,9 @@ function parseAndValidate(raw: string, categoryByName: CategoryMap) {
   return validatePhase(json, categoryByName);
 }
 
+// Vercel corta la funcion al llegar al limite por defecto (10s Hobby / 15s Pro).
+export const maxDuration = 60;
+
 export async function POST(request: NextRequest) {
   const supabase = createClient();
   const {
@@ -124,9 +127,11 @@ export async function POST(request: NextRequest) {
     };
     let planId: string;
     let planData: PlanData;
+    let planUpdatedAt: string;
 
     if (existingPlan) {
       planId = existingPlan.id as string;
+      planUpdatedAt = existingPlan.updated_at as string;
       const raw = (existingPlan.plan_data ?? {}) as Partial<PlanData>;
       planData = {
         ...initialPlanData,
@@ -151,6 +156,7 @@ export async function POST(request: NextRequest) {
         );
       }
       planId = created.id as string;
+      planUpdatedAt = created.updated_at as string;
       planData = initialPlanData;
     }
 
@@ -351,15 +357,24 @@ export async function POST(request: NextRequest) {
     const phases = [...planData.phases];
     phases[phaseSlot] = phase;
     const nextPlanData: PlanData = { ...planData, phases };
-    const { error: saveError } = await supabase
+    // CAS sobre updated_at: dos generaciones en vuelo no pueden pisarse la fase.
+    const { data: updatedRows, error: saveError } = await supabase
       .from('training_plans')
       .update({ plan_data: nextPlanData })
       .eq('id', planId)
-      .eq('user_id', user.id);
+      .eq('user_id', user.id)
+      .eq('updated_at', planUpdatedAt)
+      .select('id');
     if (saveError) {
       return NextResponse.json(
         { error: `Failed to save phase: ${saveError.message}` },
         { status: 500 },
+      );
+    }
+    if (Array.isArray(updatedRows) && updatedRows.length === 0) {
+      return NextResponse.json(
+        { error: 'generation_in_progress' },
+        { status: 409 },
       );
     }
 

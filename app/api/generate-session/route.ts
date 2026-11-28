@@ -11,6 +11,9 @@ import type { SessionHistory } from '@/lib/prompts/build-session-prompt';
 import { getFlag } from '@/lib/flags';
 
 
+// Vercel corta la funcion al llegar al limite por defecto (10s Hobby / 15s Pro).
+export const maxDuration = 60;
+
 export async function POST(request: NextRequest) {
   if (getFlag('training_plan_v2')) {
     return NextResponse.json(
@@ -246,16 +249,6 @@ export async function POST(request: NextRequest) {
             try {
               sessionData = JSON.parse(accumulated);
             } catch {
-              // ponytail: temporary diagnostic logging for invalid-json bug —
-              // remove once root cause confirmed (see BUGS.md)
-              console.error(
-                '[generate-session] invalid-json — raw length:',
-                accumulated.length,
-                '\n--- first 500 chars ---\n',
-                accumulated.slice(0, 500),
-                '\n--- last 500 chars ---\n',
-                accumulated.slice(-500),
-              );
               controller.enqueue(
                 encoder.encode('\nSESSION_ID:error:invalid-json'),
               );
@@ -317,16 +310,6 @@ export async function POST(request: NextRequest) {
     try {
       sessionData = JSON.parse(rawResponse);
     } catch {
-      // ponytail: temporary diagnostic logging for invalid-json bug —
-      // remove once root cause confirmed (see BUGS.md)
-      console.error(
-        '[generate-session] invalid-json (non-streaming) — raw length:',
-        rawResponse.length,
-        '\n--- first 500 chars ---\n',
-        rawResponse.slice(0, 500),
-        '\n--- last 500 chars ---\n',
-        rawResponse.slice(-500),
-      );
       return NextResponse.json(
         { error: 'Failed to parse AI response as JSON' },
         { status: 500 },

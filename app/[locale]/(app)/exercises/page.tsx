@@ -114,6 +114,7 @@ export default async function ExercisesPage({
                 <span className="mb-sm inline-block border border-outline-variant px-2 py-0.5 font-mono-data text-label-sm text-on-surface-variant">{t(`difficulties.${ex.difficulty}`)}</span>
                 <div className="relative mb-sm aspect-video w-full overflow-hidden border border-outline-variant bg-surface-700">
                   {media.src ? (
+                    // eslint-disable-next-line @next/next/no-img-element
                     <img src={media.src} alt={name} loading="lazy" className="h-full w-full object-cover grayscale transition-all duration-300 group-hover:grayscale-0" />
                   ) : (
                     <div className="flex h-full w-full items-center justify-center text-on-surface-variant"><Dumbbell size={32} aria-hidden="true" /></div>

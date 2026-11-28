@@ -55,6 +55,7 @@ export default async function ExerciseDetailPage({
 
       <div className="aspect-video overflow-hidden border border-outline-variant bg-surface-800">
         {media.src ? (
+          // eslint-disable-next-line @next/next/no-img-element
           <img src={media.src} alt={name} loading="lazy" className="h-full w-full object-contain" />
         ) : (
           <div className="flex h-full w-full items-center justify-center text-on-surface-variant">

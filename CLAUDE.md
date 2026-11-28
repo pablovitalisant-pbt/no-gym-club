@@ -85,8 +85,10 @@ SUPABASE_SERVICE_ROLE_KEY=
 DEEPSEEK_API_KEY=
 DEEPSEEK_BASE_URL=https://api.deepseek.com
 NVIDIA_API_KEY=
-NEXT_PUBLIC_APP_URL=http://localhost:3000
 ```
+
+- `FEATURE_FLAGS_PATH`: override opcional de la ruta del JSON de flags (tests); sin definir usa `config/feature-flags.json`.
+- `FEATURE_<KEY>`: override de un flag por env (`true`/`false`); requiere redeploy para tomar efecto (no es hot-reload).
 
 ---
 

@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server';
+import { redirect } from 'next/navigation';
 import { type Locale } from '@/i18n/config';
 import { createClient } from '@/lib/supabase/server';
 import TopAppBarGate from '@/components/layout/TopAppBarGate';
@@ -27,6 +28,9 @@ export default async function AppLayout({
   const {
     data: { user },
   } = await supabase.auth.getUser();
+
+  // Defensa en profundidad: el middleware ya guarda, pero un path con punto lo esquiva.
+  if (!user) redirect(`/${locale}/login`);
 
   let displayName: string | null = null;
   let avatarUrl: string | null = null;
