@@ -302,7 +302,25 @@
     "historyDeclined": "Empeoró en {count}/{total} marcadores",
     "historyMixed": "Mixto — {up} mejoraron, {down} empeoraron",
     "historyInitialBaseline": "Línea de Base",
-    "historyAssessmentNumber": "Assessment #{number}"
+    "historyAssessmentNumber": "Assessment #{number}",
+    "tabs": {
+      "progress": "Mi progreso",
+      "report": "Reporte",
+      "ariaLabel": "Vistas de progreso"
+    },
+    "hero": {
+      "improvedLabel": "marcas mejoraron",
+      "sinceLast": "desde tu última evaluación",
+      "assessments": "{count, plural, one {evaluación registrada} other {evaluaciones registradas}}",
+      "baselineNote": "Tu primera evaluación es la línea de base. Vuelve a hacerla para ver tu progreso."
+    },
+    "emptyTitle": "Todavía no hay datos",
+    "emptyCta": "Hacer mi primer test",
+    "unauthorized": "Inicia sesión para ver tu progreso.",
+    "loginCta": "Iniciar sesión",
+    "errorTitle": "No pudimos cargar tu progreso",
+    "errorBody": "Revisa tu conexión y vuelve a intentarlo.",
+    "retry": "Reintentar"
   },
   "session": {
     "fallback": "Motor de sesión — próximamente",

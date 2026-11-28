@@ -302,7 +302,25 @@
     "historyDeclined": "Declined on {count}/{total} markers",
     "historyMixed": "Mixed — {up} up, {down} down",
     "historyInitialBaseline": "Initial Baseline",
-    "historyAssessmentNumber": "Assessment #{number}"
+    "historyAssessmentNumber": "Assessment #{number}",
+    "tabs": {
+      "progress": "My progress",
+      "report": "Report",
+      "ariaLabel": "Progress views"
+    },
+    "hero": {
+      "improvedLabel": "markers improved",
+      "sinceLast": "since your last assessment",
+      "assessments": "{count, plural, one {assessment recorded} other {assessments recorded}}",
+      "baselineNote": "Your first assessment is the baseline. Retake it to see your progress."
+    },
+    "emptyTitle": "No data yet",
+    "emptyCta": "Take my first test",
+    "unauthorized": "Sign in to see your progress.",
+    "loginCta": "Sign in",
+    "errorTitle": "We couldn't load your progress",
+    "errorBody": "Check your connection and try again.",
+    "retry": "Try again"
   },
   "session": {
     "fallback": "Session runner — coming soon",
