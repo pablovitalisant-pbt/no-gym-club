@@ -39,7 +39,7 @@ describe('v3-07 · no se descartan errores al guardar reps', () => {
 
   it('un fallo muestra error legible y conserva lo escrito para reintentar', () => {
     expect(summary).toMatch(/setSaveError|setError/);
-    expect(summary).toContain('text-base');
+    expect(summary).toContain('text-body-md');
     expect(summary).toContain('summarySave');
   });
 
@@ -130,9 +130,10 @@ describe('v3-07 · Ver calendario abre el día en el dashboard', () => {
     expect(done).toContain('planDayIndex');
   });
 
-  it('sin día de plan no muestra el botón secundario', () => {
+  it('un solo CTA: sin botón secundario al calendario', () => {
     expect(done).toMatch(/planDayIndex != null/);
-    expect(done).toContain('viewCalendar');
+    expect(done).not.toContain('viewCalendar');
+    expect(done.match(/<Link/g) ?? []).toHaveLength(1);
   });
 });
 

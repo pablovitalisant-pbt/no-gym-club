@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server';
+import { Link } from '@/i18n/navigation';
 import { createClient } from '@/lib/supabase/server';
 import { getFlag } from '@/lib/flags';
 import { resolveExerciseGif } from '@/lib/exercises/resolve-media';
@@ -7,17 +8,17 @@ import SessionDoneScreen from '@/components/session/SessionDoneScreen';
 import type { SessionData, SessionExercise } from '@/lib/types/session';
 
 export default async function SessionPage({
-  params: { id },
+  params: { locale, id },
 }: {
-  params: { id: string };
+  params: { locale: string; id: string };
 }) {
+  const t = await getTranslations({ locale, namespace: 'session' });
   const showRunner = getFlag('session_runner');
 
   if (!showRunner) {
-    const t = await getTranslations({ locale: 'es', namespace: 'session' });
     return (
       <div className="flex items-center justify-center py-24">
-        <p className="text-lg text-text-muted">{t('fallback')}</p>
+        <p className="font-body-md text-body-md text-text-muted">{t('fallback')}</p>
       </div>
     );
   }
@@ -29,8 +30,14 @@ export default async function SessionPage({
 
   if (!user) {
     return (
-      <div className="flex items-center justify-center py-24">
-        <p className="text-negative-soft text-sm">Unauthorized</p>
+      <div className="flex-grow flex flex-col items-center justify-center gap-md px-margin-mobile py-24 text-center">
+        <p className="font-body-md text-body-md text-error break-words">{t('unauthorized')}</p>
+        <Link
+          href="/dashboard"
+          className="inline-flex items-center justify-center min-h-[48px] px-lg rounded bg-control-bg text-control-fg font-label-bold text-label-bold"
+        >
+          {t('backToPanel')}
+        </Link>
       </div>
     );
   }
@@ -44,10 +51,14 @@ export default async function SessionPage({
 
   if (error || !session) {
     return (
-      <div className="flex items-center justify-center py-24">
-        <p className="text-negative-soft text-sm">
-          Session not found
-        </p>
+      <div className="flex-grow flex flex-col items-center justify-center gap-md px-margin-mobile py-24 text-center">
+        <p className="font-body-md text-body-md text-error break-words">{t('notFound')}</p>
+        <Link
+          href="/dashboard"
+          className="inline-flex items-center justify-center min-h-[48px] px-lg rounded bg-control-bg text-control-fg font-label-bold text-label-bold"
+        >
+          {t('backToPanel')}
+        </Link>
       </div>
     );
   }

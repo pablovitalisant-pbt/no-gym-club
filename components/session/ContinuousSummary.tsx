@@ -59,66 +59,88 @@ export default function ContinuousSummary({
   const greeting = greetingText(t.raw('summaryGreeting'), displayName);
 
   return (
-    <div className="flex-grow flex flex-col px-margin-mobile py-8 space-y-md text-on-surface bg-background">
-      <h2 className="text-3xl font-bold break-words text-on-surface">{t('summaryTitle')}</h2>
-      {greeting && <p className="text-lg text-on-surface">{greeting}</p>}
-      <p className="text-base text-on-surface">{t('summaryIntro')}</p>
+    <div className="flex-grow flex flex-col px-margin-mobile py-md space-y-md text-on-surface bg-background">
+      <h2 className="font-headline-lg text-headline-lg break-words text-on-surface">
+        {t('summaryTitle')}
+      </h2>
+      {greeting && <p className="font-body-lg text-body-lg text-on-surface break-words">{greeting}</p>}
+      <p className="font-body-md text-body-md text-on-surface">{t('summaryIntro')}</p>
 
-      <div className="w-full max-w-sm mx-auto space-y-md">
-        {targets.map((target) => (
-          <div key={target.index} className="border-2 border-outline-variant bg-card rounded-xl p-4">
-            <p className="text-xl font-bold text-on-surface">{displayExerciseName(target.exercise)}</p>
-            <p className="font-mono text-base text-on-surface mb-3">
-              {target.sets} x {target.reps}
-            </p>
-            <div className="flex flex-wrap gap-2">
-              {(inputs[target.index] ?? []).map((value, slot) => {
-                const setN = target.bilateral ? Math.floor(slot / 2) + 1 : slot + 1;
-                const sideN = target.bilateral ? (slot % 2 === 0 ? 1 : 2) : null;
-                return (
-                  <label key={slot} className="flex flex-col items-center gap-1">
-                    <span className="text-sm font-bold text-on-surface">
-                      S{setN}
-                      {sideN ? `·${sideN}` : ''}
-                    </span>
-                    <input
-                      type="text"
-                      inputMode="numeric"
-                      pattern="[0-9]*"
-                      placeholder="0"
-                      value={value}
-                      onChange={(e) =>
-                        setInputs((prev) => ({
-                          ...prev,
-                          [target.index]: prev[target.index].map((v, j) =>
-                            j === slot ? e.target.value : v,
-                          ),
-                        }))
-                      }
-                      className="min-w-[64px] min-h-[56px] w-[64px] border-2 border-outline-variant bg-surface-900 text-center text-[22px] font-bold text-on-surface outline-none focus:border-control-bg"
-                    />
-                  </label>
-                );
-              })}
-            </div>
+      {targets.length === 0 ? (
+        <div className="w-full max-w-sm mx-auto space-y-md text-center">
+          <p className="font-body-md text-body-md text-on-surface">{t('summaryEmpty')}</p>
+          <button
+            type="button"
+            onClick={onDone}
+            className="w-full min-h-[56px] rounded bg-control-bg text-control-fg font-label-bold text-title"
+          >
+            {t('continue')}
+          </button>
+        </div>
+      ) : (
+        <>
+          <div className="w-full max-w-sm mx-auto space-y-md">
+            {targets.map((target) => (
+              <div
+                key={target.index}
+                className="border border-outline-variant bg-surface-800 rounded p-md"
+              >
+                <p className="font-title text-title text-on-surface break-words">
+                  {displayExerciseName(target.exercise)}
+                </p>
+                <p className="font-mono-data text-mono-data text-on-surface-variant mb-3 break-words">
+                  {target.sets} x {target.reps}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {(inputs[target.index] ?? []).map((value, slot) => {
+                    const setN = target.bilateral ? Math.floor(slot / 2) + 1 : slot + 1;
+                    const sideN = target.bilateral ? (slot % 2 === 0 ? 1 : 2) : null;
+                    return (
+                      <label key={slot} className="flex flex-col items-center gap-1">
+                        <span className="font-label-bold text-body-md text-on-surface tabular-nums break-words">
+                          {t('setNumber', { n: setN })}
+                          {sideN ? `·${sideN}` : ''}
+                        </span>
+                        <input
+                          type="text"
+                          inputMode="numeric"
+                          pattern="[0-9]*"
+                          placeholder="0"
+                          value={value}
+                          onChange={(e) =>
+                            setInputs((prev) => ({
+                              ...prev,
+                              [target.index]: prev[target.index].map((v, j) =>
+                                j === slot ? e.target.value : v,
+                              ),
+                            }))
+                          }
+                          className="min-w-[64px] min-h-[56px] w-[64px] rounded border border-outline-variant bg-surface-900 text-center font-headline-md text-headline-md tabular-nums text-on-surface outline-none focus:border-control-bg"
+                        />
+                      </label>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
           </div>
-        ))}
-      </div>
 
-      {saveError && (
-        <p role="alert" className="text-base font-bold text-error text-center">
-          {t('summarySaveError')}
-        </p>
+          {saveError && (
+            <p role="alert" className="font-body-md text-body-md text-error text-center break-words">
+              {t('summarySaveError')}
+            </p>
+          )}
+
+          <button
+            type="button"
+            onClick={handleSave}
+            disabled={saving || saved}
+            className="w-full max-w-sm mx-auto min-h-[56px] rounded bg-control-bg text-control-fg font-label-bold text-title disabled:opacity-70"
+          >
+            {saving ? t('saving') : saved ? t('summarySaved') : t('summarySave')}
+          </button>
+        </>
       )}
-
-      <button
-        type="button"
-        onClick={handleSave}
-        disabled={saving || saved}
-        className="w-full max-w-sm mx-auto min-h-[56px] border-2 border-control-bg bg-control-bg text-control-fg text-lg font-bold uppercase disabled:opacity-70"
-      >
-        {saving ? t('saving') : saved ? t('summarySaved') : t('summarySave')}
-      </button>
     </div>
   );
 }

@@ -184,7 +184,7 @@ describe('v3-05 · ContinuousSummary visual', () => {
   const summary = src('components/session/ContinuousSummary.tsx');
 
   it('título grande, sin verde, con quiebre de línea', () => {
-    expect(summary).toContain('text-3xl');
+    expect(summary).toContain('text-headline-lg');
     expect(summary).toContain('break-words');
     expect(summary).not.toContain('text-green-500');
   });
@@ -192,8 +192,8 @@ describe('v3-05 · ContinuousSummary visual', () => {
   it('cajas de serie grandes y etiquetas S1..', () => {
     expect(summary).toContain('min-w-[64px]');
     expect(summary).toContain('min-h-[56px]');
-    expect(summary).toContain('text-[22px]');
-    expect(summary).toContain('S{');
+    expect(summary).toContain('text-headline-md');
+    expect(summary).toContain('setNumber');
     expect(summary).not.toContain('w-20');
     expect(summary).not.toContain('brutalist-border');
   });
@@ -217,7 +217,7 @@ describe('v3-05 · LogForm RPE', () => {
   it('rejilla 5x2 con botones de 56px y número grande', () => {
     expect(form).toContain('grid-cols-5');
     expect(form).toContain('min-h-[56px]');
-    expect(form).toContain('text-xl');
+    expect(form).toContain('text-headline-md');
     expect(form).not.toContain('w-9');
   });
 
@@ -241,15 +241,15 @@ describe('v3-05 · LogForm RPE', () => {
 describe('v3-05 · SessionDoneScreen', () => {
   const path = 'components/session/SessionDoneScreen.tsx';
 
-  it('existe con check grande y acciones primaria/secundaria', () => {
+  it('existe con check grande y una sola acción primaria', () => {
     expect(existsSync(resolve(root, path))).toBe(true);
     const screen = src(path);
     expect(screen).toContain('CheckCircle');
     expect(screen).toContain('doneTitle');
     expect(screen).toContain('backToPanel');
-    expect(screen).toContain('viewCalendar');
-    expect(screen).toContain('min-h-[56px]');
-    expect(screen).toContain('text-lg');
+    expect(screen.match(/<Link/g) ?? []).toHaveLength(1);
+    expect(screen).toContain('min-h-[64px]');
+    expect(screen).toContain('text-body-lg');
   });
 });
 
