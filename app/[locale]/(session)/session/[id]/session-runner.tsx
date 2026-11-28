@@ -17,6 +17,7 @@ import SessionDoneScreen from '@/components/session/SessionDoneScreen';
 import { greetingText } from '@/lib/settings/greeting';
 import type { SessionData } from '@/lib/types/session';
 import { displayExerciseName } from '@/lib/exercises/display-name';
+import { resolveDisplayName, type MediaIndex } from '@/lib/exercises/media-index';
 import { flattenSession, type SessionSection } from '@/lib/session/flatten';
 import { startOptions, resumeRunnerState } from '@/lib/session/continuous-view';
 import { buildTimeline } from '@/lib/session/continuous';
@@ -54,6 +55,7 @@ export default function SessionRunner({
   displayName = null,
   planDayIndex = null,
   serverRow = { completed_at: null, rpe: null },
+  mediaIndex,
 }: {
   sessionId: string;
   session: SessionData;
@@ -61,11 +63,15 @@ export default function SessionRunner({
   displayName?: string | null;
   planDayIndex?: number | null;
   serverRow?: { completed_at: string | null; rpe: number | null };
+  mediaIndex?: MediaIndex;
 }) {
   const t = useTranslations('session');
   const locale = useLocale();
   const router = useRouter();
   const allExercises = flattenSession(session);
+  // Solo muestra: los nombres guardados en log_data siguen siendo los originales.
+  const resolveName = (name: string) =>
+    mediaIndex ? resolveDisplayName(name, locale, mediaIndex) : displayExerciseName(name);
 
   const [state, setState] = useState<RunnerState>('idle');
   const [index, setIndex] = useState(0);
@@ -382,6 +388,7 @@ export default function SessionRunner({
           sessionId={sessionId}
           exercises={allExercises}
           audioEnabled={audioEnabled}
+          resolveName={resolveName}
           onComplete={(reps) => {
             recordedRepsRef.current = reps;
             setRecordedReps(reps);
@@ -406,6 +413,7 @@ export default function SessionRunner({
           exercises={allExercises}
           displayName={displayName}
           recorded={recordedReps}
+          resolveName={resolveName}
           onDone={() => setState('done')}
         />
       )}
@@ -420,12 +428,13 @@ export default function SessionRunner({
           onImageError={() => setImageError(true)}
           onStartTimer={handleStartTimer}
           onDone={handleDone}
+          resolveName={resolveName}
         />
       )}
 
       {/* Timing: Countdown for timed exercises */}
       {state === 'timing' && (
-        <TimingScreen side={side} timingSeconds={timingSeconds} current={current} nextEx={nextEx} />
+        <TimingScreen side={side} timingSeconds={timingSeconds} current={current} nextEx={nextEx} resolveName={resolveName} />
       )}
 
       {/* Reps: Input actual reps for sets/reps exercises */}
@@ -435,6 +444,7 @@ export default function SessionRunner({
           repsInputs={repsInputs}
           setRepsInputs={setRepsInputs}
           onConfirm={handleConfirmReps}
+          resolveName={resolveName}
         />
       )}
 
@@ -446,6 +456,7 @@ export default function SessionRunner({
           restDisplay={restDisplay}
           nextEx={nextEx}
           onSkip={handleSkipRest}
+          resolveName={resolveName}
         />
       )}
 

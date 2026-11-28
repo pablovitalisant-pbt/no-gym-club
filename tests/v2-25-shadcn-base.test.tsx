@@ -64,7 +64,7 @@ const EXISTING_LIGHT = {
   primary: '194 65 12',
   'on-primary': '255 255 255',
   'primary-container': '194 65 12',
-  'on-primary-container': '26 5 0',
+  'on-primary-container': '255 255 255',
   outline: '226 224 217',
   'outline-variant': '214 211 203',
   error: '185 28 28',

@@ -3,6 +3,7 @@ import { Link } from '@/i18n/navigation';
 import { createClient } from '@/lib/supabase/server';
 import { getFlag } from '@/lib/flags';
 import { resolveExerciseGif } from '@/lib/exercises/resolve-media';
+import { buildMediaIndex } from '@/lib/exercises/media-index';
 import SessionRunner from './session-runner';
 import SessionDoneScreen from '@/components/session/SessionDoneScreen';
 import type { SessionData, SessionExercise } from '@/lib/types/session';
@@ -66,7 +67,7 @@ export default async function SessionPage({
   // Enrich exercises with GIFs from catalog
   const { data: catalog } = await supabase
     .from('exercises')
-    .select('name_en, gif_url')
+    .select('name_en, name_es, slug, gif_url')
     .not('gif_url', 'is', null);
 
   const { data: profile } = await supabase
@@ -110,6 +111,7 @@ export default async function SessionPage({
       displayName={profile?.display_name ?? null}
       planDayIndex={session.plan_day_index ?? null}
       serverRow={{ completed_at: session.completed_at ?? null, rpe: session.rpe ?? null }}
+      mediaIndex={buildMediaIndex(catalog ?? [])}
       session={enriched}
     />
   );

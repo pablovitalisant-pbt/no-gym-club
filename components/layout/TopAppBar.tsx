@@ -1,6 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import { User } from 'lucide-react';
 import { Link, usePathname } from '@/i18n/navigation';
 import { isNavItemActive } from '@/lib/nav';
 
@@ -28,7 +29,7 @@ function AvatarBadge({
   }
   return (
     <span className="w-12 h-12 rounded-full bg-surface-800 border border-outline flex items-center justify-center font-label-bold text-label-sm text-primary">
-      {displayName?.trim().charAt(0) || '·'}
+      {displayName?.trim() ? displayName.trim().charAt(0) : <User size={24} aria-hidden="true" />}
     </span>
   );
 }

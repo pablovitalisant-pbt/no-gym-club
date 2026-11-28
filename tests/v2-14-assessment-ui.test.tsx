@@ -60,8 +60,9 @@ describe('Slice v2-14 — indicador, días y botones', () => {
     expect(html).toContain('min-h-[56px]');
   });
 
-  it('Button secundario: borde visible', () => {
+  it('Button secundario: relleno de superficie, sin borde grueso', () => {
     const html = renderToStaticMarkup(<Button variant="secondary">Atrás</Button>);
-    expect(html).toContain('border-2');
+    expect(html).toContain('bg-surface-700');
+    expect(html).not.toContain('border-2');
   });
 });

@@ -42,11 +42,12 @@ describe('v2-26 — Bug #12: Button no pisa su className', () => {
     expect(cls).not.toContain('px-6');
   });
 
-  it('secondary con className conserva el borde de la variante', () => {
+  it('secondary con className usa relleno sin borde grueso', () => {
     const html = renderToStaticMarkup(<Button variant="secondary" className="w-full">Entrar</Button>);
     const cls = classAttr(html);
-    expect(cls).toContain('border-2');
-    expect(cls).toContain('border-text-primary');
+    expect(cls).toContain('bg-surface-700');
+    expect(cls).toContain('text-text-primary');
+    expect(cls).not.toContain('border-2');
     expect(cls).toContain('w-full');
   });
 

@@ -12,11 +12,13 @@ export default function RunnerRepsScreen({
   repsInputs,
   setRepsInputs,
   onConfirm,
+  resolveName = displayExerciseName,
 }: {
   current: FlatExercise;
   repsInputs: string[];
   setRepsInputs: Dispatch<SetStateAction<string[]>>;
   onConfirm: () => void;
+  resolveName?: (name: string) => string;
 }) {
   const t = useTranslations('session');
   return (
@@ -26,7 +28,7 @@ export default function RunnerRepsScreen({
       </p>
 
       <h2 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
-        {displayExerciseName(current.exercise)}
+        {resolveName(current.exercise)}
       </h2>
 
       <p className="font-body-md text-body-md text-on-surface-variant">

@@ -21,9 +21,16 @@ interface Props {
   exercises: FlatExercise[];
   audioEnabled: boolean;
   onComplete: (reps: Record<string, string>) => void;
+  resolveName?: (name: string) => string;
 }
 
-export default function ContinuousPlayer({ sessionId, exercises, audioEnabled, onComplete }: Props) {
+export default function ContinuousPlayer({
+  sessionId,
+  exercises,
+  audioEnabled,
+  onComplete,
+  resolveName = displayExerciseName,
+}: Props) {
   const t = useTranslations('session');
 
   // El resumen es la única vía de guardado del corrido: guarda las reps finales.
@@ -37,8 +44,8 @@ export default function ContinuousPlayer({ sessionId, exercises, audioEnabled, o
   if (!p.info || !p.segment) return <div className="flex-grow bg-background" />;
 
   const { info, segment } = p;
-  const name = displayExerciseName(info.exerciseName);
-  const nextName = info.nextLabel ? displayExerciseName(info.nextLabel) : null;
+  const name = resolveName(info.exerciseName);
+  const nextName = info.nextLabel ? resolveName(info.nextLabel) : null;
   const repsEntry = segment.kind === 'reps' ? segment : null;
   const repsKey = repsEntry ? repsKeyForSegment(repsEntry) : null;
   const prescribed = exercises[repsEntry?.exerciseIndex ?? -1]?.reps ?? '';

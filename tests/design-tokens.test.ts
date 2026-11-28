@@ -259,6 +259,7 @@ describe('D2 — contraste calculado desde globals.css', () => {
     ['text-muted', 'surface'],
     ['accent', 'background'],
     ['on-primary', 'accent'],
+    ['on-primary-container', 'primary-container'],
     ['error', 'background'],
     ['on-error', 'error'],
     ['success', 'background'],

@@ -15,6 +15,7 @@ export default function ActiveScreen({
   onImageError,
   onStartTimer,
   onDone,
+  resolveName = displayExerciseName,
 }: {
   current: FlatExercise;
   index: number;
@@ -23,6 +24,7 @@ export default function ActiveScreen({
   onImageError: () => void;
   onStartTimer: () => void;
   onDone: () => void;
+  resolveName?: (name: string) => string;
 }) {
   const t = useTranslations('session');
   const [showTechnique, setShowTechnique] = useState(false);
@@ -40,7 +42,7 @@ export default function ActiveScreen({
 
       {/* Exercise name */}
       <h2 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-1">
-        {displayExerciseName(current.exercise)}
+        {resolveName(current.exercise)}
       </h2>
 
       {/* Exercise image / placeholder */}
@@ -48,7 +50,7 @@ export default function ActiveScreen({
         {current.gif_url && !imageError ? (
           <img
             src={current.gif_url}
-            alt={displayExerciseName(current.exercise)}
+            alt={resolveName(current.exercise)}
             className="w-48 h-48 object-contain rounded-lg"
             onError={onImageError}
           />

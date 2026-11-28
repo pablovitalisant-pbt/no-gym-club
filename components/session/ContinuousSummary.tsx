@@ -19,6 +19,7 @@ interface Props {
   displayName?: string | null;
   /** Reps registradas durante el corrido, para prellenar las cajas. */
   recorded?: Record<string, string> | null;
+  resolveName?: (name: string) => string;
 }
 
 /** Cierre del modo de corrido: reps por serie editables y luego el RPE. */
@@ -28,6 +29,7 @@ export default function ContinuousSummary({
   onDone,
   displayName = null,
   recorded = null,
+  resolveName = displayExerciseName,
 }: Props) {
   const t = useTranslations('session');
   const targets = repsTargets(exercises);
@@ -86,7 +88,7 @@ export default function ContinuousSummary({
                 className="border border-outline-variant bg-surface-800 rounded p-md"
               >
                 <p className="font-title text-title text-on-surface break-words">
-                  {displayExerciseName(target.exercise)}
+                  {resolveName(target.exercise)}
                 </p>
                 <p className="font-mono-data text-mono-data text-on-surface-variant mb-3 break-words">
                   {target.sets} x {target.reps}

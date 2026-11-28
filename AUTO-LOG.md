@@ -142,3 +142,5 @@ Registro de slices ejecutados en Modo PowerShell (Director → Programador). Una
 - 2026-11-28: c8a verificado en verde (typecheck/lint/test/build=0, diseno=OK;  2 files changed, 22 insertions(+), 2 deletions(-)). Commit local de la cadena del Director; revision visual por pantalla al cerrar el ciclo.
 - 2026-11-28: c8b verificado en verde (typecheck/lint/test/build=0, diseno=OK;  9 files changed, 156 insertions(+), 382 deletions(-)). Commit local de la cadena del Director; revision visual por pantalla al cerrar el ciclo.
 - 2026-11-28: c8c verificado en verde (typecheck/lint/test/build=0, diseno=OK;  6 files changed, 58 insertions(+), 229 deletions(-)). Commit local de la cadena del Director; revision visual por pantalla al cerrar el ciclo.
+
+- 2026-11-28 c9 pulido tras revision visual: contraste on-primary-container claro, filtros de ejercicios plegados, boton secundario sin borde grueso, nombres localizados en el motor de sesion, avatar sin nombre con icono. Verificado: tsc/lint/test(1349)/build=0, diseno=OK. Omitido: boton Siguiente del assessment (test c3b lo exige deshabilitado).

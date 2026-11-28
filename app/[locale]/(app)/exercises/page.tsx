@@ -41,6 +41,7 @@ export default async function ExercisesPage({
   const q = (searchParams.q ?? '').slice(0, 80).trim();
   const category = CATEGORIES.includes(searchParams.category as (typeof CATEGORIES)[number]) ? searchParams.category : undefined;
   const difficulty = DIFFICULTIES.includes(searchParams.difficulty as (typeof DIFFICULTIES)[number]) ? searchParams.difficulty : undefined;
+  const activeFilterCount = [category, difficulty].filter(Boolean).length;
 
   // ponytail: catálogo pequeño, una query y filtrado en memoria; pasar a .ilike/.eq server-side si supera ~1000 filas.
   const supabase = createClient();
@@ -78,22 +79,28 @@ export default async function ExercisesPage({
         <Button type="submit">{t('searchAction')}</Button>
       </form>
 
-      <div className="space-y-md">
-        <div>
-          <h2 className="mb-2 font-label-bold text-label-bold text-on-surface-variant">{t('filterCategory')}</h2>
-          <div className="flex flex-wrap gap-2">
-            {chip(t('allCategories'), searched.length, catalogHref(locale, { q, difficulty }), !category)}
-            {CATEGORIES.map((value) => chip(t(`categories.${value}`), categoryCounts[value], catalogHref(locale, { q, category: value, difficulty }), category === value))}
+      <details open={activeFilterCount > 0} className="rounded border border-outline-variant bg-surface-800 p-md">
+        <summary className="flex min-h-[48px] cursor-pointer list-none items-center font-label-bold text-label-bold text-on-surface">
+          {t('filters')}
+          {activeFilterCount > 0 && ` (${activeFilterCount})`}
+        </summary>
+        <div className="space-y-md pt-sm">
+          <div>
+            <h2 className="mb-2 font-label-bold text-label-bold text-on-surface-variant">{t('filterCategory')}</h2>
+            <div className="flex flex-wrap gap-2">
+              {chip(t('allCategories'), searched.length, catalogHref(locale, { q, difficulty }), !category)}
+              {CATEGORIES.map((value) => chip(t(`categories.${value}`), categoryCounts[value], catalogHref(locale, { q, category: value, difficulty }), category === value))}
+            </div>
+          </div>
+          <div>
+            <h2 className="mb-2 font-label-bold text-label-bold text-on-surface-variant">{t('filterDifficulty')}</h2>
+            <div className="flex flex-wrap gap-2">
+              {chip(t('allDifficulties'), searched.length, catalogHref(locale, { q, category }), !difficulty)}
+              {DIFFICULTIES.map((value) => chip(t(`difficulties.${value}`), difficultyCounts[value], catalogHref(locale, { q, category, difficulty: value }), difficulty === value))}
+            </div>
           </div>
         </div>
-        <div>
-          <h2 className="mb-2 font-label-bold text-label-bold text-on-surface-variant">{t('filterDifficulty')}</h2>
-          <div className="flex flex-wrap gap-2">
-            {chip(t('allDifficulties'), searched.length, catalogHref(locale, { q, category }), !difficulty)}
-            {DIFFICULTIES.map((value) => chip(t(`difficulties.${value}`), difficultyCounts[value], catalogHref(locale, { q, category, difficulty: value }), difficulty === value))}
-          </div>
-        </div>
-      </div>
+      </details>
 
       <p aria-live="polite" className="font-body-md text-on-surface-variant">{t('resultsCount', { count: visible.length })}</p>
 

@@ -4,6 +4,7 @@ import { useState, type ReactNode } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link, usePathname, useRouter as useIntlRouter } from '@/i18n/navigation';
 import { useRouter } from 'next/navigation';
+import { User } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import ThemeSelector from '@/components/settings/ThemeSelector';
 import { useAudioPreference } from '@/lib/useAudioPreference';
@@ -40,7 +41,7 @@ function Avatar({ url, name }: { url: string | null; name: string | null }) {
   }
   return (
     <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border-2 border-outline bg-surface-800 font-headline-md text-headline-md text-primary">
-      {name?.trim().charAt(0) || '?'}
+      {name?.trim() ? name.trim().charAt(0) : <User size={32} aria-hidden="true" />}
     </div>
   );
 }

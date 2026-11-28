@@ -12,12 +12,14 @@ export default function RunnerRestScreen({
   restDisplay,
   nextEx,
   onSkip,
+  resolveName = displayExerciseName,
 }: {
   restSeconds: number;
   prescribedRest: number;
   restDisplay: string;
   nextEx: FlatExercise | undefined;
   onSkip: () => void;
+  resolveName?: (name: string) => string;
 }) {
   const t = useTranslations('session');
   return (
@@ -44,7 +46,7 @@ export default function RunnerRestScreen({
             {t('nextExercise')}
           </p>
           <h3 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
-            {displayExerciseName(nextEx.exercise)}
+            {resolveName(nextEx.exercise)}
           </h3>
           {nextEx.sets != null && nextEx.reps && (
             <p className="font-mono-data text-mono-data text-on-surface mt-2">

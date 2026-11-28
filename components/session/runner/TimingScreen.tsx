@@ -10,11 +10,13 @@ export default function TimingScreen({
   timingSeconds,
   current,
   nextEx,
+  resolveName = displayExerciseName,
 }: {
   side: 1 | 2 | null;
   timingSeconds: number;
   current: FlatExercise | undefined;
   nextEx: FlatExercise | undefined;
+  resolveName?: (name: string) => string;
 }) {
   const t = useTranslations('session');
   return (
@@ -37,12 +39,12 @@ export default function TimingScreen({
       </div>
 
       <p className="font-headline-md text-headline-md text-on-surface mt-md">
-        {current && displayExerciseName(current.exercise)}
+        {current && resolveName(current.exercise)}
       </p>
 
       {nextEx && (
         <p className="font-body-md text-body-md text-on-surface-variant mt-sm">
-          {t('nextExercise')}: <span className="text-on-surface font-medium">{displayExerciseName(nextEx.exercise)}</span>
+          {t('nextExercise')}: <span className="text-on-surface font-medium">{resolveName(nextEx.exercise)}</span>
         </p>
       )}
     </div>

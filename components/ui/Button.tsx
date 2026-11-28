@@ -29,7 +29,7 @@ const base = 'inline-flex items-center justify-center px-6 py-3 min-h-[56px] tex
 
 const variants: Record<string, string> = {
   primary: 'bg-accent text-on-primary hover:bg-accent/90',
-  secondary: 'border-2 border-text-primary text-text-primary hover:bg-surface-800',
+  secondary: 'bg-surface-700 text-text-primary hover:bg-surface-700/80',
   ghost: 'border border-border text-text-primary hover:bg-surface-800',
 };
 
