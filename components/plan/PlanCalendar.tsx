@@ -26,11 +26,20 @@ export default function PlanCalendar({
 }) {
   const t = useTranslations('dashboard.plan');
   const blocks = buildCalendar(plan, currentDayIndex, completedDayIndexes, locale);
+  const currentPhase = Math.floor(currentDayIndex / 28);
+
+  const phaseTitle = (block: (typeof blocks)[number]) => {
+    const n = block.phaseIndex + 1;
+    if (!block.name) return t('phaseFallback', { n });
+    // Evita "Fase 1 · Fase 1": si el nombre ya trae su número, se usa tal cual.
+    const numbered = new RegExp(`^(fase|phase)\\s*${n}\\b`, 'i').test(block.name);
+    return numbered ? block.name : t('phaseHeader', { n, name: block.name });
+  };
 
   const content = (
       <div className={inline ? 'bg-surface-800 brutalist-border p-sm md:p-md' : 'max-w-3xl mx-auto bg-surface-800 brutalist-border p-sm md:p-md'}>
         <div className="flex items-center justify-between mb-md">
-          <h2 className={`font-headline-md text-headline-md text-on-surface ${inline ? '' : 'uppercase'}`}>
+          <h2 className="font-headline-md text-headline-md text-on-surface">
             {t('calendar')}
           </h2>
           {onClose && (
@@ -46,13 +55,15 @@ export default function PlanCalendar({
         </div>
 
         {blocks.map((block) => (
-          <section key={block.phaseIndex} className="mb-md last:mb-0">
-            <h3 className={`font-label-bold text-label-bold text-primary mb-sm ${inline ? '' : 'uppercase'}`}>
-              {block.name
-                ? t('phaseHeader', { n: block.phaseIndex + 1, name: block.name })
-                : t('phaseFallback', { n: block.phaseIndex + 1 })}
-            </h3>
-            <div className="grid grid-cols-7 gap-1">
+          <details
+            key={block.phaseIndex}
+            open={block.phaseIndex === currentPhase}
+            className="mb-md last:mb-0"
+          >
+            <summary className="flex min-h-[48px] cursor-pointer list-none items-center font-label-bold text-label-bold text-primary">
+              {phaseTitle(block)}
+            </summary>
+            <div className="grid grid-cols-7 gap-1 pt-sm">
               {block.cells.map((cell) => {
                 const status = cell.completed
                   ? t('statusDone')
@@ -92,7 +103,7 @@ export default function PlanCalendar({
                 {t('phaseNotGenerated')}
               </p>
             )}
-          </section>
+          </details>
         ))}
       </div>
   );

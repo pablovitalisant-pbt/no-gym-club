@@ -174,8 +174,8 @@
       "statusCurrent": "actual",
       "statusRest": "descanso",
       "statusPending": "pendiente",
-      "phaseHeader": "FASE {n} · {name}",
-      "phaseFallback": "FASE {n}",
+      "phaseHeader": "Fase {n} · {name}",
+      "phaseFallback": "Fase {n}",
       "todayTitle": "Entrenamiento de hoy",
       "todayRestTitle": "Hoy descansas",
       "startTraining": "Empezar entrenamiento",
@@ -532,6 +532,9 @@
       "focusNotes": "Algo más que quieras contarnos",
       "focusNotesPlaceholder": "Ej.: quiero mi primera dominada estricta",
       "outOfRange": "Valor entre {min} y {max}",
+      "requiredAge": "Ingresa tu edad",
+      "requiredWeight": "Ingresa tu peso",
+      "requiredHeight": "Ingresa tu altura",
       "charCount": "{count}/300"
     },
     "equipment": {

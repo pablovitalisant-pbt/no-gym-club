@@ -96,10 +96,11 @@ describe('rangos del perfil (P-20261122-0006-1)', () => {
 });
 
 describe('paso de perfil — peso 1000 (EXP-1)', () => {
-  it('muestra el error de rango bajo el peso y deshabilita Siguiente', () => {
+  it('muestra el error de rango bajo el peso y no avanza', () => {
     const html = renderAbout({ weight: '1000' });
     expect(html).toContain('Valor entre 30 y 250');
-    expect(nextButtonIsDisabled(html)).toBe(true);
+    // c10: Siguiente ya no nace deshabilitado; valida al pulsarlo y no avanza.
+    expect(nextButtonIsDisabled(html)).toBe(false);
   });
 
   it('con datos validos no muestra error y habilita Siguiente', () => {

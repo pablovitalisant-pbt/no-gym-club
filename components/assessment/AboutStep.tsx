@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/Button';
 import { ArrowRight } from 'lucide-react';
-import { PROFILE_RANGES, inProfileRange } from '@/lib/assessment/validate';
+import { PROFILE_RANGES, inProfileRange, invalidProfileFields } from '@/lib/assessment/validate';
 
 interface Props {
   displayName: string;
@@ -21,6 +21,7 @@ interface Props {
 export function AboutStep(p: Props) {
   const t = useTranslations('assessment');
   const [touched, setTouched] = useState(false);
+  const [attempted, setAttempted] = useState(false);
   const summaryRef = useRef<HTMLDivElement>(null);
   const inputCls =
     'w-full min-h-[56px] rounded border border-border bg-surface-900 px-4 text-on-surface font-mono-data text-body-md focus:border-accent focus:outline-none';
@@ -30,18 +31,26 @@ export function AboutStep(p: Props) {
     value !== '' && !inProfileRange(field, value)
       ? t('profile.outOfRange', PROFILE_RANGES[field])
       : null;
-  const ageError = rangeError('age', p.age);
-  const weightError = rangeError('weight_kg', p.weight);
-  const heightError = rangeError('height_cm', p.height);
+  const requiredError = (value: string, key: 'requiredAge' | 'requiredWeight' | 'requiredHeight') =>
+    attempted && value === '' ? t(`profile.${key}`) : null;
+  const ageError = rangeError('age', p.age) ?? requiredError(p.age, 'requiredAge');
+  const weightError = rangeError('weight_kg', p.weight) ?? requiredError(p.weight, 'requiredWeight');
+  const heightError = rangeError('height_cm', p.height) ?? requiredError(p.height, 'requiredHeight');
   const invalid = [
     ageError && { id: 'age', label: t('profile.age'), message: ageError },
     weightError && { id: 'weight', label: t('profile.weight'), message: weightError },
     heightError && { id: 'height', label: t('profile.height'), message: heightError },
   ].filter((e): e is { id: string; label: string; message: string } => Boolean(e));
-  const canContinue =
-    inProfileRange('age', p.age) &&
-    inProfileRange('weight_kg', p.weight) &&
-    inProfileRange('height_cm', p.height);
+
+  function handleNext() {
+    const first = invalidProfileFields({ age: p.age, weight: p.weight, height: p.height })[0];
+    if (!first) {
+      p.onNext();
+      return;
+    }
+    setAttempted(true);
+    document.getElementById(first)?.focus();
+  }
 
   useEffect(() => {
     if (touched) summaryRef.current?.focus();
@@ -151,7 +160,7 @@ export function AboutStep(p: Props) {
       </div>
 
       <div className="pt-lg">
-        <Button type="button" variant="primary" onClick={p.onNext} disabled={!canContinue} iconRight={ArrowRight} className="w-full">
+        <Button type="button" variant="primary" onClick={handleNext} iconRight={ArrowRight} className="w-full">
           {t('next')}
         </Button>
       </div>

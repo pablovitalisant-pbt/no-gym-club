@@ -4,7 +4,7 @@ import { useTranslations } from 'next-intl';
 import { Moon, Play } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { exerciseAmount } from '@/components/plan/PlanExerciseList';
-import { estimateSessionMinutes, sessionExercises } from '@/lib/plan/session-summary';
+import { estimateSessionMinutes, sectionExercises, sessionExercises, SESSION_SECTIONS } from '@/lib/plan/session-summary';
 import { resolveDisplayName, type MediaIndex } from '@/lib/exercises/media-index';
 import type { PlanDayView } from '@/lib/plan/day-view';
 
@@ -84,14 +84,27 @@ export default function TodayCard({
         <summary className="flex min-h-[48px] cursor-pointer list-none items-center text-label-bold text-text-primary">
           {th('planSummary', { count: exercises.length })}
         </summary>
-        <ul className="divide-y divide-border">
-          {exercises.map((ex, i) => (
-            <li key={i} className="flex items-center justify-between gap-sm py-xs text-label-sm">
-              <span className="text-on-surface">{resolveDisplayName(ex.exercise, locale, mediaIndex)}</span>
-              <span className="text-on-surface-variant">{exerciseAmount(ex)}</span>
-            </li>
-          ))}
-        </ul>
+        <div className="divide-y divide-border">
+          {SESSION_SECTIONS.map((section) => {
+            const items = sectionExercises(session, section);
+            if (!items.length) return null;
+            return (
+              <section key={section} className="py-xs">
+                <h3 className="py-xs font-label-bold text-label-sm text-on-surface-variant">
+                  {t(section)}
+                </h3>
+                <ul className="divide-y divide-border">
+                  {items.map((ex, i) => (
+                    <li key={i} className="flex items-center justify-between gap-sm py-xs text-label-sm">
+                      <span className="text-on-surface">{resolveDisplayName(ex.exercise, locale, mediaIndex)}</span>
+                      <span className="shrink-0 whitespace-nowrap text-on-surface-variant">{exerciseAmount(ex)}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            );
+          })}
+        </div>
       </details>
     </div>
   );

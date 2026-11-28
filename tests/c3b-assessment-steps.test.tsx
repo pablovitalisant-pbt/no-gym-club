@@ -194,14 +194,16 @@ describe('c3b — payload de saveProfile íntegro', () => {
 });
 
 describe('c3b — rangos siguen bloqueando con mensaje y resumen', () => {
-  it('peso fuera de rango muestra mensaje, resumen role=alert y bloquea Siguiente', () => {
+  it('peso fuera de rango muestra mensaje, resumen role=alert y no avanza', () => {
     const html = about({ weight: '1000' });
     expect(html).toContain('Valor entre 30 y 250');
     expect(html).toContain('role="alert"');
     expect(html).toContain('Revisa estos campos');
     expect(html).toContain('id="weight-error"');
     expect(html).toContain('aria-invalid="true"');
-    expect(nextDisabled(html)).toBe(true);
+    // c10: Siguiente ya no nace deshabilitado; al pulsarlo valida, muestra el
+    // error por campo y no avanza (ver tests/c10-pulido2.test.tsx).
+    expect(nextDisabled(html)).toBe(false);
   });
 
   it('con datos válidos no hay error y Siguiente queda habilitado', () => {

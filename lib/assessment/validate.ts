@@ -50,6 +50,20 @@ export function inProfileRange(field: ProfileRangeField, raw: string | number): 
   return n >= min && n <= max;
 }
 
+export type ProfileFieldId = 'age' | 'weight' | 'height';
+
+/** Campos del paso "Sobre ti" vacios o fuera de rango, en orden de formulario. */
+export function invalidProfileFields(
+  input: Record<ProfileFieldId, string>,
+): ProfileFieldId[] {
+  const fields: Array<[ProfileFieldId, ProfileRangeField]> = [
+    ['age', 'age'],
+    ['weight', 'weight_kg'],
+    ['height', 'height_cm'],
+  ];
+  return fields.filter(([id, field]) => !inProfileRange(field, input[id])).map(([id]) => id);
+}
+
 /** primer campo fuera de rango, o null si todos son validos. */
 export function profileRangeError(
   input: Record<ProfileRangeField, number>,

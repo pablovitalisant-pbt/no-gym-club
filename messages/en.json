@@ -174,8 +174,8 @@
       "statusCurrent": "current",
       "statusRest": "rest",
       "statusPending": "pending",
-      "phaseHeader": "PHASE {n} · {name}",
-      "phaseFallback": "PHASE {n}",
+      "phaseHeader": "Phase {n} · {name}",
+      "phaseFallback": "Phase {n}",
       "todayTitle": "Today's workout",
       "todayRestTitle": "Rest today",
       "startTraining": "Start workout",
@@ -532,6 +532,9 @@
       "focusNotes": "Anything else you want to tell us",
       "focusNotesPlaceholder": "E.g.: I want my first strict pull-up",
       "outOfRange": "Value between {min} and {max}",
+      "requiredAge": "Enter your age",
+      "requiredWeight": "Enter your weight",
+      "requiredHeight": "Enter your height",
       "charCount": "{count}/300"
     },
     "equipment": {
