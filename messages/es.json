@@ -228,7 +228,32 @@
     "progression": "▲ Progresión",
     "regression": "▼ Regresión",
     "backToCatalog": "Volver",
-    "linkedExercises": "{count} relacionado(s)"
+    "linkedExercises": "{count} relacionado(s)",
+    "searchLabel": "Buscar ejercicios",
+    "searchPlaceholder": "Nombre del ejercicio",
+    "searchAction": "Buscar",
+    "resultsCount": "{count, plural, one {# ejercicio} other {# ejercicios}}",
+    "emptyTitle": "No hay ejercicios con estos filtros",
+    "emptyBody": "Prueba con otra búsqueda o quita los filtros.",
+    "emptyAction": "Ver todos los ejercicios",
+    "loading": "Cargando catálogo…",
+    "errorTitle": "No se pudo cargar el catálogo",
+    "errorBody": "Revisa tu conexión e inténtalo de nuevo.",
+    "errorRetry": "Reintentar",
+    "categories": {
+      "push": "Empuje",
+      "pull": "Tirón",
+      "core": "Core",
+      "legs": "Piernas",
+      "cardio": "Cardio",
+      "mobility": "Movilidad",
+      "skill": "Habilidad"
+    },
+    "difficulties": {
+      "beginner": "Principiante",
+      "intermediate": "Intermedio",
+      "advanced": "Avanzado"
+    }
   },
   "weekly": {
     "fallback": "Reporte semanal — próximamente",

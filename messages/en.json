@@ -228,7 +228,32 @@
     "progression": "▲ Progression",
     "regression": "▼ Regression",
     "backToCatalog": "Back",
-    "linkedExercises": "{count} linked"
+    "linkedExercises": "{count} linked",
+    "searchLabel": "Search exercises",
+    "searchPlaceholder": "Exercise name",
+    "searchAction": "Search",
+    "resultsCount": "{count, plural, one {# exercise} other {# exercises}}",
+    "emptyTitle": "No exercises match these filters",
+    "emptyBody": "Try another search or clear the filters.",
+    "emptyAction": "View all exercises",
+    "loading": "Loading catalog…",
+    "errorTitle": "The catalog could not load",
+    "errorBody": "Check your connection and try again.",
+    "errorRetry": "Try again",
+    "categories": {
+      "push": "Push",
+      "pull": "Pull",
+      "core": "Core",
+      "legs": "Legs",
+      "cardio": "Cardio",
+      "mobility": "Mobility",
+      "skill": "Skill"
+    },
+    "difficulties": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    }
   },
   "weekly": {
     "fallback": "Weekly report — coming soon",
