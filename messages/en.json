@@ -19,6 +19,7 @@
     "exercisesTitle": "Exercise library",
     "exercisesBody": "Check the technique for every exercise in the catalog.",
     "exercisesCta": "View library",
+    "updateAssessment": "Update my assessment",
     "errorTitle": "We couldn't load your program",
     "errorBody": "Check your connection and try again.",
     "retry": "Retry"
@@ -657,8 +658,6 @@
     "soundSection": "Sound",
     "soundOn": "On",
     "soundOff": "Off",
-    "programSection": "Program",
-    "updateAssessment": "Update my assessment",
     "sectionAccount": "Account",
     "emailLabel": "Email",
     "sectionSession": "Session",

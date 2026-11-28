@@ -6,7 +6,6 @@ import { Link, usePathname, useRouter as useIntlRouter } from '@/i18n/navigation
 import { useRouter } from 'next/navigation';
 import { Button } from '@/components/ui/Button';
 import ThemeSelector from '@/components/settings/ThemeSelector';
-import RedoProgram from '@/components/plan/RedoProgram';
 import { useAudioPreference } from '@/lib/useAudioPreference';
 import { AVATAR_MAX_BYTES, validateAvatarFile } from '@/lib/settings/validate';
 import type { Theme } from '@/lib/theme';
@@ -25,8 +24,6 @@ interface Props {
   displayName: string | null;
   avatarUrl: string | null;
   initialTheme: Theme;
-  planId: string | null;
-  redoEnabled: boolean;
   showCommunity: boolean;
 }
 
@@ -319,19 +316,6 @@ export default function SettingsClient(p: Props) {
         <Button variant="ghost" onClick={() => void signOutAction(p.locale)}>
           {t('signOut')}
         </Button>
-      </Section>
-
-      <Section title={t('programSection')}>
-        {p.redoEnabled && p.planId ? (
-          <RedoProgram planId={p.planId} assessmentHref="/assessment" />
-        ) : (
-          <Link
-            href="/assessment"
-            className="inline-flex min-h-[48px] items-center text-label-sm text-on-surface-variant underline"
-          >
-            {t('updateAssessment')}
-          </Link>
-        )}
       </Section>
     </div>
   );

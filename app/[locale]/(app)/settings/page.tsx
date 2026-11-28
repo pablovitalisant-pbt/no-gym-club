@@ -39,19 +39,11 @@ export default async function SettingsPage({
     );
   }
 
-  const [{ data: profile }, { data: plan }] = await Promise.all([
-    supabase
-      .from('profiles')
-      .select('display_name, avatar_url, theme_preference')
-      .eq('id', user.id)
-      .maybeSingle(),
-    supabase
-      .from('training_plans')
-      .select('id')
-      .eq('user_id', user.id)
-      .eq('is_active', true)
-      .maybeSingle(),
-  ]);
+  const { data: profile } = await supabase
+    .from('profiles')
+    .select('display_name, avatar_url, theme_preference')
+    .eq('id', user.id)
+    .maybeSingle();
 
   return (
     <SettingsClient
@@ -61,8 +53,6 @@ export default async function SettingsPage({
       displayName={profile?.display_name ?? null}
       avatarUrl={profile?.avatar_url ?? null}
       initialTheme={isTheme(profile?.theme_preference) ? profile.theme_preference : 'dark'}
-      planId={plan?.id ?? null}
-      redoEnabled={getFlag('redo_program_plan')}
       showCommunity={getFlag('community')}
     />
   );

@@ -110,10 +110,13 @@ describe('Slice v2-06a — dashboard con plan v2', () => {
     expect(planSrc).toContain('!hasAssessment');
   });
 
-  it('Configuracion conserva RedoProgram y el enlace de actualizar evaluacion', () => {
+  it('Configuracion ya no ofrece RedoProgram: Programa vive en /program', () => {
     const src = read(settingsPath);
-    expect(src).toContain("import RedoProgram from '@/components/plan/RedoProgram'");
-    expect(src).toContain('<RedoProgram');
-    expect(src).toContain("t('updateAssessment')");
+    expect(src).not.toContain('RedoProgram');
+    expect(src).not.toContain("t('updateAssessment')");
+    const programSrc = read(resolve(root, 'app/[locale]/(app)/program/page.tsx'));
+    expect(programSrc).toContain("import RedoProgram from '@/components/plan/RedoProgram'");
+    expect(programSrc).toContain('<RedoProgram');
+    expect(programSrc).toContain("t('updateAssessment')");
   });
 });

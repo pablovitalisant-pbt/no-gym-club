@@ -1,7 +1,6 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { Settings } from 'lucide-react';
 import { Link, usePathname } from '@/i18n/navigation';
 import { isNavItemActive } from '@/lib/nav';
 
@@ -23,12 +22,12 @@ function AvatarBadge({
       <img
         src={avatarUrl}
         alt={displayName ?? ''}
-        className="w-9 h-9 rounded-full object-cover border border-outline"
+        className="w-12 h-12 rounded-full object-cover border border-outline"
       />
     );
   }
   return (
-    <span className="w-9 h-9 rounded-full bg-surface-800 border border-outline flex items-center justify-center font-label-bold text-label-sm text-primary">
+    <span className="w-12 h-12 rounded-full bg-surface-800 border border-outline flex items-center justify-center font-label-bold text-label-sm text-primary">
       {displayName?.trim().charAt(0) || '·'}
     </span>
   );
@@ -77,24 +76,12 @@ export default function TopAppBar({
           <Link
             href="/settings"
             aria-label={t('settings')}
-            className={`p-1 transition-colors duration-150 ${
-              pathname === '/settings'
-                ? 'text-primary'
-                : 'text-on-surface-variant hover:text-primary'
-            }`}
+            className="inline-flex min-h-[48px] min-w-[48px] items-center justify-center"
           >
-            <Settings size={20} />
-          </Link>
-        ) : null}
-
-        {displayName || avatarUrl ? (
-          showSettings ? (
-            <Link href="/settings" aria-label={t('settings')}>
-              <AvatarBadge displayName={displayName} avatarUrl={avatarUrl} />
-            </Link>
-          ) : (
             <AvatarBadge displayName={displayName} avatarUrl={avatarUrl} />
-          )
+          </Link>
+        ) : displayName || avatarUrl ? (
+          <AvatarBadge displayName={displayName} avatarUrl={avatarUrl} />
         ) : null}
       </div>
     </header>

@@ -3,6 +3,8 @@ import { getFlag } from '@/lib/flags';
 import { createClient } from '@/lib/supabase/server';
 import { Button } from '@/components/ui/Button';
 import PlanCalendarInline from '@/components/plan/PlanCalendarInline';
+import RedoProgram from '@/components/plan/RedoProgram';
+import { Link } from '@/i18n/navigation';
 import { parseDayParam } from '@/lib/plan/calendar';
 import type { PlanData, PlanRow } from '@/lib/types/plan';
 
@@ -55,6 +57,8 @@ export default async function ProgramPage({
     parqCleared = Boolean(profile?.par_q_cleared);
   }
 
+  const assessmentHref = parqCleared ? '/assessment/test' : '/assessment';
+
   return (
     <div className="space-y-lg">
       <h1 className="font-display-lg text-headline-md text-on-surface">{t('title')}</h1>
@@ -63,11 +67,22 @@ export default async function ProgramPage({
         locale={locale}
         plan={planRow}
         hasAssessment={hasAssessment}
-        assessmentHref={parqCleared ? '/assessment/test' : '/assessment'}
+        assessmentHref={assessmentHref}
         initialDay={parseDayParam(searchParams?.day)}
         startEnabled={getFlag('plan_session_runner')}
         generatingMessagesEnabled={getFlag('plan_generating_messages')}
       />
+
+      {getFlag('redo_program_plan') && planRow ? (
+        <RedoProgram planId={planRow.id} assessmentHref={assessmentHref} />
+      ) : (
+        <Link
+          href={assessmentHref}
+          className="inline-flex min-h-[48px] items-center text-label-sm text-on-surface-variant underline"
+        >
+          {t('updateAssessment')}
+        </Link>
+      )}
 
       <section className="brutalist-border bg-surface-800 p-sm md:p-md space-y-sm">
         <h2 className="font-headline-md text-headline-md text-on-surface">{t('exercisesTitle')}</h2>

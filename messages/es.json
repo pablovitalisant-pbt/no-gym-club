@@ -19,6 +19,7 @@
     "exercisesTitle": "Biblioteca de ejercicios",
     "exercisesBody": "Consulta la técnica de cada ejercicio del catálogo.",
     "exercisesCta": "Ver biblioteca",
+    "updateAssessment": "Actualizar mi evaluación",
     "errorTitle": "No pudimos cargar tu programa",
     "errorBody": "Revisa tu conexión e inténtalo de nuevo.",
     "retry": "Reintentar"
@@ -657,8 +658,6 @@
     "soundSection": "Sonido",
     "soundOn": "Activada",
     "soundOff": "Desactivada",
-    "programSection": "Programa",
-    "updateAssessment": "Actualizar mi evaluación",
     "sectionAccount": "Cuenta",
     "emailLabel": "Correo electrónico",
     "sectionSession": "Sesión",
