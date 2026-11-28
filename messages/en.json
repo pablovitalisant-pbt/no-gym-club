@@ -61,7 +61,17 @@
     "brandSubtitle": "Discipline / Action / Result",
     "error": {
       "required": "This field is required",
-      "passwordMismatch": "Passwords do not match"
+      "passwordMismatch": "Passwords do not match",
+      "invalidEmail": "Enter the full email, like you@example.com.",
+      "passwordShort": "The password needs at least 6 characters.",
+      "invalidCredentials": "That email and password don't match an account. Check them and try again.",
+      "emailNotConfirmed": "Your email isn't confirmed yet. Open the link we sent you and log in again.",
+      "userExists": "An account with that email already exists. Log in instead or use another email.",
+      "weakPassword": "That password is too weak. Use at least 6 characters with letters and numbers.",
+      "rateLimit": "Too many attempts in a row. Wait a few minutes and try again.",
+      "network": "We couldn't reach the server. Check your connection and try again.",
+      "generic": "We couldn't complete that action. Try again in a few seconds.",
+      "retry": "Try again"
     }
   },
   "dashboard": {
