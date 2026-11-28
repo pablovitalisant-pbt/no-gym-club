@@ -103,7 +103,7 @@ export default function ChatRoom({
   }
 
   return (
-    <div className="max-w-2xl space-y-md">
+    <div className="mx-auto max-w-2xl space-y-md">
       <ChatHeader
         otherUserId={otherUserId}
         name={otherName}
@@ -112,7 +112,7 @@ export default function ChatRoom({
       />
 
       {unavailable && (
-        <p role="alert" className="brutalist-border bg-surface-800 p-md text-error font-label-sm">
+        <p role="alert" className="rounded border border-outline-variant bg-surface-800 p-md text-error text-label-sm">
           {t('chatUnavailable')}
         </p>
       )}
@@ -125,7 +125,11 @@ export default function ChatRoom({
         onRetry={deliver}
       />
 
-      {error && <p className="text-error font-label-sm">{error}</p>}
+      {error && (
+        <p role="alert" className="text-error text-label-sm">
+          {error}
+        </p>
+      )}
 
       <ChatComposer
         draft={draft}

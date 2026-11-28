@@ -10,6 +10,9 @@ import type { CommunityConnection, CommunityPerson } from '@/lib/community/types
 export const dynamic = 'force-dynamic';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const BACK =
+  'inline-flex min-h-[48px] items-center rounded px-2 text-label-sm text-on-surface-variant hover:bg-surface-700 hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+const UNAVAILABLE = 'rounded border border-outline-variant bg-surface-800 p-md text-error text-label-sm';
 
 export default async function CommunityChatPage({
   params: { locale, connectionId },
@@ -21,7 +24,7 @@ export default async function CommunityChatPage({
   if (!getFlag('community') || !getFlag('community_chat')) {
     return (
       <div className="flex items-center justify-center py-24">
-        <p className="text-lg text-text-muted">{t('fallback')}</p>
+        <p className="text-lg text-on-surface-variant">{t('fallback')}</p>
       </div>
     );
   }
@@ -45,11 +48,11 @@ export default async function CommunityChatPage({
 
   if (!connection || connection.status !== 'accepted') {
     return (
-      <div className="max-w-2xl space-y-md">
-        <p role="alert" className="brutalist-border bg-surface-800 p-md text-error font-label-sm">
+      <div className="mx-auto max-w-2xl space-y-md">
+        <p role="alert" className={UNAVAILABLE}>
           {t('chatUnavailable')}
         </p>
-        <Link href="/community/chats" className="text-on-surface-variant font-label-sm underline">
+        <Link href="/community/chats" className={BACK}>
           {t('back')}
         </Link>
       </div>
@@ -65,11 +68,11 @@ export default async function CommunityChatPage({
 
   if (!person || !messages.success) {
     return (
-      <div className="max-w-2xl space-y-md">
-        <p role="alert" className="brutalist-border bg-surface-800 p-md text-error font-label-sm">
+      <div className="mx-auto max-w-2xl space-y-md">
+        <p role="alert" className={UNAVAILABLE}>
           {t('chatUnavailable')}
         </p>
-        <Link href="/community/chats" className="text-on-surface-variant font-label-sm underline">
+        <Link href="/community/chats" className={BACK}>
           {t('back')}
         </Link>
       </div>
