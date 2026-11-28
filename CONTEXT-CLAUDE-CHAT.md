@@ -10,7 +10,7 @@ App de calistenia ("La calle es mi gimnasio"), bilingüe ES/EN, multi-tenant. **
 
 Next.js 14 App Router + TS + Tailwind · Supabase (Auth, Postgres+RLS, Storage, pgvector) · DeepSeek `deepseek-flash` (thinking activo, maxTokens 8192, ver Bug #4) · Embeddings NVIDIA NIM `nv-embedqa-e5-v5` (1024d) · next-intl · Vercel.
 
-Diseño: dirección C "Marcador" aprobada por Pablo 2026-11-27; tokens, mapa de pantallas y reglas en DESIGN.md (manda). Los valores anteriores (fondo #0a0a0a, acento #e8570a) rigen hasta aplicar el slice D2. Inter, lucide-react.
+Diseño: dirección C "Marcador" aprobada por Pablo 2026-11-27; tokens, mapa de pantallas y reglas en DESIGN.md (manda). D2 aplicado (fondo 16 17 19, acento 242 106 27 oscuro / 194 65 12 claro, radio 1rem). Inter, lucide-react.
 
 ## Operación (Modo PowerShell)
 
@@ -56,3 +56,10 @@ Diseño: dirección C "Marcador" aprobada por Pablo 2026-11-27; tokens, mapa de 
 - Diagnóstico de UI hecho (pantallas saturadas, flujo poco claro, 5 pestañas sin jerarquía). Pablo eligió la dirección C. DESIGN.md escrito.
 - Pendiente de Pablo: confirmar la reorganización a 4 pestañas (Hoy, Programa, Progreso, Comunidad; Ejercicios dentro de Programa; Reporte dentro de Progreso). Hasta entonces ningún ciclo cambia la navegación.
 - Plan: D1 (colores en duro a tokens, sin cambio visual) → D2 (aplicar valores C a globals.css) → pantallas en orden: Hoy, motor de sesión, evaluación, ejercicios, comunidad, progreso+reporte, configuración, landing y acceso.
+
+
+## Estado 2026-11-28 (rediseno C completo)
+- Navegacion de 4 pestanas (Hoy, Programa, Progreso, Comunidad) y las 8 pantallas rediseñadas (ciclos D2, C1-C10), commits locales hasta c10, sin push ni deploy.
+- Sin feature flags nuevas ni ramas legacy; rollback = revertir el slice.
+- Verificacion: 1360 tests, build y diseno OK.
+- Pendiente: revisar EN y escritorio oscuro; para publicar, Senal 3 (ponytail audit, humo, diff de env, UAT de Pablo).
