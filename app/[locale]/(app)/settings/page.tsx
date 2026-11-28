@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { Button } from '@/components/ui/Button';
 import { getFlag } from '@/lib/flags';
 import { createClient } from '@/lib/supabase/server';
+import { isTheme } from '@/lib/settings/validate';
 import SettingsClient from './settings-client';
 
 export const dynamic = 'force-dynamic';
@@ -41,7 +42,7 @@ export default async function SettingsPage({
   const [{ data: profile }, { data: plan }] = await Promise.all([
     supabase
       .from('profiles')
-      .select('display_name, avatar_url')
+      .select('display_name, avatar_url, theme_preference')
       .eq('id', user.id)
       .maybeSingle(),
     supabase
@@ -59,6 +60,7 @@ export default async function SettingsPage({
       email={user.email ?? null}
       displayName={profile?.display_name ?? null}
       avatarUrl={profile?.avatar_url ?? null}
+      initialTheme={isTheme(profile?.theme_preference) ? profile.theme_preference : 'dark'}
       planId={plan?.id ?? null}
       redoEnabled={getFlag('redo_program_plan')}
       showCommunity={getFlag('community')}

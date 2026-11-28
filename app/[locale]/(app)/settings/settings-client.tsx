@@ -8,11 +8,8 @@ import { Button } from '@/components/ui/Button';
 import ThemeSelector from '@/components/settings/ThemeSelector';
 import RedoProgram from '@/components/plan/RedoProgram';
 import { useAudioPreference } from '@/lib/useAudioPreference';
-import {
-  AVATAR_MAX_BYTES,
-  isTheme,
-  validateAvatarFile,
-} from '@/lib/settings/validate';
+import { AVATAR_MAX_BYTES, validateAvatarFile } from '@/lib/settings/validate';
+import type { Theme } from '@/lib/theme';
 import { createClient } from '@/lib/supabase/client';
 import {
   saveAvatarUrl,
@@ -27,6 +24,7 @@ interface Props {
   email: string | null;
   displayName: string | null;
   avatarUrl: string | null;
+  initialTheme: Theme;
   planId: string | null;
   redoEnabled: boolean;
   showCommunity: boolean;
@@ -100,6 +98,20 @@ export default function SettingsClient(p: Props) {
   const [avatar, setAvatar] = useState(p.avatarUrl);
   const [nameState, setNameState] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
   const [avatarState, setAvatarState] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
+  const [failedTheme, setFailedTheme] = useState<Theme | null>(null);
+
+  async function applyThemeChoice(theme: Theme) {
+    try {
+      const res = await saveThemePreference(theme);
+      setFailedTheme(res.success ? null : theme);
+    } catch {
+      setFailedTheme(theme);
+    }
+  }
+
+  function retryThemeSave() {
+    if (failedTheme) void applyThemeChoice(failedTheme);
+  }
 
   async function handleSaveName() {
     setNameState('saving');
@@ -245,10 +257,21 @@ export default function SettingsClient(p: Props) {
         <div className="space-y-xs">
           <p className={groupLabelCls}>{t('themeLabel')}</p>
           <ThemeSelector
-            onSelect={(theme) => {
-              if (isTheme(theme)) void saveThemePreference(theme);
-            }}
+            initialTheme={p.initialTheme}
+            onSelect={(theme) => void applyThemeChoice(theme)}
           />
+          {failedTheme && (
+            <div className="flex flex-wrap items-center gap-sm">
+              <p className="font-label-sm text-label-sm text-error">{t('themeSaveError')}</p>
+              <button
+                type="button"
+                onClick={retryThemeSave}
+                className="inline-flex min-h-[48px] items-center font-label-sm text-label-sm text-on-surface underline"
+              >
+                {t('retry')}
+              </button>
+            </div>
+          )}
         </div>
         <div className="space-y-xs">
           <p className={groupLabelCls}>{t('languageSection')}</p>

@@ -9,12 +9,17 @@ const OPTIONS: { value: Theme; key: string }[] = [
   { value: 'system', key: 'themeSystem' },
 ];
 
-export default function ThemeSelector({ onSelect }: { onSelect?: (theme: Theme) => void }) {
+export default function ThemeSelector({
+  initialTheme,
+  onSelect,
+}: {
+  initialTheme: Theme;
+  onSelect?: (theme: Theme) => void;
+}) {
   const t = useTranslations('settings');
-  const [theme, setTheme] = useState<Theme>('dark');
+  const [theme, setTheme] = useState<Theme>(initialTheme);
 
   useEffect(() => {
-    setTheme(readTheme());
     const media = window.matchMedia('(prefers-color-scheme: dark)');
     const onChange = () => {
       if (readTheme() === 'system') applyTheme('system');
@@ -30,17 +35,17 @@ export default function ThemeSelector({ onSelect }: { onSelect?: (theme: Theme) 
   }
 
   return (
-    <div role="group" aria-label="Tema" className="flex gap-xs">
+    <div role="group" aria-label={t('themeAria')} className="flex gap-xs">
       {OPTIONS.map(({ value, key }) => (
         <button
           key={value}
           type="button"
           aria-pressed={theme === value}
           onClick={() => select(value)}
-          className={`border px-sm py-xs font-label-sm text-label-sm ${
+          className={`min-h-[48px] rounded border px-sm py-xs font-label-sm text-label-sm ${
             theme === value
-              ? 'border-primary text-primary'
-              : 'border-outline text-on-surface-variant'
+              ? 'border-accent text-accent'
+              : 'border-input text-on-surface-variant'
           }`}
         >
           {t(key)}
