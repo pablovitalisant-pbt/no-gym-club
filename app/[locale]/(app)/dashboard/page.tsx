@@ -3,6 +3,7 @@ import { getFlag } from '@/lib/flags';
 import { createClient } from '@/lib/supabase/server';
 import DashboardClient from './dashboard-client';
 import PlanDashboard, { type PlanRow } from '@/components/plan/PlanDashboard';
+import { ParqBlocked } from '@/components/assessment/ParqBlocked';
 import { buildMediaIndex, type MediaIndex } from '@/lib/exercises/media-index';
 import type { PlanData } from '@/lib/types/plan';
 import type { SessionData } from '@/lib/types/session';
@@ -10,8 +11,10 @@ import { greetingText } from '@/lib/settings/greeting';
 
 export default async function DashboardPage({
   params: { locale },
+  searchParams,
 }: {
   params: { locale: string };
+  searchParams: { parq?: string };
 }) {
   const t = await getTranslations({ locale, namespace: 'dashboard' });
   const th = await getTranslations({ locale, namespace: 'home' });
@@ -23,6 +26,10 @@ export default async function DashboardPage({
         <p className="text-lg text-text-muted">{t('fallback')}</p>
       </div>
     );
+  }
+
+  if (searchParams.parq === 'blocked') {
+    return <ParqBlocked locale={locale} />;
   }
 
   const showAI = getFlag('ai_session_generation');

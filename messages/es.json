@@ -476,7 +476,8 @@
     },
     "parq": {
       "title": "Cuestionario de seguridad (PAR-Q)",
-      "description": "Responde con sinceridad. Si respondes SÍ a alguna pregunta, te recomendamos consultar con un médico antes de continuar.",
+      "description": "Responde con sinceridad. Si respondes sí a alguna pregunta, te recomendamos consultar con un médico antes de continuar.",
+    "questionOf": "Pregunta {current} de {total}",
       "yes": "Sí",
       "no": "No",
       "q1": "¿Alguna vez te diagnosticaron un problema cardíaco?",
@@ -486,7 +487,10 @@
       "q5": "¿Tienes hipertensión arterial no controlada?",
       "q6": "¿Algún médico te ha indicado que evites el ejercicio físico?",
       "q7": "¿Hay algún otro motivo por el cual deberías consultar con un médico antes de empezar?",
-      "blocked": "PAR-Q no superado. Consulta con un médico antes de continuar con el programa de entrenamiento."
+      "blocked": "PAR-Q no superado. Consulta con un médico antes de continuar con el programa de entrenamiento.",
+    "blockedTitle": "Antes de seguir, consulta con un médico",
+    "blockedBody": "Tus respuestas al cuestionario de seguridad indican que primero debes hablar con un profesional de la salud. Cuando tengas su visto bueno, vuelve a hacer la evaluación.",
+    "blockedCta": "Volver a Hoy"
     },
     "test": {
       "title": "Pruebas físicas",

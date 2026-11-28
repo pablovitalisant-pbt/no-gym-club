@@ -476,7 +476,8 @@
     },
     "parq": {
       "title": "Safety Screening (PAR-Q)",
-      "description": "Answer honestly. If you answer YES to any question, we recommend consulting a doctor before continuing.",
+      "description": "Answer honestly. If you answer yes to any question, we recommend consulting a doctor before continuing.",
+    "questionOf": "Question {current} of {total}",
       "yes": "Yes",
       "no": "No",
       "q1": "Have you ever been diagnosed with a heart condition?",
@@ -486,7 +487,10 @@
       "q5": "Do you have uncontrolled high blood pressure?",
       "q6": "Has a doctor told you to avoid physical exercise?",
       "q7": "Is there any other reason you should consult a doctor before starting?",
-      "blocked": "PAR-Q not cleared. Please consult a doctor before continuing with the training program."
+      "blocked": "PAR-Q not cleared. Please consult a doctor before continuing with the training program.",
+    "blockedTitle": "Before you continue, talk to a doctor",
+    "blockedBody": "Your answers to the safety screening mean you should speak with a health professional first. Once you have their approval, take the assessment again.",
+    "blockedCta": "Back to Today"
     },
     "test": {
       "title": "Physical tests",
