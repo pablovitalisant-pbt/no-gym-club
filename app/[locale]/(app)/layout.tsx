@@ -18,10 +18,9 @@ export default async function AppLayout({
   const t = await getTranslations({ locale, namespace: 'nav' });
 
   const navItems: { href: string; label: string; badge?: number }[] = [
-    { href: '/dashboard', label: t('dashboard') },
-    { href: '/exercises', label: t('exercises') },
+    { href: '/dashboard', label: t('today') },
+    { href: '/program', label: t('program') },
     { href: '/progress', label: t('progress') },
-    { href: '/weekly-report', label: t('report') },
   ];
 
   const supabase = createClient();

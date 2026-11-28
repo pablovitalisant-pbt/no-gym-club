@@ -1,14 +1,14 @@
 'use client';
 
 import { Link, usePathname } from '@/i18n/navigation';
-import { LayoutDashboard, Dumbbell, TrendingUp, BarChart3, Users } from 'lucide-react';
+import { House, CalendarDays, TrendingUp, Users, LayoutDashboard } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
+import { formatNavBadge, isNavItemActive } from '@/lib/nav';
 
 const ICON_BY_HREF: Record<string, LucideIcon> = {
-  '/dashboard': LayoutDashboard,
-  '/exercises': Dumbbell,
+  '/dashboard': House,
+  '/program': CalendarDays,
   '/progress': TrendingUp,
-  '/weekly-report': BarChart3,
   '/community': Users,
 };
 
@@ -24,31 +24,27 @@ export default function BottomNavBar({ items }: { items: NavItem[] }) {
   return (
     <nav className="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center bg-surface-800 px-2 pb-safe h-16 border-t border-outline">
       {items.map((item) => {
-        const isActive =
-          pathname === item.href ||
-          (item.href !== '/dashboard' && pathname.startsWith(item.href));
+        const isActive = isNavItemActive(pathname, item.href);
+        const badge = formatNavBadge(item.badge);
         const Icon = ICON_BY_HREF[item.href] || LayoutDashboard;
         return (
           <Link
             key={item.href}
             href={item.href}
-            className={`relative flex flex-col items-center justify-center pt-1 transition-colors duration-150 w-20
+            className={`relative flex flex-col items-center justify-center pt-1 transition-colors duration-150 w-20 min-h-[48px]
               ${isActive
-                ? 'text-primary-container border-t-2 border-primary-container'
-                : 'text-on-surface-variant hover:text-primary'
+                ? 'text-accent border-t-2 border-accent'
+                : 'text-on-surface-variant hover:text-accent'
               }
             `}
           >
-            <Icon
-              size={20}
-              className={isActive ? 'fill-primary-container' : ''}
-            />
-            {item.badge ? (
-              <span className="absolute top-0 right-2 min-w-[18px] h-[18px] px-1 rounded-full bg-negative text-on-error text-[10px] leading-[18px] text-center font-bold">
-                {item.badge > 99 ? '99+' : item.badge}
+            <Icon size={20} className={isActive ? 'fill-accent' : ''} />
+            {badge ? (
+              <span className="absolute top-0 right-2 min-w-[18px] h-[18px] px-1 rounded-full bg-error text-on-error text-[10px] leading-[18px] text-center font-bold">
+                {badge}
               </span>
             ) : null}
-            <span className="font-label-bold text-[10px] uppercase">
+            <span className="font-label-bold text-[12px]">
               {item.label}
             </span>
           </Link>

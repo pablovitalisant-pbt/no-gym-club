@@ -6,10 +6,22 @@
   "nav": {
     "dashboard": "Dashboard",
     "exercises": "Ejercicios",
+    "today": "Hoy",
+    "program": "Programa",
     "progress": "Progreso",
     "report": "Reporte",
     "settings": "Configuración",
     "community": "Comunidad"
+  },
+  "program": {
+    "title": "Programa",
+    "detailTitle": "Detalle del día",
+    "exercisesTitle": "Biblioteca de ejercicios",
+    "exercisesBody": "Consulta la técnica de cada ejercicio del catálogo.",
+    "exercisesCta": "Ver biblioteca",
+    "errorTitle": "No pudimos cargar tu programa",
+    "errorBody": "Revisa tu conexión e inténtalo de nuevo.",
+    "retry": "Reintentar"
   },
   "landing": {
     "hero": "NO GYM CLUB",
@@ -220,6 +232,7 @@
   "progress": {
     "fallback": "Progreso — próximamente",
     "title": "Progreso",
+    "reportLink": "Ver reporte semanal",
     "reassessmentPrompt": "Han pasado {days} días desde tu último assessment. ¿Quieres repetirlo para medir tu progreso?",
     "reassessButton": "Repetir assessment",
     "comparison": "Comparación vs anterior",

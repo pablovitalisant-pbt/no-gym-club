@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { getFlag } from '@/lib/flags';
 import { ReassessmentBanner, ComparisonTable, HistoryList } from './sections';
+import { Button } from '@/components/ui/Button';
 import type { Database } from '@/lib/supabase/types';
 
 type AssessmentRow = Database['public']['Tables']['assessment_results']['Row'];
@@ -82,6 +83,12 @@ export default async function ProgressPage({
       <ComparisonTable latest={latest} previous={previous} t={t} />
 
       <HistoryList results={results} t={t} locale={locale} />
+
+      <div className="text-center">
+        <Button as="a" variant="ghost" href={`/${locale}/weekly-report`}>
+          {t('reportLink')}
+        </Button>
+      </div>
 
       <div className="text-center pt-sm">
         <a

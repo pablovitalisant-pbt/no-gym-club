@@ -3,6 +3,7 @@
 import { useTranslations } from 'next-intl';
 import { Settings } from 'lucide-react';
 import { Link, usePathname } from '@/i18n/navigation';
+import { isNavItemActive } from '@/lib/nav';
 
 interface NavItem {
   href: string;
@@ -27,7 +28,7 @@ function AvatarBadge({
     );
   }
   return (
-    <span className="w-9 h-9 rounded-full bg-surface-800 border border-outline flex items-center justify-center font-label-bold text-label-sm text-primary uppercase">
+    <span className="w-9 h-9 rounded-full bg-surface-800 border border-outline flex items-center justify-center font-label-bold text-label-sm text-primary">
       {displayName?.trim().charAt(0) || '·'}
     </span>
   );
@@ -58,14 +59,11 @@ export default function TopAppBar({
         <nav className="hidden md:flex gap-8 items-center">
           {items.map((item) => {
             const isAnchor = item.href.startsWith('#');
-            const isActive = !isAnchor && (
-              pathname === item.href ||
-              (item.href !== '/dashboard' && pathname.startsWith(item.href))
-            );
-            const cls = `font-label-bold text-label-sm uppercase pt-1 transition-colors duration-150 ${
+            const isActive = !isAnchor && isNavItemActive(pathname, item.href);
+            const cls = `font-label-bold text-[12px] pt-1 transition-colors duration-150 ${
               isActive
-                ? 'text-primary border-b-2 border-primary'
-                : 'text-on-surface-variant hover:text-primary'
+                ? 'text-accent border-b-2 border-accent'
+                : 'text-on-surface-variant hover:text-accent'
             }`;
             return isAnchor ? (
               <a key={item.href} href={item.href} className={cls}>{item.label}</a>

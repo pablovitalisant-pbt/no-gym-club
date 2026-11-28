@@ -10,7 +10,7 @@ const intlMiddleware = createIntlMiddleware({
   localePrefix: 'always',
 });
 
-export const PROTECTED_PATHS = ['/dashboard', '/assessment', '/session', '/exercises', '/weekly-report', '/progress', '/settings', '/community'];
+export const PROTECTED_PATHS = ['/dashboard', '/assessment', '/session', '/exercises', '/program', '/weekly-report', '/progress', '/settings', '/community'];
 
 export function isProtectedPath(pathname: string, locale: string) {
   return PROTECTED_PATHS.some(
