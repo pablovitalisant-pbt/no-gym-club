@@ -30,7 +30,7 @@ export default async function CommunityChatsPage({
   if (!user) {
     return (
       <div className="flex items-center justify-center py-24">
-        <p className="text-red-400 text-sm">Unauthorized</p>
+        <p className="text-negative-soft text-sm">Unauthorized</p>
       </div>
     );
   }
@@ -39,7 +39,7 @@ export default async function CommunityChatsPage({
   if (!res.success) {
     return (
       <div className="flex items-center justify-center py-24">
-        <p className="text-red-400 text-sm">{t('errors.generic')}</p>
+        <p className="text-negative-soft text-sm">{t('errors.generic')}</p>
       </div>
     );
   }

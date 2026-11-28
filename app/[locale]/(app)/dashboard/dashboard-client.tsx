@@ -42,9 +42,9 @@ function pickLocale<T extends string>(
 }
 
 const SECTION_COLORS: Record<string, { bar: string; text: string }> = {
-  warmup: { bar: 'bg-green-500', text: 'text-green-500' },
+  warmup: { bar: 'bg-positive', text: 'text-positive' },
   main: { bar: 'bg-primary-container', text: 'text-primary-container' },
-  cooldown: { bar: 'bg-blue-500', text: 'text-blue-500' },
+  cooldown: { bar: 'bg-info', text: 'text-info' },
 };
 
 const SECTION_LABELS: Record<string, string> = {

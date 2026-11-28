@@ -29,7 +29,7 @@ export default function PlanCalendar({
     <div
       role="dialog"
       aria-modal="true"
-      className="fixed inset-0 z-50 bg-black/80 overflow-y-auto p-sm md:p-md"
+      className="fixed inset-0 z-50 bg-scrim/80 overflow-y-auto p-sm md:p-md"
     >
       <div className="max-w-3xl mx-auto bg-surface-800 brutalist-border p-sm md:p-md">
         <div className="flex items-center justify-between mb-md">

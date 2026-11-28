@@ -26,6 +26,10 @@ function sourceFiles(dir: string): string[] {
 // hex literal, o rgb/rgba/hsl/hsla con digitos literales (rgb(var(--c-*)) queda permitido)
 const COLOR_LITERAL = /#[0-9a-fA-F]{3,8}\b|rgba?\(\s*[0-9]|hsla?\(\s*[0-9]/;
 
+// D1b: clases de la paleta por defecto de Tailwind (ya migradas a tokens).
+const PALETTE_CLASS =
+  /\b(bg|text|border|ring|from|to|via|fill|stroke|divide|outline|shadow)-(white|black|gray|slate|zinc|neutral|stone|red|orange|amber|yellow|green|emerald|blue|sky|indigo|violet|purple|pink)(-[0-9]{2,3})?\b/g;
+
 function palette(theme: 'light' | 'dark'): Record<string, string> {
   const m = css.match(new RegExp(`:root\\[data-theme="${theme}"\\]\\s*\\{([^}]*)\\}`));
   if (!m) return {};
@@ -82,5 +86,17 @@ describe('D1a — tokens de diseno centralizados', () => {
     const { THEME_INIT_SCRIPT } = await import('@/lib/theme');
     expect(THEME_INIT_SCRIPT).toContain('#0a0a0a');
     expect(THEME_INIT_SCRIPT).toContain('#f7f7f5');
+  });
+
+  it('D1b: no quedan clases de la paleta por defecto de Tailwind', () => {
+    const offenders: string[] = [];
+    for (const file of [...sourceFiles('app'), ...sourceFiles('components')]) {
+      const rel = file.replace(root, '').replace(/\\/g, '/');
+      const src = readFileSync(file, 'utf-8');
+      src.split('\n').forEach((line, i) => {
+        for (const m of line.matchAll(PALETTE_CLASS)) offenders.push(`${rel}:${i + 1} ${m[0]}`);
+      });
+    }
+    expect(offenders).toEqual([]);
   });
 });

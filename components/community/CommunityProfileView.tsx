@@ -132,7 +132,7 @@ export default function CommunityProfileView({ person, connection, myId, chatEna
               placeholder={t('reportPlaceholder')}
             />
             {reportState === 'done' ? (
-              <p className="text-green-500 font-label-sm">{t('reportDone')}</p>
+              <p className="text-positive font-label-sm">{t('reportDone')}</p>
             ) : (
               <div className="flex gap-sm">
                 <Button onClick={sendReport} disabled={reportState === 'saving' || !reason.trim()}>

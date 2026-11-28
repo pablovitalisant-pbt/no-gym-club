@@ -28,7 +28,7 @@ export default function RunnerRestScreen({
 
       <div className="relative flex items-center justify-center">
         <CircularTimer remaining={restSeconds} total={prescribedRest} size={340} />
-        <p className={`absolute font-display-lg text-[100px] leading-none countdown-glow font-extrabold tracking-tighter tabular-nums transition-all translate-y-8 ${restSeconds <= 3 ? 'text-green-500 scale-110' : 'text-primary-container'}`}>
+        <p className={`absolute font-display-lg text-[100px] leading-none countdown-glow font-extrabold tracking-tighter tabular-nums transition-all translate-y-8 ${restSeconds <= 3 ? 'text-positive scale-110' : 'text-primary-container'}`}>
           {restDisplay}
         </p>
       </div>

@@ -192,9 +192,9 @@ export default async function Page({
               {t('footerDesc')}
             </p>
             <div className="flex gap-md">
-              <a className="w-10 h-10 brutalist-border flex items-center justify-center hover:bg-primary-container hover:text-white transition-colors" href="#" aria-label="X (Twitter)">𝕏</a>
-              <a className="w-10 h-10 brutalist-border flex items-center justify-center hover:bg-primary-container hover:text-white transition-colors" href="#" aria-label="Instagram">IG</a>
-              <a className="w-10 h-10 brutalist-border flex items-center justify-center hover:bg-primary-container hover:text-white transition-colors" href="#" aria-label="YouTube">YT</a>
+              <a className="w-10 h-10 brutalist-border flex items-center justify-center hover:bg-primary-container hover:text-on-primary transition-colors" href="#" aria-label="X (Twitter)">𝕏</a>
+              <a className="w-10 h-10 brutalist-border flex items-center justify-center hover:bg-primary-container hover:text-on-primary transition-colors" href="#" aria-label="Instagram">IG</a>
+              <a className="w-10 h-10 brutalist-border flex items-center justify-center hover:bg-primary-container hover:text-on-primary transition-colors" href="#" aria-label="YouTube">YT</a>
             </div>
           </div>
           <div className="text-left md:text-right space-y-xs">

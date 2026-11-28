@@ -81,7 +81,7 @@ export default function ChatHeader({ otherUserId, name, avatarUrl, disabled }: P
                 placeholder={t('reportPlaceholder')}
               />
               {reportState === 'done' ? (
-                <p className="text-green-500 font-label-sm">{t('reportDone')}</p>
+                <p className="text-positive font-label-sm">{t('reportDone')}</p>
               ) : (
                 <button
                   type="button"

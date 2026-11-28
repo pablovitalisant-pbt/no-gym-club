@@ -30,7 +30,7 @@ export default function LocationButton({
       <Button variant="secondary" onClick={locate} disabled={state === 'loading'}>
         {state === 'loading' ? t('locating') : t('useLocation')}
       </Button>
-      {state === 'ok' && <p className="text-green-500 font-label-sm">{t('locationOk')}</p>}
+      {state === 'ok' && <p className="text-positive font-label-sm">{t('locationOk')}</p>}
       {state === 'denied' && <p className="text-on-surface-variant font-label-sm">{t('locationDenied')}</p>}
     </div>
   );

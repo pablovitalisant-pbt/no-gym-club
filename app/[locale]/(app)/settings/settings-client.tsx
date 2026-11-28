@@ -211,7 +211,7 @@ export default function SettingsClient(p: Props) {
               {nameState === 'saving' ? t('saving') : t('saveName')}
             </Button>
             {nameState === 'saved' && (
-              <span className="text-green-500 font-label-sm">{t('saved')}</span>
+              <span className="text-positive font-label-sm">{t('saved')}</span>
             )}
             {nameState === 'error' && (
               <span className="text-error font-label-sm">{t('nameError')}</span>

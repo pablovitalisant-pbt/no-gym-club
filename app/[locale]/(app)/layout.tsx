@@ -59,7 +59,7 @@ export default async function AppLayout({
   }
 
   return (
-    <div className="min-h-screen bg-background text-on-background selection:bg-primary-container selection:text-white pb-16 md:pb-0">
+    <div className="min-h-screen bg-background text-on-background selection:bg-primary-container selection:text-on-primary pb-16 md:pb-0">
       <ThemePreferenceSync theme={isTheme(themePreference) ? themePreference : null} />
       <TopAppBarGate
         items={navItems}

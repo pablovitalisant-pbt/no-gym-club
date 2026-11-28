@@ -88,7 +88,7 @@ export function ComparisonTable({
               const prev = (previous[key as keyof AssessmentRow] as number) || 0;
               const delta = cur - prev;
               const pct = prev > 0 ? Math.round(((cur - prev) / prev) * 100) : cur > 0 ? 100 : 0;
-              const deltaColor = delta > 0 ? 'text-green-500' : delta < 0 ? 'text-red-500' : 'text-on-surface-variant';
+              const deltaColor = delta > 0 ? 'text-positive' : delta < 0 ? 'text-negative' : 'text-on-surface-variant';
               const arrow = delta > 0 ? '↑' : delta < 0 ? '↓' : '→';
               const labelText = t(label as keyof typeof t extends infer _T ? _T : never)?.toString() || label;
               return (

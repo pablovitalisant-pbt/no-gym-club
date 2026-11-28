@@ -44,7 +44,7 @@ export default function BottomNavBar({ items }: { items: NavItem[] }) {
               className={isActive ? 'fill-primary-container' : ''}
             />
             {item.badge ? (
-              <span className="absolute top-0 right-2 min-w-[18px] h-[18px] px-1 rounded-full bg-red-500 text-white text-[10px] leading-[18px] text-center font-bold">
+              <span className="absolute top-0 right-2 min-w-[18px] h-[18px] px-1 rounded-full bg-negative text-on-error text-[10px] leading-[18px] text-center font-bold">
                 {item.badge > 99 ? '99+' : item.badge}
               </span>
             ) : null}

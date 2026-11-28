@@ -12,9 +12,9 @@ const CATEGORIES = ['push', 'pull', 'core', 'legs', 'cardio', 'mobility', 'skill
 const DIFFICULTIES = ['beginner', 'intermediate', 'advanced'] as const;
 
 const difficultyBadge: Record<string, string> = {
-  beginner: 'border-green-500/50 bg-green-500/10 text-green-500',
-  intermediate: 'border-yellow-500/50 bg-yellow-500/10 text-yellow-500',
-  advanced: 'border-red-500/50 bg-red-500/10 text-red-500',
+  beginner: 'border-positive/50 bg-positive/10 text-positive',
+  intermediate: 'border-caution/50 bg-caution/10 text-caution',
+  advanced: 'border-negative/50 bg-negative/10 text-negative',
 };
 
 export default async function ExercisesPage({

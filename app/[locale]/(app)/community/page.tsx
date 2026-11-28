@@ -34,7 +34,7 @@ export default async function CommunityPage({
   if (!user) {
     return (
       <div className="flex items-center justify-center py-24">
-        <p className="text-red-400 text-sm">Unauthorized</p>
+        <p className="text-negative-soft text-sm">Unauthorized</p>
       </div>
     );
   }

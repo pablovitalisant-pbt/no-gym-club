@@ -30,7 +30,7 @@ export default async function SessionPage({
   if (!user) {
     return (
       <div className="flex items-center justify-center py-24">
-        <p className="text-red-400 text-sm">Unauthorized</p>
+        <p className="text-negative-soft text-sm">Unauthorized</p>
       </div>
     );
   }
@@ -45,7 +45,7 @@ export default async function SessionPage({
   if (error || !session) {
     return (
       <div className="flex items-center justify-center py-24">
-        <p className="text-red-400 text-sm">
+        <p className="text-negative-soft text-sm">
           Session not found
         </p>
       </div>

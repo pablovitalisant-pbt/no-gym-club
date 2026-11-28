@@ -7,11 +7,11 @@ import { displayExerciseName } from '@/lib/exercises/display-name';
 import type { FlatExercise, SessionSection } from '@/lib/session/flatten';
 
 const SECTION_BADGES: Record<SessionSection, string> = {
-  warmup: 'bg-green-500/20 text-green-500 border-green-500/40',
+  warmup: 'bg-positive/20 text-positive border-positive/40',
   main: 'bg-primary-container text-on-primary-container',
-  finisher: 'bg-orange-500/20 text-orange-500 border-orange-500/40',
-  cardio: 'bg-purple-500/20 text-purple-500 border-purple-500/40',
-  cooldown: 'bg-blue-500/20 text-blue-500 border-blue-500/40',
+  finisher: 'bg-finisher/20 text-finisher border-finisher/40',
+  cardio: 'bg-cardio/20 text-cardio border-cardio/40',
+  cooldown: 'bg-info/20 text-info border-info/40',
 };
 
 export default function ActiveScreen({
