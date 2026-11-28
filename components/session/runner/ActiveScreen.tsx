@@ -1,5 +1,6 @@
 'use client';
 
+import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/Button';
 import { Dumbbell } from 'lucide-react';
@@ -24,10 +25,11 @@ export default function ActiveScreen({
   onDone: () => void;
 }) {
   const t = useTranslations('session');
+  const [showTechnique, setShowTechnique] = useState(false);
   return (
     <div className="flex-grow flex flex-col px-margin-mobile pt-sm pb-gutter overflow-hidden">
       {/* Progress */}
-      <p className="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-sm">
+      <p className="font-label-sm text-label-sm text-on-surface-variant tracking-widest mb-sm">
         {t('progress', { current: index + 1, total })}
       </p>
 
@@ -37,7 +39,7 @@ export default function ActiveScreen({
       </span>
 
       {/* Exercise name */}
-      <h2 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface uppercase mb-1">
+      <h2 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-1">
         {displayExerciseName(current.exercise)}
       </h2>
 
@@ -71,15 +73,22 @@ export default function ActiveScreen({
         </p>
       )}
 
-      {/* Technique notes */}
+      {/* Technique notes — disclosure */}
       {current.notes_es && (
-        <div className="p-sm bg-surface-700 rounded mb-md shrink-0">
-          <h3 className="font-label-bold text-label-sm text-on-surface-variant uppercase mb-2">
-            {t('technique')}
-          </h3>
-          <p className="font-body-md text-body-md text-on-surface">
-            {current.notes_es}
-          </p>
+        <div className="mb-md shrink-0">
+          <button
+            type="button"
+            onClick={() => setShowTechnique((v) => !v)}
+            aria-expanded={showTechnique}
+            className="inline-flex items-center min-h-[48px] font-label-bold text-label-sm text-on-surface-variant"
+          >
+            {showTechnique ? t('techniqueHide') : t('techniqueShow')}
+          </button>
+          {showTechnique && (
+            <p className="font-body-md text-body-md text-on-surface">
+              {current.notes_es}
+            </p>
+          )}
         </div>
       )}
 
@@ -87,15 +96,12 @@ export default function ActiveScreen({
       <div className="flex-grow" />
 
       {/* Action button */}
-      {current.duration_seconds != null ? (
-        <Button onClick={onStartTimer} className="w-full h-16 !font-label-bold !text-headline-md uppercase">
-          {t('startTimer')}
-        </Button>
-      ) : (
-        <Button onClick={onDone} className="w-full h-16 !font-label-bold !text-headline-md uppercase">
-          {t('done')}
-        </Button>
-      )}
+      <Button
+        onClick={current.duration_seconds != null ? onStartTimer : onDone}
+        className="w-full h-16 !font-label-bold !text-headline-md"
+      >
+        {current.duration_seconds != null ? t('startTimer') : t('done')}
+      </Button>
     </div>
   );
 }

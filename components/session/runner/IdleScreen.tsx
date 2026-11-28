@@ -25,24 +25,25 @@ export default function IdleScreen({
       <div className="px-margin-mobile pt-4">
         <BackButton
           fallbackHref={`/${locale}/dashboard`}
-          className="inline-flex items-center min-h-[44px] text-base font-bold text-on-surface"
+          className="inline-flex items-center min-h-[48px] text-base font-bold text-on-surface"
         >
           ← {t('backToPanel')}
         </BackButton>
       </div>
       <div className="flex-grow flex flex-col items-center justify-center text-center px-margin-mobile pb-16 space-y-6">
-        <h1 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface uppercase">
+        <h1 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
           {session.title_es}
         </h1>
         <p className="font-body-md text-body-md text-on-surface-variant">
           {exerciseCount} {t('exercise')}s · {t('warmup')} ({session.warmup.length}) ·{' '}
           {t('main')} ({session.main.length}) · {t('cooldown')} ({session.cooldown.length})
         </p>
-        {startOptions(continuousEnabled).map((option) => (
+        {startOptions(continuousEnabled).map((option, i) => (
           <Button
             key={option}
+            variant={i === 0 ? 'primary' : 'ghost'}
             onClick={() => onStart(option)}
-            className="w-full max-w-xs !py-4 !text-body-md uppercase"
+            className="w-full max-w-xs !py-4 !text-body-md"
           >
             {t(
               option === 'continuous'

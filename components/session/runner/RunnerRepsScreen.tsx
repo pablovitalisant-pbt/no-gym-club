@@ -21,11 +21,11 @@ export default function RunnerRepsScreen({
   const t = useTranslations('session');
   return (
     <div className="flex-grow flex flex-col items-center justify-center text-center px-margin-mobile space-y-6">
-      <p className="font-label-bold text-label-sm uppercase text-on-surface-variant tracking-widest">
+      <p className="font-label-bold text-label-sm text-on-surface-variant tracking-widest">
         {t('repsPrompt')}
       </p>
 
-      <h2 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface uppercase">
+      <h2 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
         {displayExerciseName(current.exercise)}
       </h2>
 
@@ -46,7 +46,7 @@ export default function RunnerRepsScreen({
               onChange={(e) =>
                 setRepsInputs((prev) => prev.map((v, j) => (j === i ? e.target.value : v)))
               }
-              className="w-32 bg-surface-900 brutalist-border border-2 border-outline text-center font-display-lg text-headline-lg text-primary !py-4 focus:border-primary-container focus:shadow-[0_0_0_1px_rgb(var(--c-accent))] outline-none transition-all"
+              className="w-32 min-h-[56px] bg-surface-800 border border-input rounded text-center font-display-lg text-headline-lg text-on-surface px-3 focus:border-primary focus:ring-2 focus:ring-accent outline-none transition-colors"
               placeholder={current.reps}
               autoFocus={i === 0}
             />
@@ -65,7 +65,7 @@ export default function RunnerRepsScreen({
                 onChange={(e) =>
                   setRepsInputs((prev) => prev.map((v, j) => (j === idx ? e.target.value : v)))
                 }
-                className="w-32 bg-surface-900 brutalist-border border-2 border-outline text-center font-display-lg text-headline-lg text-primary !py-4 focus:border-primary-container focus:shadow-[0_0_0_1px_rgb(var(--c-accent))] outline-none transition-all"
+                className="w-32 min-h-[56px] bg-surface-800 border border-input rounded text-center font-display-lg text-headline-lg text-on-surface px-3 focus:border-primary focus:ring-2 focus:ring-accent outline-none transition-colors"
                 placeholder={current.reps}
               />
             </div>
@@ -73,7 +73,7 @@ export default function RunnerRepsScreen({
         })}
       </div>
 
-      <Button onClick={onConfirm} iconRight={Check} className="w-full max-w-xs !py-4 uppercase">
+      <Button onClick={onConfirm} iconRight={Check} className="w-full max-w-xs !py-4">
         {t('confirmReps')}
       </Button>
     </div>

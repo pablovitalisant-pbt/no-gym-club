@@ -19,19 +19,19 @@ export default function TimingScreen({
   const t = useTranslations('session');
   return (
     <div className="flex-grow flex flex-col items-center justify-center text-center px-margin-mobile">
-      <p className="font-label-bold text-label-sm uppercase text-on-surface-variant tracking-widest mb-md">
+      <p className="font-label-bold text-label-sm text-on-surface-variant mb-md">
         {t('timer')}
       </p>
 
       {side != null && (
-        <p className="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider mb-1">
+        <p className="font-label-sm text-label-sm text-on-surface-variant mb-1">
           {t('side', { n: side })}
         </p>
       )}
 
       <div className="relative flex items-center justify-center">
         <CircularTimer remaining={timingSeconds} total={current?.duration_seconds ?? 0} size={340} />
-        <p className="absolute font-display-lg text-[100px] leading-none text-primary countdown-glow tabular-nums translate-y-8">
+        <p className="absolute font-display-lg text-display-lg leading-none text-primary countdown-glow tabular-nums">
           {timingSeconds}
         </p>
       </div>

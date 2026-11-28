@@ -22,24 +22,28 @@ export default function RunnerRestScreen({
   const t = useTranslations('session');
   return (
     <div className="flex-grow flex flex-col items-center justify-center relative px-margin-mobile w-full space-y-md">
-      <span className="font-label-bold text-label-sm uppercase text-primary-container mb-2 tracking-widest">
+      <span className="font-label-bold text-label-sm text-on-surface-variant mb-2 tracking-widest">
         {t('rest')}
       </span>
 
       <div className="relative flex items-center justify-center">
         <CircularTimer remaining={restSeconds} total={prescribedRest} size={340} />
-        <p className={`absolute font-display-lg text-[100px] leading-none countdown-glow font-extrabold tracking-tighter tabular-nums transition-all translate-y-8 ${restSeconds <= 3 ? 'text-positive scale-110' : 'text-primary-container'}`}>
+        <p className={`absolute font-display-lg text-display-lg leading-none countdown-glow tabular-nums transition-all ${restSeconds <= 3 ? 'text-positive scale-110' : 'text-primary'}`}>
           {restDisplay}
         </p>
       </div>
 
+      {restSeconds <= 3 && (
+        <p className="font-label-bold text-label-sm text-positive">{t('restDone')}</p>
+      )}
+
       {/* Next exercise preview */}
       {nextEx && (
-        <div className="bg-surface-800 brutalist-border p-4 w-full max-w-sm">
-          <p className="font-label-bold text-label-sm uppercase text-on-surface-variant mb-1">
+        <div className="bg-surface-800 rounded p-md w-full max-w-sm">
+          <p className="font-label-bold text-label-sm text-on-surface-variant mb-1">
             {t('nextExercise')}
           </p>
-          <h3 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface uppercase">
+          <h3 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
             {displayExerciseName(nextEx.exercise)}
           </h3>
           {nextEx.sets != null && nextEx.reps && (
@@ -51,7 +55,7 @@ export default function RunnerRestScreen({
         </div>
       )}
 
-      <Button variant="ghost" onClick={onSkip}>
+      <Button variant="primary" onClick={onSkip}>
         {t('skipRest')}
       </Button>
     </div>
