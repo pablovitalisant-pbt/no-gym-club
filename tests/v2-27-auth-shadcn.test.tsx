@@ -14,7 +14,7 @@ const DICT: Record<string, string> = {
   'auth.signupButton': 'Crear cuenta',
   'auth.error.passwordMismatch': 'No coinciden',
   'assessment.stepOf': 'Paso {current} de {total}',
-  'assessment.profile.title': 'Tu perfil',
+  'assessment.about.title': 'Sobre ti',
 };
 
 vi.mock('next-intl', () => ({
@@ -172,7 +172,7 @@ describe('v2-27 — Progress accesible', () => {
     const html = renderToStaticMarkup(<AssessmentForm />);
     expect(html).toContain('role="progressbar"');
     expect(html).toContain('aria-valuenow="1"');
-    expect(html).toContain('aria-valuemax="5"');
+    expect(html).toContain('aria-valuemax="8"');
   });
 });
 

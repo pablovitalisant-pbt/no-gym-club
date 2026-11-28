@@ -4,38 +4,46 @@ import { resolve } from 'path';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { NextIntlClientProvider } from 'next-intl';
 import { inProfileRange, profileRangeError } from '@/lib/assessment/validate';
-import { ProfileStep } from '@/components/assessment/ProfileStep';
+import { AboutStep } from '@/components/assessment/AboutStep';
+import { FocusStep } from '@/components/assessment/FocusStep';
 import { HealthStep } from '@/components/assessment/HealthStep';
 
 const root = resolve(__dirname, '..');
 const es = JSON.parse(readFileSync(resolve(root, 'messages/es.json'), 'utf-8'));
 
-function renderProfile(overrides: Partial<React.ComponentProps<typeof ProfileStep>> = {}) {
-  const props: React.ComponentProps<typeof ProfileStep> = {
+function renderAbout(overrides: Partial<React.ComponentProps<typeof AboutStep>> = {}) {
+  const props: React.ComponentProps<typeof AboutStep> = {
+    displayName: '',
+    setDisplayName: () => {},
     age: '30',
     setAge: () => {},
     weight: '75',
     setWeight: () => {},
     height: '180',
     setHeight: () => {},
-    experience: 'beginner',
-    setExperience: () => {},
-    goal: 'general_fitness',
-    setGoal: () => {},
-    days: '3',
-    setDays: () => {},
-    trainingHistory: 'active',
-    setTrainingHistory: () => {},
-    focusAreas: [],
-    setFocusAreas: () => {},
-    focusNotes: '',
-    setFocusNotes: () => {},
     onNext: () => {},
     ...overrides,
   };
   return renderToStaticMarkup(
     <NextIntlClientProvider locale="es" messages={es} timeZone="UTC">
-      <ProfileStep {...props} />
+      <AboutStep {...props} />
+    </NextIntlClientProvider>,
+  );
+}
+
+function renderFocus(overrides: Partial<React.ComponentProps<typeof FocusStep>> = {}) {
+  const props: React.ComponentProps<typeof FocusStep> = {
+    focusAreas: [],
+    setFocusAreas: () => {},
+    focusNotes: '',
+    setFocusNotes: () => {},
+    onBack: () => {},
+    onNext: () => {},
+    ...overrides,
+  };
+  return renderToStaticMarkup(
+    <NextIntlClientProvider locale="es" messages={es} timeZone="UTC">
+      <FocusStep {...props} />
     </NextIntlClientProvider>,
   );
 }
@@ -89,19 +97,19 @@ describe('rangos del perfil (P-20261122-0006-1)', () => {
 
 describe('paso de perfil — peso 1000 (EXP-1)', () => {
   it('muestra el error de rango bajo el peso y deshabilita Siguiente', () => {
-    const html = renderProfile({ weight: '1000' });
+    const html = renderAbout({ weight: '1000' });
     expect(html).toContain('Valor entre 30 y 250');
     expect(nextButtonIsDisabled(html)).toBe(true);
   });
 
   it('con datos validos no muestra error y habilita Siguiente', () => {
-    const html = renderProfile();
+    const html = renderAbout();
     expect(html).not.toContain('Valor entre');
     expect(nextButtonIsDisabled(html)).toBe(false);
   });
 
   it('muestra contador en focus_notes', () => {
-    const html = renderProfile({ focusNotes: 'hola' });
+    const html = renderFocus({ focusNotes: 'hola' });
     expect(html).toContain('4/300');
   });
 });

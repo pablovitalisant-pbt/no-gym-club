@@ -10,10 +10,10 @@ function read(p: string) {
 }
 
 describe('Slice v2-03b — assessment UI health/cardio', () => {
-  it('el form declara los 5 pasos en orden: profile, equipment, health, cardio, parq', () => {
+  it('el form declara los 8 pasos en orden: about, experience, goal, focus, equipment, health, cardio, parq', () => {
     const src = read(formPath);
     expect(src).toMatch(
-      /\[\s*'profile'\s*,\s*'equipment'\s*,\s*'health'\s*,\s*'cardio'\s*,\s*'parq'\s*\]/,
+      /\[\s*'about'\s*,\s*'experience'\s*,\s*'goal'\s*,\s*'focus'\s*,\s*'equipment'\s*,\s*'health'\s*,\s*'cardio'\s*,\s*'parq'\s*\]/,
     );
   });
 

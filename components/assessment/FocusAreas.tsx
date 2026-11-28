@@ -10,7 +10,8 @@ interface Props {
 
 export function FocusAreas({ value, onChange, notes, onNotesChange }: Props) {
   const t = useTranslations('assessment');
-  const inputCls = 'w-full bg-surface-900 brutalist-border brutalist-input p-4 text-on-surface font-mono-data text-body-md';
+  const inputCls =
+    'w-full min-h-[56px] rounded border border-border bg-surface-900 px-4 text-on-surface font-mono-data text-body-md focus:border-accent focus:outline-none';
 
   function toggle(area: FocusArea) {
     if (value.includes(area)) return onChange(value.filter((a) => a !== area));
@@ -20,11 +21,7 @@ export function FocusAreas({ value, onChange, notes, onNotesChange }: Props) {
 
   return (
     <div className="space-y-xs">
-      <label className="font-label-bold text-label-sm uppercase text-on-surface-variant block">
-        {t('profile.focusTitle')}
-      </label>
-      <p className="font-body-md text-on-surface-variant">{t('profile.focusHint')}</p>
-      <div className="flex flex-wrap gap-base pt-xs">
+      <div className="flex flex-wrap gap-base">
         {FOCUS_AREAS.map((area) => {
           const selected = value.includes(area);
           return (
@@ -33,10 +30,10 @@ export function FocusAreas({ value, onChange, notes, onNotesChange }: Props) {
               type="button"
               aria-pressed={selected}
               onClick={() => toggle(area)}
-              className={`brutalist-border px-3 py-2 font-label-bold text-label-sm uppercase transition-all ${
+              className={`min-h-12 rounded border px-3 py-2 font-label-bold text-label-sm transition-colors ${
                 selected
-                  ? 'bg-primary-container text-on-primary-container'
-                  : 'bg-surface-800 text-on-surface-variant hover:bg-surface-700'
+                  ? 'border-2 border-accent bg-primary-container text-on-primary-container'
+                  : 'border-border bg-surface-800 text-on-surface-variant hover:bg-surface-700'
               }`}
             >
               {t(`profile.focus_${area}`)}
@@ -54,7 +51,7 @@ export function FocusAreas({ value, onChange, notes, onNotesChange }: Props) {
         placeholder={t('profile.focusNotesPlaceholder')}
         aria-label={t('profile.focusNotes')}
       />
-      <p className="text-right text-[10px] opacity-50 font-mono-data">
+      <p className="text-right text-label-sm text-on-surface-variant font-mono-data">
         {t('profile.charCount', { count: notes.length })}
       </p>
     </div>

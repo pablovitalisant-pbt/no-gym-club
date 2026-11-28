@@ -7,7 +7,7 @@ const state = vi.hoisted(() => ({ pathname: '/dashboard' }));
 
 const DICT: Record<string, string> = {
   'assessment.stepOf': 'Paso {current} de {total}',
-  'assessment.profile.title': 'Tu perfil',
+  'assessment.about.title': 'Sobre ti',
   'assessment.progressLabel': 'Progreso de la evaluación',
   'assessment.parq.title': 'Cuestionario de salud',
 };
@@ -74,14 +74,14 @@ describe('c3a — un solo indicador de progreso accesible', () => {
     expect(page).toContain("getFlag('assessment')");
   });
 
-  it('muestra "Paso 1 de 5" con un único progressbar 1..5', () => {
+  it('muestra "Paso 1 de 8" con un único progressbar 1..8', () => {
     const html = renderToStaticMarkup(<AssessmentForm />);
-    expect(html).toContain('Paso 1 de 5');
-    expect(html).toContain('Tu perfil');
+    expect(html).toContain('Paso 1 de 8');
+    expect(html).toContain('Sobre ti');
     expect(html.match(/role="progressbar"/g)).toHaveLength(1);
     expect(html).toContain('aria-valuenow="1"');
     expect(html).toContain('aria-valuemin="0"');
-    expect(html).toContain('aria-valuemax="5"');
+    expect(html).toContain('aria-valuemax="8"');
     expect(html).not.toMatch(/\b1\. /);
   });
 
@@ -122,7 +122,16 @@ describe('c3a — error de guardado: resumen arriba con role alert', () => {
 });
 
 describe('c3a — un solo CTA primario por paso', () => {
-  it.each(['ProfileStep', 'EquipmentStep', 'HealthStep', 'CardioStep', 'ParqStep'])(
+  it.each([
+    'AboutStep',
+    'ExperienceStep',
+    'GoalStep',
+    'FocusStep',
+    'EquipmentStep',
+    'HealthStep',
+    'CardioStep',
+    'ParqStep',
+  ])(
     '%s tiene exactamente un variant="primary"',
     (name) => {
       const src = read(resolve(root, `components/assessment/${name}.tsx`));

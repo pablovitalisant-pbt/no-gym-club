@@ -375,6 +375,22 @@
     "errorTitle": "Revisa estos datos",
     "errorSave": "No pudimos guardar tu perfil. Inténtalo de nuevo.",
     "saving": "Guardando…",
+    "about": {
+      "title": "Sobre ti",
+      "hint": "Cuatro datos para calibrar tu punto de partida."
+    },
+    "experience": {
+      "title": "Tu experiencia",
+      "hint": "Así ajustamos la intensidad y el volumen."
+    },
+    "goal": {
+      "title": "Tu objetivo",
+      "hint": "Elige el que más te importe ahora."
+    },
+    "focus": {
+      "title": "¿Tienes alguna meta particular?",
+      "hint": "Elige hasta 3 zonas o habilidades (opcional)."
+    },
     "profile": {
       "title": "Tu perfil",
       "hint": "Necesitamos estos parámetros para calibrar tu intensidad inicial y volumen de entrenamiento.",

@@ -5,7 +5,10 @@ import { useRouter } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { saveProfile } from './actions';
 import { Progress } from '@/components/shadcn/progress';
-import { ProfileStep } from '@/components/assessment/ProfileStep';
+import { AboutStep } from '@/components/assessment/AboutStep';
+import { ExperienceStep } from '@/components/assessment/ExperienceStep';
+import { GoalStep } from '@/components/assessment/GoalStep';
+import { FocusStep } from '@/components/assessment/FocusStep';
 import { EquipmentStep } from '@/components/assessment/EquipmentStep';
 import { HealthStep } from '@/components/assessment/HealthStep';
 import { CardioStep } from '@/components/assessment/CardioStep';
@@ -17,13 +20,13 @@ import type {
   FocusArea,
 } from '@/lib/assessment/validate';
 
-type Step = 'profile' | 'equipment' | 'health' | 'cardio' | 'parq';
+type Step = 'about' | 'experience' | 'goal' | 'focus' | 'equipment' | 'health' | 'cardio' | 'parq';
 
 export function AssessmentForm() {
   const t = useTranslations('assessment');
   const router = useRouter();
 
-  const [step, setStep] = useState<Step>('profile');
+  const [step, setStep] = useState<Step>('about');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
@@ -118,7 +121,7 @@ export function AssessmentForm() {
     }
   }
 
-  const steps: Step[] = ['profile', 'equipment', 'health', 'cardio', 'parq'];
+  const steps: Step[] = ['about', 'experience', 'goal', 'focus', 'equipment', 'health', 'cardio', 'parq'];
 
   return (
     <div className="mx-auto max-w-lg">
@@ -152,18 +155,39 @@ export function AssessmentForm() {
         <Progress value={steps.indexOf(step) + 1} max={steps.length} />
       </nav>
 
-      {step === 'profile' && (
-        <ProfileStep
+      {step === 'about' && (
+        <AboutStep
+          displayName={displayName} setDisplayName={setDisplayName}
           age={age} setAge={setAge}
           weight={weight} setWeight={setWeight}
           height={height} setHeight={setHeight}
+          onNext={() => setStep('experience')}
+        />
+      )}
+
+      {step === 'experience' && (
+        <ExperienceStep
           experience={experience} setExperience={setExperience}
-          goal={goal} setGoal={setGoal}
-          days={days} setDays={setDays}
           trainingHistory={trainingHistory} setTrainingHistory={setTrainingHistory}
+          days={days} setDays={setDays}
+          onBack={() => setStep('about')}
+          onNext={() => setStep('goal')}
+        />
+      )}
+
+      {step === 'goal' && (
+        <GoalStep
+          goal={goal} setGoal={setGoal}
+          onBack={() => setStep('experience')}
+          onNext={() => setStep('focus')}
+        />
+      )}
+
+      {step === 'focus' && (
+        <FocusStep
           focusAreas={focusAreas} setFocusAreas={setFocusAreas}
           focusNotes={focusNotes} setFocusNotes={setFocusNotes}
-          displayName={displayName} setDisplayName={setDisplayName}
+          onBack={() => setStep('goal')}
           onNext={() => setStep('equipment')}
         />
       )}
@@ -172,7 +196,7 @@ export function AssessmentForm() {
         <EquipmentStep
           equipment={equipment}
           onToggle={toggleEquipment}
-          onBack={() => setStep('profile')}
+          onBack={() => setStep('focus')}
           onNext={() => setStep('health')}
         />
       )}

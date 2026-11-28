@@ -375,6 +375,22 @@
     "errorTitle": "Check these details",
     "errorSave": "We couldn't save your profile. Try again.",
     "saving": "Saving…",
+    "about": {
+      "title": "About you",
+      "hint": "Four details to calibrate your starting point."
+    },
+    "experience": {
+      "title": "Your experience",
+      "hint": "This is how we adjust intensity and volume."
+    },
+    "goal": {
+      "title": "Your goal",
+      "hint": "Choose what matters most right now."
+    },
+    "focus": {
+      "title": "Do you have a particular goal?",
+      "hint": "Choose up to 3 areas or skills (optional)."
+    },
     "profile": {
       "title": "Your profile",
       "hint": "We need these parameters to calibrate your initial intensity and training volume.",

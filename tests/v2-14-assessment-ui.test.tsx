@@ -4,8 +4,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 const DICT: Record<string, string> = {
   'assessment.stepOf': 'Paso {current} de {total}',
   'assessment.profile.days': 'Elige cuántos días a la semana puedes entrenar',
-  'assessment.profile.title': 'Tu perfil',
-  'assessment.profile.focusTitle': '¿Tienes alguna meta particular?',
+  'assessment.about.title': 'Sobre ti',
 };
 
 vi.mock('next-intl', () => ({
@@ -22,33 +21,31 @@ vi.mock('@/app/[locale]/(app)/assessment/actions', () => ({
 }));
 
 import { AssessmentForm } from '../app/[locale]/(app)/assessment/assessment-form';
-import { ProfileStep } from '../components/assessment/ProfileStep';
+import { ExperienceStep } from '../components/assessment/ExperienceStep';
 import { Button } from '../components/ui/Button';
 
 const noop = () => {};
 
-function profileMarkup() {
+function experienceMarkup() {
   return renderToStaticMarkup(
-    <ProfileStep
-      age="" setAge={noop} weight="" setWeight={noop} height="" setHeight={noop}
-      experience="beginner" setExperience={noop} goal="general_fitness" setGoal={noop}
+    <ExperienceStep
+      experience="beginner" setExperience={noop}
       days="3" setDays={noop} trainingHistory={null} setTrainingHistory={noop}
-      focusAreas={[]} setFocusAreas={noop} focusNotes="" setFocusNotes={noop}
-      onNext={noop}
+      onBack={noop} onNext={noop}
     />,
   );
 }
 
 describe('Slice v2-14 — indicador, días y botones', () => {
-  it('el indicador muestra "Paso 1 de 5" y no los 5 títulos apilados', () => {
+  it('el indicador muestra "Paso 1 de 8" y no los 8 títulos apilados', () => {
     const html = renderToStaticMarkup(<AssessmentForm />);
-    expect(html).toContain('Paso 1 de 5');
-    expect(html).toContain('Tu perfil');
+    expect(html).toContain('Paso 1 de 8');
+    expect(html).toContain('Sobre ti');
     expect(html.match(/1\. /g)).toBeNull();
   });
 
   it('días: 7 botones con aria-pressed y el texto de la pregunta', () => {
-    const html = profileMarkup();
+    const html = experienceMarkup();
     expect(html).toContain('Elige cuántos días a la semana puedes entrenar');
     // 7 botones-grandes de días (los pills de focus no llevan min-w-12)
     expect((html.match(/min-w-12/g) ?? []).length).toBe(7);
