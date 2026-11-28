@@ -442,6 +442,7 @@
     "equipment": {
       "title": "Equipamiento disponible",
       "hint": "Selecciona todo el equipamiento al que tienes acceso.",
+      "required": "Elige al menos un equipo para continuar.",
       "bodyweight": "Peso corporal",
       "bar": "Barra de parque",
       "ground": "Suelo",

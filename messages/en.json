@@ -442,6 +442,7 @@
     "equipment": {
       "title": "Available equipment",
       "hint": "Select all the equipment you have access to.",
+      "required": "Choose at least one equipment option to continue.",
       "bodyweight": "Bodyweight",
       "bar": "Pull-up bar",
       "ground": "Ground",

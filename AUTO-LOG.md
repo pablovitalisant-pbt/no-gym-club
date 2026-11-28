@@ -122,3 +122,4 @@ Registro de slices ejecutados en Modo PowerShell (Director → Programador). Una
 - 2026-11-28: c2d verificado en verde (typecheck/lint/test/build=0, diseno=OK;  8 files changed, 173 insertions(+), 116 deletions(-)). Commit local de la cadena del Director; revision visual por pantalla al cerrar el ciclo.
 - 2026-11-28: c3a verificado en verde (typecheck/lint/test/build=0, diseno=OK;  9 files changed, 68 insertions(+), 60 deletions(-)). Commit local de la cadena del Director; revision visual por pantalla al cerrar el ciclo.
 - 2026-11-28: c3b verificado en verde (typecheck/lint/test/build=0, diseno=OK;  10 files changed, 125 insertions(+), 223 deletions(-)). Commit local de la cadena del Director; revision visual por pantalla al cerrar el ciclo.
+- 2026-11-28: c3c verificado en verde (typecheck/lint/test/build=0, diseno=OK;  5 files changed, 78 insertions(+), 28 deletions(-)). Commit local de la cadena del Director; revision visual por pantalla al cerrar el ciclo.

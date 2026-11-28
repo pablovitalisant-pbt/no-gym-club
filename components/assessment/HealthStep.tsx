@@ -17,30 +17,43 @@ interface Props {
 
 export function HealthStep({ limitations, onToggle, notes, onNotesChange, onBack, onNext }: Props) {
   const t = useTranslations('assessment');
-  const inputCls = 'w-full bg-surface-900 brutalist-border brutalist-input p-4 text-on-surface font-mono-data text-body-md';
+  const inputCls =
+    'w-full rounded border border-border bg-surface-900 p-4 text-on-surface font-mono-data text-body-md focus:border-accent focus:outline-none';
+  const cardCls = (selected: boolean) =>
+    `flex items-center rounded border p-4 min-h-[56px] transition-colors ${
+      selected
+        ? 'border-2 border-accent bg-primary-container text-on-primary-container'
+        : 'border border-border bg-surface-800 text-on-surface hover:bg-surface-700'
+    }`;
 
   return (
     <div className="space-y-lg">
       <header>
-        <h2 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2 uppercase tracking-tight">
+        <h2 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2">
           {t('health.title')}
         </h2>
         <p className="font-body-md text-body-md text-on-surface-variant">{t('health.hint')}</p>
       </header>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-base">
+      <fieldset className="grid grid-cols-1 md:grid-cols-2 gap-base">
+        <legend className="sr-only">{t('health.title')}</legend>
         {HEALTH_LIMITATIONS.map((limitation) => (
-          <label key={limitation} className="relative cursor-pointer group">
-            <input type="checkbox" className="sr-only peer" checked={limitations.includes(limitation)} onChange={() => onToggle(limitation)} />
-            <div className="brutalist-border p-4 bg-surface-800 peer-checked:bg-primary-container peer-checked:text-on-primary-container transition-all group-hover:bg-surface-700">
-              <span className="font-label-bold text-label-sm uppercase">{t(`health.${limitation}`)}</span>
-            </div>
+          <label key={limitation} className="relative cursor-pointer">
+            <input
+              type="checkbox"
+              className="sr-only peer"
+              checked={limitations.includes(limitation)}
+              onChange={() => onToggle(limitation)}
+            />
+            <span className={cardCls(limitations.includes(limitation))}>
+              <span className="font-label-bold text-label-sm">{t(`health.${limitation}`)}</span>
+            </span>
           </label>
         ))}
-      </div>
+      </fieldset>
 
       <div className="space-y-xs">
-        <label className="font-label-bold text-label-sm uppercase text-on-surface-variant block" htmlFor="limitations-notes">
+        <label className="block font-label-bold text-label-sm text-on-surface-variant" htmlFor="limitations-notes">
           {t('health.notes')}
         </label>
         <textarea
@@ -51,8 +64,9 @@ export function HealthStep({ limitations, onToggle, notes, onNotesChange, onBack
           onChange={(e) => onNotesChange(e.target.value)}
           className={inputCls}
           placeholder={t('health.notesPlaceholder')}
+          aria-describedby="limitations-notes-count"
         />
-        <p className="text-right text-[10px] opacity-50 font-mono-data">
+        <p id="limitations-notes-count" className="text-right text-label-sm text-on-surface-variant font-mono-data">
           {t('profile.charCount', { count: notes.length })}
         </p>
       </div>

@@ -15,27 +15,40 @@ interface Props {
 
 export function CardioStep({ value, onChange, onBack, onNext }: Props) {
   const t = useTranslations('assessment');
+  const cardCls = (selected: boolean) =>
+    `flex flex-col justify-center rounded border p-4 min-h-[56px] transition-colors ${
+      selected
+        ? 'border-2 border-accent bg-primary-container text-on-primary-container'
+        : 'border border-border bg-surface-800 text-on-surface hover:bg-surface-700'
+    }`;
 
   return (
     <div className="space-y-lg">
       <header>
-        <h2 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2 uppercase tracking-tight">
+        <h2 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2">
           {t('cardio.title')}
         </h2>
         <p className="font-body-md text-body-md text-on-surface-variant">{t('cardio.hint')}</p>
       </header>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-base">
+      <fieldset className="grid grid-cols-1 md:grid-cols-2 gap-base">
+        <legend className="sr-only">{t('cardio.title')}</legend>
         {CARDIO_PREFERENCES.map((option) => (
-          <label key={option} className="relative cursor-pointer group">
-            <input type="radio" name="cardio" className="sr-only peer" checked={value === option} onChange={() => onChange(option)} />
-            <div className="brutalist-border p-4 bg-surface-800 peer-checked:bg-primary-container peer-checked:text-on-primary-container transition-all group-hover:bg-surface-700">
-              <span className="font-label-bold text-label-sm uppercase">{t(`cardio.${option}`)}</span>
-              <p className="text-label-sm opacity-80 mt-1 normal-case">{t(`cardio.${option}Desc`)}</p>
-            </div>
+          <label key={option} className="relative cursor-pointer">
+            <input
+              type="radio"
+              name="cardio"
+              className="sr-only peer"
+              checked={value === option}
+              onChange={() => onChange(option)}
+            />
+            <span className={cardCls(value === option)}>
+              <span className="font-label-bold text-label-sm">{t(`cardio.${option}`)}</span>
+              <span className="text-label-sm mt-1 opacity-80">{t(`cardio.${option}Desc`)}</span>
+            </span>
           </label>
         ))}
-      </div>
+      </fieldset>
 
       <div className="flex gap-3 pt-lg">
         <Button type="button" variant="secondary" onClick={onBack} className="w-1/3">{t('back')}</Button>
