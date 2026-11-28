@@ -263,7 +263,26 @@
   },
   "weekly": {
     "fallback": "Weekly report — coming soon",
-    "title": "Weekly Report",
+    "title": "Weekly report",
+    "hero": {
+      "sessions": "Sessions this week",
+      "range": "Week of {range}"
+    },
+    "metrics": {
+      "rpe": "Average RPE",
+      "sets": "Total sets",
+      "days": "Days trained"
+    },
+    "emptyTitle": "No sessions this week",
+    "emptyBody": "Complete a session to see your weekly report.",
+    "emptyCta": "Start a workout",
+    "planLink": "View today's plan",
+    "loading": "Loading your report…",
+    "errorTitle": "We couldn't load your report",
+    "errorBody": "Check your connection and try again.",
+    "retry": "Try again",
+    "unauthorized": "Sign in to see your weekly report.",
+    "loginCta": "Sign in",
     "sessionsThisWeek": "Sessions",
     "averageRpe": "Avg RPE",
     "totalSets": "Total Sets",

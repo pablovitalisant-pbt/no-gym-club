@@ -263,7 +263,26 @@
   },
   "weekly": {
     "fallback": "Reporte semanal — próximamente",
-    "title": "Reporte Semanal",
+    "title": "Reporte semanal",
+    "hero": {
+      "sessions": "Sesiones esta semana",
+      "range": "Semana del {range}"
+    },
+    "metrics": {
+      "rpe": "RPE promedio",
+      "sets": "Sets totales",
+      "days": "Días entrenados"
+    },
+    "emptyTitle": "Semana sin sesiones",
+    "emptyBody": "Completa una sesión para ver tu reporte semanal.",
+    "emptyCta": "Empezar entrenamiento",
+    "planLink": "Ver tu plan de hoy",
+    "loading": "Cargando tu reporte…",
+    "errorTitle": "No pudimos cargar tu reporte",
+    "errorBody": "Revisa tu conexión y vuelve a intentarlo.",
+    "retry": "Reintentar",
+    "unauthorized": "Inicia sesión para ver tu reporte.",
+    "loginCta": "Iniciar sesión",
     "sessionsThisWeek": "Sesiones",
     "averageRpe": "RPE promedio",
     "totalSets": "Sets totales",
