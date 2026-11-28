@@ -294,7 +294,29 @@
     "trendStable": "→ RPE stable",
     "noData": "No data",
     "daysTrained": "Days trained",
-    "vsLastWeek": "vs. Last Week"
+    "vsLastWeek": "vs. last week",
+    "previous": "Previous",
+    "progressAria": "{label}: {value}%",
+    "days": {
+      "short": {
+        "mon": "M",
+        "tue": "T",
+        "wed": "W",
+        "thu": "T",
+        "fri": "F",
+        "sat": "S",
+        "sun": "S"
+      }
+    },
+    "muscle": {
+      "push": "Push (chest, shoulders, triceps)",
+      "pull": "Pull (back, biceps)",
+      "legs": "Legs (quads, hamstrings, glutes)",
+      "core": "Core and stability",
+      "cardio": "Cardio",
+      "mobility": "Mobility",
+      "other": "Other"
+    }
   },
   "progress": {
     "fallback": "Progress — coming soon",

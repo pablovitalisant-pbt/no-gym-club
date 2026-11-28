@@ -1,60 +1,21 @@
-import { Calendar, Dumbbell, Zap, List, Timer, Brain, TrendingUp } from 'lucide-react';
 import type { DayMarker } from '@/lib/progress/report-helpers';
 
 interface T { (key: string, params?: Record<string, string | number>): string; }
 
-const METRIC = [Dumbbell, Zap, List, Calendar] as const;
-const MUSCLE_LABELS: Record<string, string> = {
-  push: 'Push (Chest/Delts/Triceps)', pull: 'Pull (Back/Biceps)',
-  legs: 'Legs (Quads/Hams/Glutes)', core: 'Core / Stability',
-  cardio: 'Cardio', mobility: 'Mobility',
+const DAY_KEYS: Record<string, string> = {
+  Mon: 'mon', Tue: 'tue', Wed: 'wed', Thu: 'thu', Fri: 'fri', Sat: 'sat', Sun: 'sun',
 };
 
-function formatDateRange(weekStart: Date, locale: string): string {
-  const loc = locale === 'es' ? 'es-AR' : 'en-US';
-  const start = weekStart.toLocaleDateString(loc, { month: 'short', day: 'numeric' });
-  const end = new Date(weekStart);
-  end.setDate(end.getDate() + 6);
-  const endStr = end.toLocaleDateString(loc, { month: 'short', day: 'numeric', year: 'numeric' });
-  return `${start} — ${endStr}`;
+const MUSCLE_KEYS: Record<string, string> = {
+  push: 'push', pull: 'pull', legs: 'legs', core: 'core', cardio: 'cardio', mobility: 'mobility',
+};
+
+function arrow(direction: 'up' | 'down' | 'flat' | string): string {
+  return direction === 'up' ? '↑' : direction === 'down' ? '↓' : '→';
 }
 
-export function HeroHeader({ weekStart, t, locale }: { weekStart: Date; t: T; locale: string }) {
-  return (
-    <section>
-      <p className="font-label-bold text-label-sm text-primary uppercase mb-1 tracking-widest">{t('title')}</p>
-      <h2 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2 uppercase">
-        {t('title')}
-      </h2>
-      <div className="flex items-center text-on-surface-variant gap-1">
-        <Calendar size={14} />
-        <p className="font-body-md text-body-md">{formatDateRange(weekStart, locale)}</p>
-      </div>
-    </section>
-  );
-}
-
-export function MetricCards({
-  items,
-}: {
-  items: { label: string; value: string | number }[];
-}) {
-  return (
-    <section className="grid grid-cols-2 gap-sm">
-      {items.map(({ label, value }, i) => {
-        const Icon = METRIC[i] || Dumbbell;
-        return (
-          <div key={label} className="brutalist-border bg-surface-800 p-sm flex flex-col justify-between">
-            <Icon className="text-primary-container mb-sm" size={20} />
-            <div>
-              <p className="font-label-bold text-label-sm text-on-surface-variant uppercase">{label}</p>
-              <p className="font-headline-md text-on-surface">{value}</p>
-            </div>
-          </div>
-        );
-      })}
-    </section>
-  );
+function deltaTone(direction: 'up' | 'down' | 'flat' | string): string {
+  return direction === 'up' ? 'text-success' : direction === 'down' ? 'text-error' : 'text-on-surface-variant';
 }
 
 export function ConsistencyPanel({
@@ -71,32 +32,44 @@ export function ConsistencyPanel({
   t: T;
 }) {
   return (
-    <section className="brutalist-border bg-surface-800 p-md relative overflow-hidden">
-      <div className="relative z-10 space-y-sm">
-        <div className="flex justify-between items-end">
-          <div>
-            <p className="font-label-bold text-label-sm text-primary uppercase mb-1">{t('consistency')}</p>
-            <h3 className="font-headline-md text-on-surface">
-              {trainedDays}/7 {t('daysTrained').toLowerCase()} ({trainedRatio}%)
-            </h3>
+    <section className="space-y-sm rounded bg-surface-800 p-md">
+      <div className="flex items-end justify-between gap-sm">
+        <div className="min-w-0">
+          <p className="font-label-sm text-label-sm text-on-surface-variant">{t('consistency')}</p>
+          <p className="flex items-baseline gap-xs font-headline-md text-headline-md tabular-nums text-on-surface">
+            <span>{`${trainedDays}/7`}</span>
+            <span className="font-label-sm text-label-sm text-on-surface-variant">{`${trainedRatio}%`}</span>
+          </p>
+        </div>
+        {consistencyDelta && (
+          <div className="shrink-0 text-right">
+            <p className={`font-title text-title tabular-nums ${deltaTone(consistencyDelta.direction)}`}>
+              <span aria-hidden="true">{arrow(consistencyDelta.direction)}</span>{' '}
+              {consistencyDelta.label}
+            </p>
+            <p className="font-label-sm text-label-sm text-on-surface-variant">{t('vsLastWeek')}</p>
           </div>
-          {consistencyDelta && (
-            <div className="text-right">
-              <p className="font-mono-data text-primary text-xl">{consistencyDelta.label}</p>
-              <p className="font-label-sm text-on-surface-variant">{t('vsLastWeek')}</p>
-            </div>
-          )}
-        </div>
-        <div className="w-full h-4 bg-outline">
-          <div className="bg-primary-container h-full" style={{ width: `${trainedRatio}%` }} />
-        </div>
-        <div className="flex justify-between font-label-sm text-on-surface-variant">
-          {dayMarkers.map((m) => (
-            <span key={m.day} className={m.isFuture ? 'opacity-30' : m.trained ? 'text-on-surface' : ''}>
-              {m.label}
-            </span>
-          ))}
-        </div>
+        )}
+      </div>
+      <div
+        role="progressbar"
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={trainedRatio}
+        aria-label={t('progressAria', { label: t('consistency'), value: trainedRatio })}
+        className="h-2 w-full overflow-hidden rounded bg-surface-700"
+      >
+        <div className="h-full rounded bg-primary" style={{ width: `${trainedRatio}%` }} />
+      </div>
+      <div className="flex justify-between gap-xs font-label-sm text-label-sm text-on-surface-variant">
+        {dayMarkers.map((m) => (
+          <span
+            key={m.day}
+            className={m.isFuture ? 'opacity-30' : m.trained ? 'text-on-surface' : ''}
+          >
+            {t(`days.short.${DAY_KEYS[m.day] ?? 'mon'}`)}
+          </span>
+        ))}
       </div>
     </section>
   );
@@ -119,47 +92,50 @@ export function TrendAnalysis({
 }) {
   if (sessionsCompleted === 0) return null;
 
+  const sessionsDiff = sessionsCompleted - prevSessionsCount;
+  const sessionsSign = sessionsCompleted > prevSessionsCount ? '+' : '';
+
   return (
     <section className="space-y-sm">
-      <h3 className="font-label-bold text-label-sm text-on-surface-variant uppercase flex items-center gap-1">
-        <TrendingUp size={14} /> {t('previousWeek')}
-      </h3>
-      <div className="space-y-sm">
-        <div className="brutalist-border bg-surface-800 p-sm flex justify-between items-center">
-          <div className="flex items-center gap-sm">
-            <div className="w-10 h-10 bg-surface-700 flex items-center justify-center">
-              <Timer className="text-on-surface" size={18} />
-            </div>
-            <div>
-              <p className="font-body-md text-on-surface">{t('sessionsThisWeek')}</p>
-              <p className="font-label-sm text-on-surface-variant">{t('previous')}: {prevSessionsCount}</p>
-            </div>
-          </div>
-          {prevSessionsCount > 0 && (
-            <span className="font-mono-data text-primary-container text-lg">
-              {sessionsCompleted > prevSessionsCount ? '+' : ''}{sessionsCompleted - prevSessionsCount}
+      <h3 className="font-title text-title text-on-surface">{t('previousWeek')}</h3>
+      <dl className="divide-y divide-outline-variant rounded bg-surface-800">
+        <div className="flex items-center justify-between gap-sm p-sm">
+          <dt className="min-w-0 font-body-md text-body-md text-on-surface">
+            <span className="block">{t('sessionsThisWeek')}</span>
+            <span className="block font-label-sm text-label-sm text-on-surface-variant">
+              {`${t('previous')}: ${prevSessionsCount}`}
             </span>
-          )}
-        </div>
-        {averageRpe && (
-          <div className="brutalist-border bg-surface-800 p-sm flex justify-between items-center">
-            <div className="flex items-center gap-sm">
-              <div className="w-10 h-10 bg-surface-700 flex items-center justify-center">
-                <Brain className="text-on-surface" size={18} />
-              </div>
-              <div>
-                <p className="font-body-md text-on-surface">{t('averageRpe')}</p>
-                <p className="font-label-sm text-on-surface-variant">{t('previous')}: {prevAvg?.toFixed(1) || '—'}</p>
-              </div>
-            </div>
-            {rpeDiff != null && (
-              <span className="font-mono-data text-primary-container text-lg">
-                {rpeDiff > 0 ? '+' : ''}{rpeDiff.toFixed(1)}
+          </dt>
+          <dd className="flex shrink-0 items-center gap-xs font-title text-title tabular-nums text-on-surface">
+            {sessionsCompleted}
+            {prevSessionsCount > 0 && (
+              <span className="font-label-sm text-label-sm text-on-surface-variant">
+                <span aria-hidden="true">{arrow(sessionsDiff > 0 ? 'up' : sessionsDiff < 0 ? 'down' : 'flat')}</span>{' '}
+                {`${sessionsSign}${sessionsDiff}`}
               </span>
             )}
+          </dd>
+        </div>
+        {averageRpe && (
+          <div className="flex items-center justify-between gap-sm p-sm">
+            <dt className="min-w-0 font-body-md text-body-md text-on-surface">
+              <span className="block">{t('averageRpe')}</span>
+              <span className="block font-label-sm text-label-sm text-on-surface-variant">
+                {`${t('previous')}: ${prevAvg?.toFixed(1) || '—'}`}
+              </span>
+            </dt>
+            <dd className="flex shrink-0 items-center gap-xs font-title text-title tabular-nums text-on-surface">
+              {averageRpe.toFixed(1)}
+              {rpeDiff != null && (
+                <span className="font-label-sm text-label-sm text-on-surface-variant">
+                  <span aria-hidden="true">{arrow(rpeDiff > 0 ? 'up' : rpeDiff < 0 ? 'down' : 'flat')}</span>{' '}
+                  {`${rpeDiff > 0 ? '+' : ''}${rpeDiff.toFixed(1)}`}
+                </span>
+              )}
+            </dd>
           </div>
         )}
-      </div>
+      </dl>
     </section>
   );
 }
@@ -174,22 +150,30 @@ export function MuscleDistribution({
   if (entries.length === 0) return null;
 
   return (
-    <section>
-      <h3 className="font-label-bold text-label-sm text-on-surface-variant uppercase mb-sm flex items-center gap-1">
-        <TrendingUp size={14} /> {t('muscleDistribution')}
-      </h3>
-      <div className="space-y-lg">
-        {entries.map(([group, , pct]) => (
-          <div key={group}>
-            <div className="flex justify-between font-label-bold text-label-sm uppercase mb-2">
-              <span className="text-on-surface">{MUSCLE_LABELS[group] || group}</span>
-              <span className="text-primary-container">{pct}%</span>
+    <section className="space-y-sm">
+      <h3 className="font-title text-title text-on-surface">{t('muscleDistribution')}</h3>
+      <div className="space-y-md">
+        {entries.map(([group, , pct]) => {
+          const label = t(`muscle.${MUSCLE_KEYS[group] ?? 'other'}`);
+          return (
+            <div key={group} className="space-y-xs">
+              <div className="flex justify-between gap-sm font-body-md text-body-md text-on-surface">
+                <span className="min-w-0 break-words">{label}</span>
+                <span className="shrink-0 tabular-nums text-on-surface-variant">{`${pct}%`}</span>
+              </div>
+              <div
+                role="progressbar"
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={pct}
+                aria-label={t('progressAria', { label, value: pct })}
+                className="h-2 w-full overflow-hidden rounded bg-surface-700"
+              >
+                <div className="h-full rounded bg-primary" style={{ width: `${pct}%` }} />
+              </div>
             </div>
-            <div className="h-2 bg-outline">
-              <div className="bg-primary-container h-full" style={{ width: `${pct}%` }} />
-            </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
     </section>
   );
