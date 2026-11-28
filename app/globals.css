@@ -41,11 +41,11 @@
     --c-cardio: 168 85 247;
     --c-finisher: 249 115 22;
     --c-scrim: 0 0 0;
-    /* Reproductor v3-04: descanso a pantalla completa y controles solidos */
-    --c-rest-bg: 6 38 58;
-    --c-rest-fg: 240 249 255;
-    --c-control-bg: 245 245 245;
-    --c-control-fg: 10 10 10;
+    /* Descanso y controles del reproductor, retargeteados a la direccion C (surface/primary) */
+    --c-rest-bg: 38 39 43;
+    --c-rest-fg: 242 242 242;
+    --c-control-bg: 242 106 27;
+    --c-control-fg: 16 17 19;
     /* Tokens de shadcn/ui mapeados a la paleta existente (mismos colores) */
     --c-foreground: 242 242 242;
     --c-card: 27 28 31;
@@ -100,11 +100,11 @@
     --c-cardio: 168 85 247;
     --c-finisher: 249 115 22;
     --c-scrim: 0 0 0;
-    /* Reproductor v3-04: descanso a pantalla completa y controles solidos */
-    --c-rest-bg: 204 231 255;
-    --c-rest-fg: 8 30 45;
-    --c-control-bg: 17 17 17;
-    --c-control-fg: 250 250 250;
+    /* Descanso y controles del reproductor, retargeteados a la direccion C (surface/primary) */
+    --c-rest-bg: 236 234 229;
+    --c-rest-fg: 26 26 26;
+    --c-control-bg: 194 65 12;
+    --c-control-fg: 255 255 255;
     /* Tokens de shadcn/ui mapeados a la paleta existente (mismos colores) */
     --c-foreground: 26 26 26;
     --c-card: 255 255 255;

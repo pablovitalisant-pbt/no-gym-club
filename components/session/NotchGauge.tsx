@@ -39,7 +39,7 @@ export default function NotchGauge({ progress, children, size = 320, numberSize 
           return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={stroke} strokeWidth="10" strokeLinecap="round" />;
         })}
       </svg>
-      <div className="absolute z-10 font-display-lg leading-none tabular-nums" style={{ top: numberTop, fontSize: numberSize }} aria-live="polite">{children}</div>
+      <div className="absolute z-10 font-display-lg leading-none tabular-nums" style={{ top: numberTop, fontSize: numberSize }} role="timer" aria-live="off">{children}</div>
     </div>
   );
 }

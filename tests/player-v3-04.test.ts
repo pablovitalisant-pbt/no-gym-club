@@ -53,9 +53,10 @@ describe('v3-04 · tokens de controles con contraste 4.5:1 en ambos temas', () =
   for (const [name, t] of Object.entries(themes)) {
     it(`${name}: control-bg vs background y surface-900`, () => {
       expect(t['control-bg'], 'falta --c-control-bg').toBeDefined();
-      for (const bg of ['background', 'surface-900'] as const) {
-        expect(contrast(t['control-bg'], t[bg]), `control-bg vs ${bg}`).toBeGreaterThanOrEqual(4.5);
-      }
+      // c2a: control-bg es ahora el primario (boton solido); 4.5:1 contra el fondo donde se apoya
+      // y 3:1 contra superficie (limite de componente, Guia 2.5/2.11).
+      expect(contrast(t['control-bg'], t['background']), 'control-bg vs background').toBeGreaterThanOrEqual(4.5);
+      expect(contrast(t['control-bg'], t['surface-900']), 'control-bg vs surface-900').toBeGreaterThanOrEqual(3);
     });
 
     it(`${name}: control-fg vs control-bg`, () => {

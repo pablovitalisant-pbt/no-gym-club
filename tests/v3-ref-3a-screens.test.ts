@@ -31,7 +31,8 @@ describe('v3-ref-3a — pantallas presentacionales idle/active/timing', () => {
     expect(s).toContain('gif_url');
     expect(s).toContain('noImage');
     expect(s).toContain('onError={onImageError}');
-    expect(s).toContain('SECTION_BADGES');
+    expect(s).not.toContain('SECTION_BADGES');
+    expect(s).toContain('bg-surface-700 text-on-surface-variant');
     expect(s).toContain('displayExerciseName');
     expect(s).toContain('startTimer');
     expect(s).toContain("t('done')");

@@ -4,15 +4,7 @@ import { useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/Button';
 import { Dumbbell } from 'lucide-react';
 import { displayExerciseName } from '@/lib/exercises/display-name';
-import type { FlatExercise, SessionSection } from '@/lib/session/flatten';
-
-const SECTION_BADGES: Record<SessionSection, string> = {
-  warmup: 'bg-positive/20 text-positive border-positive/40',
-  main: 'bg-primary-container text-on-primary-container',
-  finisher: 'bg-finisher/20 text-finisher border-finisher/40',
-  cardio: 'bg-cardio/20 text-cardio border-cardio/40',
-  cooldown: 'bg-info/20 text-info border-info/40',
-};
+import type { FlatExercise } from '@/lib/session/flatten';
 
 export default function ActiveScreen({
   current,
@@ -40,7 +32,7 @@ export default function ActiveScreen({
       </p>
 
       {/* Section badge */}
-      <span className={`inline-block px-3 py-1 font-label-bold text-label-sm uppercase tracking-tighter mb-sm ${SECTION_BADGES[current.section]}`}>
+      <span className="inline-block px-3 py-1 font-label-bold text-label-sm mb-sm rounded bg-surface-700 text-on-surface-variant">
         {t(current.section)}
       </span>
 
@@ -81,7 +73,7 @@ export default function ActiveScreen({
 
       {/* Technique notes */}
       {current.notes_es && (
-        <div className="brutalist-border p-sm bg-surface-800 mb-md shrink-0">
+        <div className="p-sm bg-surface-700 rounded mb-md shrink-0">
           <h3 className="font-label-bold text-label-sm text-on-surface-variant uppercase mb-2">
             {t('technique')}
           </h3>

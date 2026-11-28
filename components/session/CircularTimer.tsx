@@ -33,6 +33,8 @@ export default function CircularTimer({
       height={viewH}
       viewBox={`0 0 ${size} ${viewH}`}
       className="block mx-auto"
+      role="timer"
+      aria-live="off"
     >
       <defs>
         <linearGradient id={gradientId} x1="0%" y1="0%" x2="100%" y2="0%">

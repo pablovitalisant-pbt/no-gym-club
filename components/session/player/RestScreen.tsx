@@ -48,7 +48,7 @@ export default function RestScreen({
     <div className="flex-grow min-h-0 overflow-y-auto flex flex-col items-center justify-center bg-rest-bg text-rest-fg px-margin-mobile py-md text-center">
       <h2 className="font-headline-lg text-headline-lg uppercase tracking-widest">{t('restTitle')}</h2>
 
-      <div className={remaining <= 0 ? 'rest-blink' : ''} aria-live="polite">
+      <div className={remaining <= 0 ? 'rest-blink' : ''}>
         <NotchGauge numberSize={numberSize} progress={total && total > 0 ? 1 - remaining / total : 0}>{remaining}</NotchGauge>
       </div>
 

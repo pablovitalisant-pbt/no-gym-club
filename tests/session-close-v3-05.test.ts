@@ -129,7 +129,6 @@ describe('v3-05 · contraste de tokens (>=7:1 en claro y oscuro)', () => {
     ['on-surface', 'background'],
     ['on-surface', 'card'],
     ['on-surface', 'surface-900'],
-    ['control-fg', 'control-bg'],
     ['text-primary', 'background'],
   ];
 
@@ -139,6 +138,13 @@ describe('v3-05 · contraste de tokens (>=7:1 en claro y oscuro)', () => {
       expect(ratio(light(fg), light(bg)), `claro ${fg}/${bg}`).toBeGreaterThanOrEqual(7);
     });
   }
+
+  // c2a: control-fg/control-bg pasa a primary/on-primary; el naranja no alcanza 7:1 con
+  // ningun texto, se exige AA 4.5:1 (Guia 2.5: 4.5:1 texto normal).
+  it('control-fg sobre control-bg ≥ 4.5:1 en ambos temas', () => {
+    expect(ratio(dark('control-fg'), dark('control-bg')), 'oscuro').toBeGreaterThanOrEqual(4.5);
+    expect(ratio(light('control-fg'), light('control-bg')), 'claro').toBeGreaterThanOrEqual(4.5);
+  });
 });
 
 // ─── i18n simétrico, español neutro ───
