@@ -111,3 +111,6 @@ Registro de slices ejecutados en Modo PowerShell (Director → Programador). Una
 - Ponytail audit v3: ROJO (1 critico = flag vs test; 2 altos = reps perdidas en silencio y doble guardado; medios: localStorage, snapshot, calendario) -> v3-07 (deep) + v3-08 (sonnet, guardado que lanza excepcion) -> a05766b. Backlog: refactor session-runner.tsx (914 L), etiqueta S{n} sin i18n
 - Verificacion DT: 889/889, typecheck/lint/build 0. Re-QA del cierre (v3-07): QA-01,03,04 PASA; QA-02 (red caida) BLOQUEADO por limite del agente, cubierto por revision de codigo + tests
 - Release aprobado por Pablo (21:52, "enciende flags, commit y push"): session_done_screen=true. Sin variables de entorno nuevas ni migraciones
+
+- 2026-11-27: D1a (bc95ac3) y D1b: colores en duro a tokens, sin cambio visual; verificar verde (980 tests), diseno=OK; commits locales sin push. Programador deep. Siguiente: D2 (aplicar valores C) tras confirmar navegacion.
+
