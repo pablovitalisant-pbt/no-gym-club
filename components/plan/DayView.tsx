@@ -51,6 +51,7 @@ export default function DayView({
       <TodayCard
         view={view}
         locale={locale}
+        mediaIndex={mediaIndex}
         isCurrent={isCurrent}
         isCompleted={isCompleted}
         startEnabled={Boolean(onStart)}

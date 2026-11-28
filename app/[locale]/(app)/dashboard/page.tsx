@@ -72,7 +72,7 @@ export default async function DashboardPage({
       if (getFlag('plan_today_card')) {
         const { data: catalog } = await supabase
           .from('exercises')
-          .select('slug, name_en, gif_url, image_url')
+          .select('slug, name_en, name_es, gif_url, image_url')
           .eq('is_active', true);
         mediaIndex = buildMediaIndex(catalog ?? []);
       }

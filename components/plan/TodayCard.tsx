@@ -5,12 +5,13 @@ import { Moon, Play } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { exerciseAmount } from '@/components/plan/PlanExerciseList';
 import { estimateSessionMinutes, sessionExercises } from '@/lib/plan/session-summary';
-import { displayExerciseName } from '@/lib/exercises/display-name';
+import { resolveDisplayName, type MediaIndex } from '@/lib/exercises/media-index';
 import type { PlanDayView } from '@/lib/plan/day-view';
 
 export default function TodayCard({
   view,
   locale,
+  mediaIndex = {},
   isCurrent,
   isCompleted,
   startEnabled,
@@ -20,6 +21,7 @@ export default function TodayCard({
 }: {
   view: PlanDayView;
   locale: string;
+  mediaIndex?: MediaIndex;
   isCurrent: boolean;
   isCompleted: boolean;
   startEnabled: boolean;
@@ -85,7 +87,7 @@ export default function TodayCard({
         <ul className="divide-y divide-border">
           {exercises.map((ex, i) => (
             <li key={i} className="flex items-center justify-between gap-sm py-xs text-label-sm">
-              <span className="text-on-surface">{displayExerciseName(ex.exercise)}</span>
+              <span className="text-on-surface">{resolveDisplayName(ex.exercise, locale, mediaIndex)}</span>
               <span className="text-on-surface-variant">{exerciseAmount(ex)}</span>
             </li>
           ))}

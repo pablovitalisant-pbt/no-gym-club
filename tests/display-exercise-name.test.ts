@@ -36,7 +36,6 @@ describe('displayExerciseName', () => {
 
 describe('componentes muestran el nombre vía displayExerciseName', () => {
   const components = [
-    'components/plan/PlanExerciseList.tsx',
     'app/[locale]/(app)/dashboard/dashboard-client.tsx',
     'app/[locale]/(session)/session/[id]/session-runner.tsx',
     'components/session/ContinuousPlayer.tsx',
@@ -50,5 +49,11 @@ describe('componentes muestran el nombre vía displayExerciseName', () => {
   it.each(components)('%s importa displayExerciseName', (file) => {
     const source = readFileSync(resolve(__dirname, '..', file), 'utf-8');
     expect(source).toContain('displayExerciseName');
+  });
+
+  // c4a: la lista del plan resuelve el nombre localizado; resolveDisplayName usa displayExerciseName.
+  it('components/plan/PlanExerciseList.tsx usa resolveDisplayName', () => {
+    const source = readFileSync(resolve(__dirname, '../components/plan/PlanExerciseList.tsx'), 'utf-8');
+    expect(source).toContain('resolveDisplayName');
   });
 });
