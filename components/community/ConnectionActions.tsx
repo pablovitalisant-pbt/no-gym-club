@@ -20,6 +20,11 @@ interface Props {
   connection: CommunityConnection | null;
 }
 
+const GHOST = 'border-input text-on-surface hover:bg-surface-700';
+const FOCUS = 'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent';
+const CTA_LINK = `inline-flex min-h-[56px] items-center justify-center rounded bg-accent px-6 font-label-bold text-label-bold text-on-primary transition-colors hover:bg-accent/90 ${FOCUS}`;
+const CONFIRM_GROUP = 'space-y-sm rounded border border-outline-variant bg-surface-900 p-sm';
+
 export default function ConnectionActions({ myId, targetUserId, name, connection }: Props) {
   const t = useTranslations('community');
   const router = useRouter();
@@ -36,75 +41,103 @@ export default function ConnectionActions({ myId, targetUserId, name, connection
       setError(t(communityErrorKey(res.error ?? '')));
       return;
     }
-    setConfirming(false);
     router.refresh();
   }
 
-  if (!connection) {
-    return (
-      <div className="space-y-sm">
+  return (
+    <div
+      role="group"
+      aria-label={t('profileActions')}
+      className="space-y-sm border-t border-outline-variant pt-md"
+    >
+      {!connection && (
         <Button onClick={() => run(() => requestConnection(targetUserId))} disabled={busy}>
           {t('sendRequest')}
         </Button>
-        {error && <p className="text-error font-label-sm">{error}</p>}
-      </div>
-    );
-  }
+      )}
 
-  if (connection.status === 'pending' && connection.requester_id === myId) {
-    return (
-      <div className="space-y-sm">
-        <p className="text-on-surface">{t('requestSent')}</p>
-        <Button variant="ghost" onClick={() => run(() => cancelConnection(connection.id))} disabled={busy}>
-          {t('cancelRequest')}
-        </Button>
-        {error && <p className="text-error font-label-sm">{error}</p>}
-      </div>
-    );
-  }
+      {connection?.status === 'pending' && connection.requester_id === myId && (
+        <>
+          <p className="text-label-sm text-on-surface-variant">{t('requestSent')}</p>
+          <Button
+            variant="ghost"
+            className={GHOST}
+            onClick={() => run(() => cancelConnection(connection.id))}
+            disabled={busy}
+          >
+            {t('cancelRequest')}
+          </Button>
+        </>
+      )}
 
-  if (connection.status === 'pending') {
-    return (
-      <div className="space-y-sm">
-        <div className="flex gap-sm">
-          <Button onClick={() => run(() => respondConnection(connection.id, true))} disabled={busy}>
+      {connection?.status === 'pending' && connection.requester_id !== myId && (
+        <div className="flex flex-wrap gap-sm">
+          <Button
+            onClick={() => run(() => respondConnection(connection.id, true))}
+            disabled={busy}
+          >
             {t('accept')}
           </Button>
-          <Button variant="ghost" onClick={() => run(() => respondConnection(connection.id, false))} disabled={busy}>
+          <Button
+            variant="ghost"
+            className={GHOST}
+            onClick={() => run(() => respondConnection(connection.id, false))}
+            disabled={busy}
+          >
             {t('reject')}
           </Button>
         </div>
-        {error && <p className="text-error font-label-sm">{error}</p>}
-      </div>
-    );
-  }
-
-  return (
-    <div className="space-y-sm">
-      <Link
-        href={`/community/chat/${connection.id}`}
-        className="inline-flex items-center justify-center px-6 py-3 min-h-[56px] text-base font-semibold bg-accent text-surface-900 hover:bg-accent/90"
-      >
-        {t('sendMessage')}
-      </Link>
-      {confirming ? (
-        <div className="space-y-sm">
-          <p className="text-on-surface">{t('disconnectConfirm', { name })}</p>
-          <div className="flex gap-sm">
-            <Button onClick={() => run(() => cancelConnection(connection.id))} disabled={busy}>
-              {t('confirm')}
-            </Button>
-            <Button variant="ghost" onClick={() => setConfirming(false)} disabled={busy}>
-              {t('cancel')}
-            </Button>
-          </div>
-        </div>
-      ) : (
-        <Button variant="ghost" onClick={() => setConfirming(true)} disabled={busy}>
-          {t('disconnect')}
-        </Button>
       )}
-      {error && <p className="text-error font-label-sm">{error}</p>}
+
+      {connection?.status === 'accepted' && (
+        <>
+          <Link href={`/community/chat/${connection.id}`} className={CTA_LINK}>
+            {t('sendMessage')}
+          </Link>
+          {confirming ? (
+            <div
+              role="group"
+              aria-label={t('disconnectConfirm', { name })}
+              className={CONFIRM_GROUP}
+            >
+              <p className="text-label-sm text-on-surface">{t('disconnectConfirm', { name })}</p>
+              <div className="flex flex-wrap gap-sm">
+                <Button
+                  variant="ghost"
+                  className="border-error text-error hover:bg-surface-700"
+                  onClick={() => run(() => cancelConnection(connection.id))}
+                  disabled={busy}
+                >
+                  {t('confirm')}
+                </Button>
+                <Button
+                  variant="ghost"
+                  className={GHOST}
+                  onClick={() => setConfirming(false)}
+                  disabled={busy}
+                >
+                  {t('cancel')}
+                </Button>
+              </div>
+            </div>
+          ) : (
+            <Button
+              variant="ghost"
+              className={GHOST}
+              onClick={() => setConfirming(true)}
+              disabled={busy}
+            >
+              {t('disconnect')}
+            </Button>
+          )}
+        </>
+      )}
+
+      {error && (
+        <p role="alert" className="text-error text-label-sm">
+          {error}
+        </p>
+      )}
     </div>
   );
 }

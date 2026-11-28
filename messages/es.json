@@ -650,6 +650,8 @@
     "focus": "Énfasis",
     "comuna": "Comuna",
     "about": "Sobre la persona",
+    "profileActions": "Acciones del perfil",
+    "moreActions": "Más acciones",
     "block": "Bloquear",
     "blockConfirm": "¿Bloquear a {name}? Dejarán de verse en la comunidad.",
     "confirm": "Confirmar",

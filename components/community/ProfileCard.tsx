@@ -16,7 +16,7 @@ export default function ProfileCard({ person }: { person: CommunityPerson }) {
   return (
     <Link
       href={`/community/${person.user_id}`}
-      className="flex items-center gap-md rounded border border-outline-variant bg-surface-800 p-md transition-colors hover:bg-surface-700"
+      className="flex items-center gap-md rounded border border-outline-variant bg-surface-800 p-md transition-colors hover:bg-surface-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
     >
       {person.avatar_url ? (
         // eslint-disable-next-line @next/next/no-img-element

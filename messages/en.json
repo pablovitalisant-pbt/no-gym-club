@@ -650,6 +650,8 @@
     "focus": "Focus",
     "comuna": "Comuna",
     "about": "About the person",
+    "profileActions": "Profile actions",
+    "moreActions": "More actions",
     "block": "Block",
     "blockConfirm": "Block {name}? You will no longer see each other in the community.",
     "confirm": "Confirm",
