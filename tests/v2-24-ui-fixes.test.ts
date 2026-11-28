@@ -37,20 +37,15 @@ function ratio(a: string, b: string): number {
 }
 
 describe('v2-24 — barra de estadisticas del hero en movil', () => {
-  it('fluye debajo de los botones y solo es absolute desde md', () => {
-    expect(landing).toContain("getFlag('landing_hero_mobile_bar')");
-    expect(landing).toContain('static md:absolute md:bottom-0');
-    // la barra ya no arranca con posicionamiento absoluto en movil
-    expect(landing).not.toMatch(/className="absolute bottom-0 left-0 w-full brutalist-border/);
+  // c8c: la barra de stats (Bug #13.2) se elimino del landing; el flag queda sin uso.
+  it('la landing ya no renderiza la barra de stats', () => {
+    expect(landing).not.toContain('landing_hero_mobile_bar');
+    expect(landing).not.toContain('brutalist-border');
+    expect(landing).not.toContain('divide-x');
   });
 
-  it('con el flag encendido el hero reserva espacio para la barra absoluta desde md', () => {
-    expect(landing).toMatch(/heroBarFlow \? 'md:pb-32' : ''/);
-  });
-
-  it('flag landing_hero_mobile_bar existe y es booleano', () => {
-    expect(flags).toHaveProperty('landing_hero_mobile_bar');
-    expect(typeof flags.landing_hero_mobile_bar).toBe('boolean');
+  it('el flag landing_hero_mobile_bar se retiro al eliminar la barra', () => {
+    expect(flags).not.toHaveProperty('landing_hero_mobile_bar');
   });
 });
 

@@ -20,7 +20,6 @@
   "profile_settings": true,
   "community": true,
   "community_chat": true,
-  "landing_hero_mobile_bar": true,
   "shadcn_ui": true,
   "session_done_screen": true
 }
