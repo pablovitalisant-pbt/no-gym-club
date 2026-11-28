@@ -495,6 +495,11 @@
     "test": {
       "title": "Pruebas físicas",
       "hint": "Cinco pruebas cortas para calibrar tu punto de partida. Puedes usar \"No puedo hacerlo\" en cualquier paso.",
+      "progress": "Prueba {current} de {total}",
+      "saving": "Guardando…",
+      "error": "No pudimos guardar tus resultados. Tus respuestas siguen aquí; inténtalo de nuevo.",
+      "errorTitle": "Revisa tus resultados",
+      "retry": "Reintentar",
       "cannot": "No puedo hacerlo",
       "back": "Atrás",
       "next": "Siguiente",

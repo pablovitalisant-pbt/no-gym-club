@@ -495,6 +495,11 @@
     "test": {
       "title": "Physical tests",
       "hint": "Five short tests to calibrate your starting point. You can use \"I can't do it\" at any step.",
+      "progress": "Test {current} of {total}",
+      "saving": "Saving…",
+      "error": "We couldn't save your results. Your answers are still here; try again.",
+      "errorTitle": "Check your results",
+      "retry": "Try again",
       "cannot": "I can't do it",
       "back": "Back",
       "next": "Next",
