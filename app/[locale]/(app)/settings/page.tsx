@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server';
+import { Button } from '@/components/ui/Button';
 import { getFlag } from '@/lib/flags';
 import { createClient } from '@/lib/supabase/server';
 import SettingsClient from './settings-client';
@@ -15,7 +16,7 @@ export default async function SettingsPage({
   if (!getFlag('profile_settings')) {
     return (
       <div className="flex items-center justify-center py-24">
-        <p className="text-lg text-text-muted">{t('fallback')}</p>
+        <p className="text-body-md text-on-surface-variant">{t('fallback')}</p>
       </div>
     );
   }
@@ -27,8 +28,12 @@ export default async function SettingsPage({
 
   if (!user) {
     return (
-      <div className="flex items-center justify-center py-24">
-        <p className="text-negative-soft text-sm">Unauthorized</p>
+      <div className="mx-auto flex max-w-2xl flex-col items-start gap-sm py-xl">
+        <h1 className="font-title text-title text-on-surface">{t('unauthorizedTitle')}</h1>
+        <p className="text-body-md text-on-surface-variant">{t('unauthorizedBody')}</p>
+        <Button as="a" href={`/${locale}/login`}>
+          {t('signIn')}
+        </Button>
       </div>
     );
   }
