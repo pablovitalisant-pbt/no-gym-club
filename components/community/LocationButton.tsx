@@ -4,6 +4,8 @@ import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/Button';
 
+const GHOST = 'border-input text-on-surface hover:bg-surface-700';
+
 export default function LocationButton({
   onLocated,
 }: {
@@ -27,11 +29,19 @@ export default function LocationButton({
 
   return (
     <div className="space-y-xs">
-      <Button variant="secondary" onClick={locate} disabled={state === 'loading'}>
+      <Button variant="ghost" className={GHOST} onClick={locate} disabled={state === 'loading'}>
         {state === 'loading' ? t('locating') : t('useLocation')}
       </Button>
-      {state === 'ok' && <p className="text-positive font-label-sm">{t('locationOk')}</p>}
-      {state === 'denied' && <p className="text-on-surface-variant font-label-sm">{t('locationDenied')}</p>}
+      {state === 'ok' && (
+        <p role="status" className="text-label-sm text-success">
+          {t('locationOk')}
+        </p>
+      )}
+      {state === 'denied' && (
+        <p role="status" className="text-label-sm text-on-surface-variant">
+          {t('locationDenied')}
+        </p>
+      )}
     </div>
   );
 }
