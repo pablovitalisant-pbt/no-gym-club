@@ -371,6 +371,10 @@
     "back": "Atrás",
     "submit": "Guardar",
     "stepOf": "Paso {current} de {total}",
+    "progressLabel": "Progreso de la evaluación",
+    "errorTitle": "Revisa estos datos",
+    "errorSave": "No pudimos guardar tu perfil. Inténtalo de nuevo.",
+    "saving": "Guardando…",
     "profile": {
       "title": "Tu perfil",
       "hint": "Necesitamos estos parámetros para calibrar tu intensidad inicial y volumen de entrenamiento.",

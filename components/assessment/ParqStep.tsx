@@ -7,13 +7,12 @@ const PARQ_QUESTIONS = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7'] as const;
 interface Props {
   parq: Record<string, boolean>;
   setParq: Dispatch<SetStateAction<Record<string, boolean>>>;
-  error: string;
   loading: boolean;
   onBack: () => void;
   onSubmit: () => void;
 }
 
-export function ParqStep({ parq, setParq, error, loading, onBack, onSubmit }: Props) {
+export function ParqStep({ parq, setParq, loading, onBack, onSubmit }: Props) {
   const t = useTranslations('assessment');
 
   return (
@@ -45,12 +44,10 @@ export function ParqStep({ parq, setParq, error, loading, onBack, onSubmit }: Pr
         </div>
       ))}
 
-      {error && <p className="text-sm text-error">{error}</p>}
-
       <div className="flex gap-3 pt-lg">
         <Button type="button" variant="secondary" onClick={onBack} className="w-1/3">{t('back')}</Button>
-        <Button type="button" variant="primary" onClick={onSubmit} disabled={loading || PARQ_QUESTIONS.some((q) => parq[q] === undefined)} className="w-2/3">
-          {loading ? '...' : t('submit')}
+        <Button type="button" variant="primary" onClick={onSubmit} disabled={loading || PARQ_QUESTIONS.some((q) => parq[q] === undefined)} aria-busy={loading} className="w-2/3">
+          {loading ? t('saving') : t('submit')}
         </Button>
       </div>
     </div>

@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { saveProfile } from './actions';
@@ -19,13 +19,30 @@ import type {
 
 type Step = 'profile' | 'equipment' | 'health' | 'cardio' | 'parq';
 
-export function AssessmentForm({ stepIndicator = true, shadcnUi = false }: { stepIndicator?: boolean; shadcnUi?: boolean }) {
+export function AssessmentForm() {
   const t = useTranslations('assessment');
   const router = useRouter();
 
   const [step, setStep] = useState<Step>('profile');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+
+  const indicatorRef = useRef<HTMLElement>(null);
+  const errorRef = useRef<HTMLDivElement>(null);
+  const firstStep = useRef(true);
+
+  useEffect(() => {
+    if (firstStep.current) {
+      firstStep.current = false;
+      return;
+    }
+    indicatorRef.current?.focus({ preventScroll: true });
+    indicatorRef.current?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }, [step]);
+
+  useEffect(() => {
+    if (error) errorRef.current?.focus();
+  }, [error]);
 
   // profile
   const [age, setAge] = useState('');
@@ -89,7 +106,7 @@ export function AssessmentForm({ stepIndicator = true, shadcnUi = false }: { ste
     });
 
     if (!result.success) {
-      setError(result.error || 'Error saving profile');
+      setError(result.error || t('errorSave'));
       setLoading(false);
       return;
     }
@@ -105,41 +122,35 @@ export function AssessmentForm({ stepIndicator = true, shadcnUi = false }: { ste
 
   return (
     <div className="mx-auto max-w-lg">
-      {/* Step indicator: Paso N de 5 + nombre + barra segmentada */}
-      {stepIndicator ? (
-        <nav className="mb-lg space-y-sm">
-          <div className="flex items-baseline justify-between gap-3">
-            <span className="font-label-bold text-label-bold text-primary">
-              {t('stepOf', { current: steps.indexOf(step) + 1, total: steps.length })}
-            </span>
-            <span className="font-body-md text-body-md text-on-surface text-right">
-              {t(`${step}.title`)}
-            </span>
-          </div>
-          {shadcnUi ? (
-            <Progress value={steps.indexOf(step) + 1} max={steps.length} />
-          ) : (
-            <div className="flex gap-1" aria-hidden="true">
-              {steps.map((s, i) => (
-                <div
-                  key={s}
-                  className={`h-2 flex-1 ${i <= steps.indexOf(step) ? 'bg-accent' : 'bg-outline'}`}
-                />
-              ))}
-            </div>
-          )}
-        </nav>
-      ) : (
-        <nav className="mb-lg border-b border-outline flex justify-between items-end">
-          {steps.map((s, i) => (
-            <div key={s} className={`flex-1 pb-2 ${s === step ? 'border-b-2 border-primary-container' : 'border-b-2 border-outline'}`}>
-              <span className="font-label-bold text-label-sm text-on-surface-variant">
-                {i + 1}. {t(`${s}.title`)}
-              </span>
-            </div>
-          ))}
-        </nav>
+      {error && (
+        <div
+          ref={errorRef}
+          role="alert"
+          tabIndex={-1}
+          className="mb-lg rounded border border-error p-4 space-y-1 focus:outline-none"
+        >
+          <p className="font-label-bold text-label-bold text-error">{t('errorTitle')}</p>
+          <p className="font-body-md text-body-md text-on-surface">{error}</p>
+        </div>
       )}
+
+      <nav
+        ref={indicatorRef}
+        aria-label={t('progressLabel')}
+        aria-live="polite"
+        tabIndex={-1}
+        className="mb-lg space-y-sm focus:outline-none"
+      >
+        <div className="flex items-baseline justify-between gap-3">
+          <span className="font-label-bold text-label-bold text-primary">
+            {t('stepOf', { current: steps.indexOf(step) + 1, total: steps.length })}
+          </span>
+          <span className="font-body-md text-body-md text-on-surface text-right">
+            {t(`${step}.title`)}
+          </span>
+        </div>
+        <Progress value={steps.indexOf(step) + 1} max={steps.length} />
+      </nav>
 
       {step === 'profile' && (
         <ProfileStep
@@ -190,7 +201,6 @@ export function AssessmentForm({ stepIndicator = true, shadcnUi = false }: { ste
         <ParqStep
           parq={parq}
           setParq={setParq}
-          error={error}
           loading={loading}
           onBack={() => setStep('cardio')}
           onSubmit={handleSubmit}

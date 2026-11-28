@@ -371,6 +371,10 @@
     "back": "Back",
     "submit": "Save",
     "stepOf": "Step {current} of {total}",
+    "progressLabel": "Assessment progress",
+    "errorTitle": "Check these details",
+    "errorSave": "We couldn't save your profile. Try again.",
+    "saving": "Saving…",
     "profile": {
       "title": "Your profile",
       "hint": "We need these parameters to calibrate your initial intensity and training volume.",

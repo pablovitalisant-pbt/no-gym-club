@@ -168,14 +168,11 @@ describe('v2-27 — Progress accesible', () => {
     expect(renderToStaticMarkup(<Progress value={-1} max={5} />)).toContain('width:0%');
   });
 
-  it('evaluacion usa Progress solo con el flag encendido', () => {
-    const on = renderToStaticMarkup(<AssessmentForm shadcnUi />);
-    expect(on).toContain('role="progressbar"');
-    expect(on).toContain('aria-valuenow="1"');
-    expect(on).toContain('aria-valuemax="5"');
-
-    const off = renderToStaticMarkup(<AssessmentForm />);
-    expect(off).not.toContain('role="progressbar"');
+  it('evaluacion usa Progress siempre, sin camino dual (c3a)', () => {
+    const html = renderToStaticMarkup(<AssessmentForm />);
+    expect(html).toContain('role="progressbar"');
+    expect(html).toContain('aria-valuenow="1"');
+    expect(html).toContain('aria-valuemax="5"');
   });
 });
 

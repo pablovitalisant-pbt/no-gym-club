@@ -21,6 +21,9 @@ interface NavItem {
 export default function BottomNavBar({ items }: { items: NavItem[] }) {
   const pathname = usePathname();
 
+  // ponytail: la evaluación es un flujo enfocado; sin barra inferior
+  if (pathname.startsWith('/assessment')) return null;
+
   return (
     <nav className="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center bg-surface-800 px-2 pb-safe h-16 border-t border-outline">
       {items.map((item) => {
