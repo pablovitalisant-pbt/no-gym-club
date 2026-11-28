@@ -41,23 +41,23 @@ export default function RepsScreen({
   const t = useTranslations('session');
   return (
     <div className="flex-grow flex flex-col items-center justify-center bg-background text-on-surface px-margin-mobile py-md text-center">
-      <h2 className="font-headline-lg text-headline-lg uppercase">{exerciseName}</h2>
+      <h2 className="font-headline-lg text-headline-lg">{exerciseName}</h2>
       {(showSet || side) && (
-        <p className="font-label-bold text-[32px] text-on-surface mt-1">
+        <p className="font-label-bold text-headline-lg text-on-surface mt-1">
           {showSet && t('setOf', { current: set, total: sets })}
           {side && `${showSet ? ' · ' : ''}${t('side', { n: side === 'left' ? 1 : 2 })}`}
         </p>
       )}
 
-      <p className="font-label-bold text-label-bold uppercase tracking-widest text-primary-container mt-md">
+      <p className="font-label-bold text-label-bold tracking-widest text-on-surface-variant mt-md">
         {t('objective')}
       </p>
-      <p className="font-display-lg text-[96px] leading-none text-primary">{prescribed}</p>
+      <p className="font-display-lg text-display-lg leading-none text-on-surface">{prescribed}</p>
 
       <div className="flex items-center gap-4 my-md">
         <button
           onClick={() => onChange(bump(value, -1))}
-          className="min-h-[64px] w-16 border-2 border-control-bg bg-control-bg text-control-fg font-display-lg text-[32px] leading-none"
+          className="min-h-[64px] w-16 rounded border border-outline-variant bg-surface-800 text-on-surface font-headline-md text-headline-md leading-none"
           aria-label={t('repsMinus')}
         >
           −
@@ -71,11 +71,11 @@ export default function RepsScreen({
           onClick={selectAll}
           onChange={(e) => onChange(e.target.value)}
           aria-label={t('repsDone')}
-          className="w-28 h-16 text-center font-display-lg text-[40px] leading-none border-2 border-outline-variant bg-surface-900 text-on-surface tabular-nums"
+          className="w-28 h-16 text-center font-display-lg text-headline-lg leading-none rounded border border-outline-variant bg-surface-900 text-on-surface tabular-nums"
         />
         <button
           onClick={() => onChange(bump(value, 1))}
-          className="min-h-[64px] w-16 border-2 border-control-bg bg-control-bg text-control-fg font-display-lg text-[32px] leading-none"
+          className="min-h-[64px] w-16 rounded border border-outline-variant bg-surface-800 text-on-surface font-headline-md text-headline-md leading-none"
           aria-label={t('repsPlus')}
         >
           +
@@ -84,7 +84,7 @@ export default function RepsScreen({
 
       <button
         onClick={onDone}
-        className="w-full max-w-sm min-h-[96px] border-2 border-primary bg-primary text-on-primary font-display-lg text-[32px] uppercase leading-none"
+        className="w-full max-w-sm min-h-[96px] rounded bg-control-bg text-control-fg font-display-lg text-headline-md leading-none"
       >
         {t('repsDone')}
       </button>

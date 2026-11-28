@@ -46,21 +46,27 @@ export default function RestScreen({
   }, [nextLabel]);
   return (
     <div className="flex-grow min-h-0 overflow-y-auto flex flex-col items-center justify-center bg-rest-bg text-rest-fg px-margin-mobile py-md text-center">
-      <h2 className="font-headline-lg text-headline-lg uppercase tracking-widest">{t('restTitle')}</h2>
+      <h2 className="font-headline-lg text-headline-lg tracking-widest">{t('restTitle')}</h2>
 
       <div className={remaining <= 0 ? 'rest-blink' : ''}>
         <NotchGauge numberSize={numberSize} progress={total && total > 0 ? 1 - remaining / total : 0}>{remaining}</NotchGauge>
       </div>
 
+      {remaining <= 3 && (
+        <p role="status" className="font-label-bold text-label-sm text-positive">
+          {t('restDone')}
+        </p>
+      )}
+
       {nextLabel && (
         <div className="mt-4 font-body-lg text-body-lg text-rest-fg">
           <p className="flex flex-wrap items-baseline justify-center gap-x-2">
             <span>{t('nextUp')}: {nextLabel}</span>
-            {showSet && nextSet !== null && <strong className="font-bold text-[22px]">· {t('setOf', { current: nextSet, total: nextSets })}</strong>}
+            {showSet && nextSet !== null && <strong className="font-bold text-headline-md">· {t('setOf', { current: nextSet, total: nextSets })}</strong>}
           </p>
           {nextGifUrl && (
             <>
-              <button type="button" onClick={() => setShowNext((open) => !open)} aria-expanded={showNext} aria-controls="next-exercise-gif" className="mt-3 min-h-[56px] border-2 border-rest-fg bg-transparent px-5 text-base font-label-bold uppercase">
+              <button type="button" onClick={() => setShowNext((open) => !open)} aria-expanded={showNext} aria-controls="next-exercise-gif" className="mt-3 min-h-[56px] rounded border border-rest-fg bg-transparent px-5 text-base font-label-bold">
                 {showNext ? t('hideNextExercise') : t('showNextExercise')}
               </button>
               {showNext && (
@@ -68,7 +74,7 @@ export default function RestScreen({
                   {gifFailed ? (
                     <p>{t('noImage')}</p>
                   ) : (
-                    <img src={nextGifUrl} loading="lazy" alt={t('nextExerciseGifAlt', { name: nextLabel })} className="max-h-[40vh] object-contain bg-surface-900" onError={() => setGifFailed(true)} />
+                    <img src={nextGifUrl} loading="lazy" alt={t('nextExerciseGifAlt', { name: nextLabel })} className="max-h-[40vh] object-contain bg-surface-900 rounded" onError={() => setGifFailed(true)} />
                   )}
                 </div>
               )}
@@ -80,13 +86,13 @@ export default function RestScreen({
       <div className="flex flex-wrap items-center justify-center gap-3 mt-md w-full max-w-sm">
         <button
           onClick={onAddSeconds}
-          className="flex-1 min-h-[64px] border-2 border-rest-fg bg-transparent text-rest-fg font-label-bold text-label-bold uppercase"
+          className="flex-1 min-h-[64px] rounded border border-rest-fg bg-transparent text-rest-fg font-label-bold text-label-bold"
         >
           {t('addSeconds')}
         </button>
         <button
           onClick={onSkip}
-          className="flex-1 min-h-[64px] border-2 border-control-bg bg-control-bg text-control-fg font-label-bold text-label-bold uppercase"
+          className="flex-1 min-h-[64px] rounded bg-surface-700 text-on-surface font-label-bold text-label-bold"
         >
           {t('skipRest')}
         </button>
@@ -95,7 +101,7 @@ export default function RestScreen({
       {manual && waiting && (
         <button
           onClick={onContinue}
-          className="mt-sm w-full max-w-sm min-h-[64px] border-2 border-rest-fg bg-rest-fg text-rest-bg font-label-bold text-label-bold uppercase"
+          className="mt-sm w-full max-w-sm min-h-[64px] rounded bg-rest-fg text-rest-bg font-label-bold text-label-bold"
         >
           {t('continue')}
         </button>

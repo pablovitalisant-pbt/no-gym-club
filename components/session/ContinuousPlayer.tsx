@@ -95,7 +95,7 @@ export default function ContinuousPlayer({ sessionId, exercises, audioEnabled, o
         />
       )}
 
-      <div className="bg-background px-margin-mobile py-sm space-y-2 border-t-2 border-outline-variant">
+      <div className="bg-background px-margin-mobile py-sm space-y-2 border-t border-outline-variant">
         <div className="flex items-center gap-2">
           <ModeToggle mode={p.mode} onChange={p.onSetMode} />
         </div>
@@ -107,18 +107,18 @@ export default function ContinuousPlayer({ sessionId, exercises, audioEnabled, o
           onStopRequest={() => p.setConfirmStop(true)}
         />
         {p.confirmStop && (
-          <div className="border-2 border-error bg-surface-900 p-sm space-y-2">
+          <div className="rounded border border-error bg-surface-900 p-sm space-y-2">
             <p className="font-body-md text-body-md text-on-surface">{t('stopConfirm')}</p>
             <div className="flex gap-2">
               <button
                 onClick={p.stop}
-                className="flex-1 min-h-[64px] border-2 border-error bg-error text-on-error font-label-bold text-label-bold uppercase"
+                className="flex-1 min-h-[56px] rounded bg-error text-on-error font-label-bold text-label-bold"
               >
                 {t('stopConfirmYes')}
               </button>
               <button
                 onClick={() => p.setConfirmStop(false)}
-                className="flex-1 min-h-[64px] border-2 border-control-bg bg-control-bg text-control-fg font-label-bold text-label-bold uppercase"
+                className="flex-1 min-h-[56px] rounded bg-surface-700 text-on-surface font-label-bold text-label-bold"
               >
                 {t('cancel')}
               </button>

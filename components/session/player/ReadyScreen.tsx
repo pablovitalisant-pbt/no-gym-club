@@ -13,11 +13,15 @@ export default function ReadyScreen({ exerciseName, remaining, nextLabel }: Prop
   const t = useTranslations('session');
   return (
     <div className="flex-grow flex flex-col items-center justify-center bg-surface-900 text-on-surface px-margin-mobile py-md text-center">
-      <p className="font-label-bold text-label-bold uppercase tracking-widest text-primary-container mb-2">
+      <p className="font-label-bold text-label-bold tracking-widest text-on-surface-variant mb-2">
         {t('getReady')}
       </p>
-      <h2 className="font-headline-lg text-headline-lg uppercase">{exerciseName}</h2>
-      <p className="font-display-lg text-[96px] leading-none text-primary tabular-nums my-md" aria-live="polite">
+      <h2 className="font-headline-lg text-headline-lg">{exerciseName}</h2>
+      <p
+        role="timer"
+        aria-live="off"
+        className="font-display-lg text-display-lg leading-none text-primary tabular-nums my-md"
+      >
         {remaining}
       </p>
       {nextLabel && (

@@ -94,7 +94,7 @@ describe('v3-10 — serie protagonista y input de reps listo para escribir', () 
     for (const f of ['WorkScreen.tsx', 'RepsScreen.tsx']) {
       const s = player(f);
       expect(s).toContain("t('setOf'");
-      expect(s).toContain('font-label-bold text-[32px] text-on-surface');
+      expect(s).toContain('font-label-bold text-headline-lg text-on-surface');
     }
   });
 
@@ -102,7 +102,7 @@ describe('v3-10 — serie protagonista y input de reps listo para escribir', () 
     const s = player('RestScreen.tsx');
     expect(s).toContain("t('setOf'");
     expect(s).toContain('font-bold');
-    expect(s).toContain('text-[22px]');
+    expect(s).toContain('text-headline-md');
   });
 
   it('input de reps: selecciona todo al enfocar/tocar y no usa autoFocus', () => {

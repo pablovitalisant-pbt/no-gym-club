@@ -266,7 +266,7 @@ describe('v3-04 · subcomponentes del reproductor', () => {
     expect(controls).toContain('text-control-fg');
     expect(controls).not.toMatch(/\btext-(xs|sm)\b/);
     const toggle = src(`${dir}/ModeToggle.tsx`);
-    expect(toggle).toMatch(/min-h-\[44px\]|h-11/);
+    expect(toggle).toMatch(/min-h-\[48px\]|h-12/);
     const reps = src(`${dir}/RepsScreen.tsx`);
     expect(reps).toMatch(/min-h-\[64px\]|h-16/);
     expect(reps).toMatch(/\btype="number"|inputMode="numeric"/);

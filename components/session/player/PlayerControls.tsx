@@ -12,7 +12,7 @@ interface Props {
   canSkip?: boolean;
 }
 
-/** Dos filas para caber a 320 px; 64px de alto mínimo y texto de 16px. */
+/** Pausa/reanudar es la acción primaria; saltar y detener quedan en iconos. */
 export default function PlayerControls({
   running,
   onPauseToggle,
@@ -25,7 +25,7 @@ export default function PlayerControls({
     <div className="w-full max-w-sm flex flex-col gap-2">
       <button
         onClick={onPauseToggle}
-        className="w-full min-h-[64px] h-16 px-2 border-2 border-control-fg bg-control-bg text-control-fg flex items-center justify-center gap-2 font-label-bold text-base uppercase"
+        className="w-full min-h-[64px] h-16 px-2 rounded bg-control-bg text-control-fg flex items-center justify-center gap-2 font-label-bold text-base"
       >
         {running ? <Pause size={22} /> : <Play size={22} />}
         {running ? t('pause') : t('resume')}
@@ -34,18 +34,18 @@ export default function PlayerControls({
         {canSkip && (
           <button
             onClick={onSkip}
-            className="flex-1 min-w-0 min-h-[64px] h-16 px-2 border-2 border-control-fg bg-control-bg text-control-fg flex items-center justify-center gap-2 font-label-bold text-base uppercase"
+            aria-label={t('skip')}
+            className="flex-1 min-w-0 min-h-[64px] h-16 rounded border border-outline-variant bg-surface-800 text-on-surface flex items-center justify-center"
           >
             <SkipForward size={22} />
-            {t('skip')}
           </button>
         )}
         <button
           onClick={onStopRequest}
-          className="flex-1 min-w-0 min-h-[64px] h-16 px-2 border-2 border-control-fg bg-control-bg text-control-fg flex items-center justify-center gap-2 font-label-bold text-base uppercase"
+          aria-label={t('stop')}
+          className="flex-1 min-w-0 min-h-[64px] h-16 rounded border border-outline-variant bg-surface-800 text-on-surface flex items-center justify-center"
         >
           <Square size={20} />
-          {t('stop')}
         </button>
       </div>
     </div>
