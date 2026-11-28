@@ -59,6 +59,10 @@
     "signupButton": "Sign up",
     "fallback": "Coming soon",
     "brandSubtitle": "Discipline / Action / Result",
+    "loadingLogin": "Signing in…",
+    "loadingSignup": "Creating account…",
+    "checkEmail": "Check your email",
+    "checkEmailHint": "We sent you a link to confirm your account. Open it and log in again.",
     "error": {
       "required": "This field is required",
       "passwordMismatch": "Passwords do not match",

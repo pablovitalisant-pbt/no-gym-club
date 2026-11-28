@@ -79,7 +79,7 @@ describe('v2-24 — boton submit de login/signup', () => {
     ['login', login],
     ['signup', signup],
   ])('%s: boton primario, fila unica y alto tactil >= 56px', (_, src) => {
-    const tag = src.match(/<button[^>]*>/)?.[0] ?? '';
+    const tag = src.match(/<(?:Button|button)[^>]*>/)?.[0] ?? '';
     expect(tag).toContain('type="submit"');
     expect(tag).toContain('inline-flex');
     expect(tag).toContain('items-center');

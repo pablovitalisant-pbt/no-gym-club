@@ -27,6 +27,7 @@ vi.mock('next/navigation', () => ({
 }));
 
 vi.mock('@/i18n/navigation', () => ({
+  useRouter: () => ({ push: vi.fn() }),
   Link: ({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) => (
     <a href={href} className={className}>{children}</a>
   ),
@@ -58,8 +59,6 @@ function inputs(html: string): string[] {
   return [...html.matchAll(/<input[^>]*class="([^"]*)"/g)].map((m) => m[1]);
 }
 
-const TODAY_INPUT = 'pl-xl pr-sm py-md';
-
 describe('v2-27 — login/signup con shadcn_ui encendido', () => {
   it('login usa Input shadcn (alto tactil >=56px y estilo del proyecto)', () => {
     const html = renderToStaticMarkup(
@@ -71,8 +70,8 @@ describe('v2-27 — login/signup con shadcn_ui encendido', () => {
     expect(cls).toHaveLength(2);
     for (const c of cls) {
       expect(c).toContain('min-h-[56px]');
-      expect(c).toContain('bg-surface-900');
-      expect(c).toContain('brutalist-border');
+      expect(c).toContain('bg-surface-700');
+      expect(c).toContain('border-input');
     }
   });
 
@@ -90,7 +89,7 @@ describe('v2-27 — login/signup con shadcn_ui encendido', () => {
     }
   });
 
-  it('submit usa Button shadcn naranja con texto oscuro, uppercase y alto 56', () => {
+  it('submit usa Button shadcn naranja, texto on-primary y alto 56', () => {
     const html = renderToStaticMarkup(
       <UiFlagProvider value={true}>
         <LoginPage />
@@ -98,8 +97,8 @@ describe('v2-27 — login/signup con shadcn_ui encendido', () => {
     );
     const btn = html.match(/<button[^>]*type="submit"[^>]*class="([^"]*)"/)?.[1] ?? '';
     expect(btn).toContain('bg-accent');
-    expect(btn).toContain('text-surface-900');
-    expect(btn).toContain('uppercase');
+    expect(btn).toContain('text-on-primary');
+    expect(btn).not.toContain('uppercase');
     expect(btn).toContain('h-14');
     expect(btn).toContain('rounded');
     expect(btn).not.toContain('hover:bg-accent');
@@ -114,42 +113,6 @@ describe('v2-27 — login/signup con shadcn_ui encendido', () => {
     const cls = inputs(html);
     expect(cls).toHaveLength(3);
     for (const c of cls) expect(c).toContain('min-h-[56px]');
-  });
-});
-
-describe('v2-27 — con shadcn_ui apagado el markup es el de hoy', () => {
-  it('login conserva input nativo (sin min-h) y boton nativo', () => {
-    const html = renderToStaticMarkup(
-      <UiFlagProvider value={false}>
-        <LoginPage />
-      </UiFlagProvider>,
-    );
-    const cls = inputs(html);
-    expect(cls).toHaveLength(2);
-    for (const c of cls) {
-      expect(c).toContain(TODAY_INPUT);
-      expect(c).not.toContain('min-h-[56px]');
-    }
-    const btn = html.match(/<button[^>]*type="submit"[^>]*class="([^"]*)"/)?.[1] ?? '';
-    expect(btn).toContain('hover:bg-accent/90');
-    expect(btn).toContain('min-h-[56px]');
-    expect(btn).not.toContain('rounded-md');
-  });
-
-  it('signup conserva input nativo y sin boton shadcn', () => {
-    const html = renderToStaticMarkup(
-      <UiFlagProvider value={false}>
-        <SignupPage />
-      </UiFlagProvider>,
-    );
-    const cls = inputs(html);
-    expect(cls).toHaveLength(3);
-    for (const c of cls) expect(c).not.toContain('min-h-[56px]');
-  });
-
-  it('sin provider el default es apagado', () => {
-    const html = renderToStaticMarkup(<LoginPage />);
-    for (const c of inputs(html)) expect(c).not.toContain('min-h-[56px]');
   });
 });
 

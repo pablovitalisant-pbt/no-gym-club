@@ -7,7 +7,7 @@ const Input = forwardRef<HTMLInputElement, InputHTMLAttributes<HTMLInputElement>
       ref={ref}
       type={type}
       className={cn(
-        'w-full min-h-[56px] bg-surface-900 brutalist-border brutalist-input pl-xl pr-sm py-md text-on-surface font-mono-data uppercase placeholder:text-on-surface-variant/30 transition-all duration-200',
+        'flex w-full min-h-[56px] rounded border border-input bg-surface-700 px-sm py-xs text-body-md text-on-surface placeholder:text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 aria-[invalid=true]:border-error',
         className,
       )}
       {...props}
