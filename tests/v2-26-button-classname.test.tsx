@@ -16,7 +16,7 @@ describe('v2-26 — Bug #12: Button no pisa su className', () => {
     expect(cls).toContain('inline-flex');
     expect(cls).toContain('min-h-[56px]');
     expect(cls).toContain('bg-accent');
-    expect(cls).toContain('text-surface-900');
+    expect(cls).toContain('text-on-primary');
   });
 
   it('primary con className conserva base, variante y clase propia', () => {
@@ -24,14 +24,14 @@ describe('v2-26 — Bug #12: Button no pisa su className', () => {
     const cls = classAttr(html);
     expect(cls).toContain('inline-flex');
     expect(cls).toContain('bg-accent');
-    expect(cls).toContain('text-surface-900');
+    expect(cls).toContain('text-on-primary');
     expect(cls).toContain('mi-clase');
   });
 
-  it('primary + !text-body-lg conserva text-surface-900', () => {
+  it('primary + !text-body-lg conserva text-on-primary', () => {
     const html = renderToStaticMarkup(<Button className="!text-body-lg">Entrar</Button>);
     const cls = classAttr(html);
-    expect(cls).toContain('text-surface-900');
+    expect(cls).toContain('text-on-primary');
     expect(cls).toContain('!text-body-lg');
   });
 

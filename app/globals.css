@@ -8,28 +8,28 @@
   :root,
   :root[data-theme="dark"] {
     color-scheme: dark;
-    --c-accent: 232 87 10;
-    --c-border: 42 42 42;
+    --c-accent: 242 106 27;
+    --c-border: 38 39 43;
     --c-text-outline: 150 150 150;
-    --c-text-primary: 245 245 245;
-    --c-text-muted: 136 136 136;
-    --c-surface: 17 17 17;
-    --c-surface-900: 10 10 10;
-    --c-surface-800: 17 17 17;
-    --c-surface-700: 26 26 26;
-    --c-background: 10 10 10;
-    --c-on-background: 245 245 245;
-    --c-on-surface: 245 245 245;
-    --c-on-surface-variant: 136 136 136;
-    --c-primary: 232 87 10;
-    --c-on-primary: 255 255 255;
-    --c-primary-container: 255 138 60;
+    --c-text-primary: 242 242 242;
+    --c-text-muted: 142 144 150;
+    --c-surface: 27 28 31;
+    --c-surface-900: 16 17 19;
+    --c-surface-800: 27 28 31;
+    --c-surface-700: 38 39 43;
+    --c-background: 16 17 19;
+    --c-on-background: 242 242 242;
+    --c-on-surface: 242 242 242;
+    --c-on-surface-variant: 142 144 150;
+    --c-primary: 242 106 27;
+    --c-on-primary: 16 17 19;
+    --c-primary-container: 242 106 27;
     --c-on-primary-container: 26 5 0;
-    --c-outline: 42 42 42;
-    --c-outline-variant: 51 51 51;
-    --c-error: 255 68 68;
+    --c-outline: 38 39 43;
+    --c-outline-variant: 52 53 58;
+    --c-error: 255 99 99;
     --c-error-container: 147 0 10;
-    --c-on-error: 255 255 255;
+    --c-on-error: 16 17 19;
     --c-on-error-container: 255 218 214;
     --c-success: 74 222 128;
     /* Transitorios (D1): equivalen a la paleta por defecto de Tailwind que usaban las pantallas; se consolidan con success/error/primary al corregir cada pantalla (DESIGN.md) */
@@ -47,50 +47,50 @@
     --c-control-bg: 245 245 245;
     --c-control-fg: 10 10 10;
     /* Tokens de shadcn/ui mapeados a la paleta existente (mismos colores) */
-    --c-foreground: 245 245 245;
-    --c-card: 17 17 17;
-    --c-card-foreground: 245 245 245;
-    --c-popover: 17 17 17;
-    --c-popover-foreground: 245 245 245;
-    --c-primary-foreground: 255 255 255;
-    --c-secondary: 26 26 26;
-    --c-secondary-foreground: 245 245 245;
-    --c-muted: 26 26 26;
-    --c-muted-foreground: 136 136 136;
-    --c-accent-foreground: 245 245 245;
-    --c-destructive: 255 68 68;
-    --c-destructive-foreground: 255 255 255;
-    --c-input: 42 42 42;
-    --c-ring: 232 87 10;
-    --radius: 0rem;
+    --c-foreground: 242 242 242;
+    --c-card: 27 28 31;
+    --c-card-foreground: 242 242 242;
+    --c-popover: 27 28 31;
+    --c-popover-foreground: 242 242 242;
+    --c-primary-foreground: 16 17 19;
+    --c-secondary: 38 39 43;
+    --c-secondary-foreground: 242 242 242;
+    --c-muted: 38 39 43;
+    --c-muted-foreground: 142 144 150;
+    --c-accent-foreground: 16 17 19;
+    --c-destructive: 255 99 99;
+    --c-destructive-foreground: 16 17 19;
+    --c-input: 112 114 120;
+    --c-ring: 242 106 27;
+    --radius: 1rem;
   }
 
   :root[data-theme="light"] {
     color-scheme: light;
     --c-accent: 194 65 12;
-    --c-border: 212 212 208;
+    --c-border: 226 224 217;
     --c-text-outline: 100 100 100;
-    --c-text-primary: 17 17 17;
-    --c-text-muted: 85 85 85;
+    --c-text-primary: 26 26 26;
+    --c-text-muted: 94 91 85;
     --c-surface: 255 255 255;
-    --c-surface-900: 239 239 236;
+    --c-surface-900: 236 234 229;
     --c-surface-800: 255 255 255;
-    --c-surface-700: 239 239 236;
-    --c-background: 247 247 245;
-    --c-on-background: 17 17 17;
-    --c-on-surface: 17 17 17;
-    --c-on-surface-variant: 85 85 85;
+    --c-surface-700: 236 234 229;
+    --c-background: 244 243 240;
+    --c-on-background: 26 26 26;
+    --c-on-surface: 26 26 26;
+    --c-on-surface-variant: 94 91 85;
     --c-primary: 194 65 12;
     --c-on-primary: 255 255 255;
     --c-primary-container: 194 65 12;
     --c-on-primary-container: 26 5 0;
-    --c-outline: 212 212 208;
-    --c-outline-variant: 226 226 222;
+    --c-outline: 226 224 217;
+    --c-outline-variant: 214 211 203;
     --c-error: 185 28 28;
     --c-error-container: 254 226 226;
     --c-on-error: 255 255 255;
     --c-on-error-container: 127 29 29;
-    --c-success: 22 163 74;
+    --c-success: 22 128 61;
     /* Transitorios (D1): equivalen a la paleta por defecto de Tailwind que usaban las pantallas; se consolidan con success/error/primary al corregir cada pantalla (DESIGN.md) */
     --c-positive: 34 197 94;
     --c-negative: 239 68 68;
@@ -106,21 +106,22 @@
     --c-control-bg: 17 17 17;
     --c-control-fg: 250 250 250;
     /* Tokens de shadcn/ui mapeados a la paleta existente (mismos colores) */
-    --c-foreground: 17 17 17;
+    --c-foreground: 26 26 26;
     --c-card: 255 255 255;
-    --c-card-foreground: 17 17 17;
+    --c-card-foreground: 26 26 26;
     --c-popover: 255 255 255;
-    --c-popover-foreground: 17 17 17;
+    --c-popover-foreground: 26 26 26;
     --c-primary-foreground: 255 255 255;
-    --c-secondary: 239 239 236;
-    --c-secondary-foreground: 17 17 17;
-    --c-muted: 239 239 236;
-    --c-muted-foreground: 85 85 85;
-    --c-accent-foreground: 17 17 17;
+    --c-secondary: 236 234 229;
+    --c-secondary-foreground: 26 26 26;
+    --c-muted: 236 234 229;
+    --c-muted-foreground: 94 91 85;
+    --c-accent-foreground: 255 255 255;
     --c-destructive: 185 28 28;
     --c-destructive-foreground: 255 255 255;
-    --c-input: 212 212 208;
+    --c-input: 128 125 118;
     --c-ring: 194 65 12;
+    --radius: 1rem;
   }
 
   body {

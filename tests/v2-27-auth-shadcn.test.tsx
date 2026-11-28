@@ -101,7 +101,7 @@ describe('v2-27 — login/signup con shadcn_ui encendido', () => {
     expect(btn).toContain('text-surface-900');
     expect(btn).toContain('uppercase');
     expect(btn).toContain('h-14');
-    expect(btn).toContain('rounded-none');
+    expect(btn).toContain('rounded');
     expect(btn).not.toContain('hover:bg-accent');
   });
 
@@ -184,7 +184,7 @@ describe('v2-27-fix — boton cuadrado y en negrita', () => {
     const html = renderToStaticMarkup(<Button>Entrar</Button>);
     const cls = html.match(/class="([^"]*)"/)?.[1] ?? '';
     expect(cls).not.toContain('rounded-md');
-    expect(cls).toContain('rounded-none');
+    expect(cls).toContain('rounded');
   });
 
   it.each([

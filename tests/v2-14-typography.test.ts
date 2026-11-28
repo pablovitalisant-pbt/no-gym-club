@@ -12,16 +12,16 @@ function size(token: string): string | null {
 
 describe('Slice v2-14 — tamaños de letra legibles', () => {
   it.each([
-    ['label-sm', '15px'],
-    ['label-bold', '16px'],
+    ['label-sm', '14px'],
+    ['label-bold', '14px'],
     ['mono-data', '16px'],
-    ['body-md', '18px'],
-    ['body-lg', '20px'],
+    ['body-md', '16px'],
+    ['body-lg', '18px'],
   ])('%s mide %s', (token, expected) => {
     expect(size(token)).toBe(expected);
   });
 
   it('mantiene headline-lg-mobile', () => {
-    expect(size('headline-lg-mobile')).toBe('28px');
+    expect(size('headline-lg-mobile')).toBe('24px');
   });
 });

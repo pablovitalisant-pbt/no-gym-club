@@ -31,11 +31,12 @@ Archivo: `app/globals.css` (variables `--c-*` como triple RGB) + `tailwind.confi
 | `--c-accent`, `--c-primary`, `--c-primary-container`, `--c-ring` | 242 106 27 | 194 65 12 |
 | `--c-on-primary` (texto sobre el acento) | 16 17 19 | 255 255 255 |
 | `--c-error` / `--c-destructive` | 255 99 99 | 185 28 28 |
+| `--c-on-error` (texto sobre error/destructive) | 16 17 19 | 255 255 255 |
 | `--c-success` | 74 222 128 | 22 128 61 |
 
 Los tokens del reproductor (`--c-rest-*`, `--c-control-*`) no cambian hasta el ciclo del motor de sesión.
 
-**Contraste verificado (calculado, WCAG):** texto principal sobre fondo 16,9:1 oscuro / 15,7:1 claro; texto atenuado sobre fondo 5,9 / 6,1 y sobre tarjeta 5,3 / 6,8; acento sobre fondo 6,2 / 4,7; texto sobre botón de acento 6,2 / 5,2; error 6,5 / 5,8; éxito 10,8 / 4,5; borde de controles sobre fondo 3,9 / 3,7. El divisor suave (1,5:1) es solo decorativo: nunca delimita un control [Guía 2.5, 2.11].
+**Contraste verificado (calculado, WCAG):** texto principal sobre fondo 16,9:1 oscuro / 15,7:1 claro; texto atenuado sobre fondo 5,9 / 6,1 y sobre tarjeta 5,3 / 6,8; acento sobre fondo 6,2 / 4,7; texto sobre botón de acento 6,2 / 5,2; texto sobre error (on-error) 6,5 / 6,5; error sobre fondo 6,5 / 5,8; éxito 10,8 / 4,5; borde de controles sobre fondo 3,9 / 3,7. El divisor suave (1,5:1) es solo decorativo: nunca delimita un control [Guía 2.5, 2.11].
 Un solo color de acción (naranja). El color nunca es la única señal [Guía 2.5].
 
 ### Tipografía

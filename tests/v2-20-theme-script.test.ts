@@ -82,8 +82,8 @@ describe('Slice v2-20 — script de tema previo al pintado', () => {
   });
 
   it('actualiza theme-color según el tema resuelto', async () => {
-    expect((await run('dark', true)).meta.content).toBe('#0a0a0a');
-    expect((await run('light', true)).meta.content).toBe('#f7f7f5');
+    expect((await run('dark', true)).meta.content).toBe('#101113');
+    expect((await run('light', true)).meta.content).toBe('#f4f3f0');
   });
 
   it('ThemeSelector existe con las 3 opciones y sigue sin montarse en pantallas', () => {

@@ -2,8 +2,8 @@ export type Theme = 'light' | 'dark' | 'system';
 
 export const THEME_KEY = 'ngc-theme';
 
-// Unico lugar con hex (metadatos PWA y theme-color). Debe seguir a --c-background; revisar en D2.
-export const THEME_COLORS = { dark: '#0a0a0a', light: '#f7f7f5' } as const;
+// Unico lugar con hex (metadatos PWA y theme-color). Debe seguir a --c-background.
+export const THEME_COLORS = { dark: '#101113', light: '#f4f3f0' } as const;
 
 export function resolveTheme(theme: Theme, prefersDark: boolean): 'light' | 'dark' {
   return theme === 'system' ? (prefersDark ? 'dark' : 'light') : theme;

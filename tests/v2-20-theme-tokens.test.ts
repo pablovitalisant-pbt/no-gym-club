@@ -58,9 +58,9 @@ describe('Slice v2-20 — tokens de color como variables CSS', () => {
   it('la paleta clara entra en el rango pedido (fondo, texto, acento)', () => {
     const light = palette('light');
     const rgb = (name: string) => light[name].split(' ').join(',');
-    expect(rgb('background')).toBe('247,247,245');
-    expect(rgb('text-primary')).toBe('17,17,17');
-    expect(rgb('text-muted')).toBe('85,85,85');
+    expect(rgb('background')).toBe('244,243,240');
+    expect(rgb('text-primary')).toBe('26,26,26');
+    expect(rgb('text-muted')).toBe('94,91,85');
     expect(rgb('primary')).toBe('194,65,12');
   });
 

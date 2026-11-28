@@ -84,8 +84,8 @@ describe('D1a — tokens de diseno centralizados', () => {
 
   it('THEME_INIT_SCRIPT conserva los hex de fondo actuales', async () => {
     const { THEME_INIT_SCRIPT } = await import('@/lib/theme');
-    expect(THEME_INIT_SCRIPT).toContain('#0a0a0a');
-    expect(THEME_INIT_SCRIPT).toContain('#f7f7f5');
+    expect(THEME_INIT_SCRIPT).toContain('#101113');
+    expect(THEME_INIT_SCRIPT).toContain('#f4f3f0');
   });
 
   it('D1b: no quedan clases de la paleta por defecto de Tailwind', () => {
@@ -98,5 +98,181 @@ describe('D1a — tokens de diseno centralizados', () => {
       });
     }
     expect(offenders).toEqual([]);
+  });
+});
+
+// D2 — valores destino de DESIGN.md (tabla de tokens).
+
+const D2_DARK: Record<string, string> = {
+  background: '16 17 19',
+  'surface-900': '16 17 19',
+  surface: '27 28 31',
+  'surface-800': '27 28 31',
+  'surface-700': '38 39 43',
+  border: '38 39 43',
+  outline: '38 39 43',
+  'outline-variant': '52 53 58',
+  input: '112 114 120',
+  'text-primary': '242 242 242',
+  'on-surface': '242 242 242',
+  'on-background': '242 242 242',
+  'text-muted': '142 144 150',
+  'on-surface-variant': '142 144 150',
+  accent: '242 106 27',
+  primary: '242 106 27',
+  'primary-container': '242 106 27',
+  ring: '242 106 27',
+  'on-primary': '16 17 19',
+  error: '255 99 99',
+  destructive: '255 99 99',
+  'on-error': '16 17 19',
+  success: '74 222 128',
+};
+
+const D2_LIGHT: Record<string, string> = {
+  background: '244 243 240',
+  'surface-900': '236 234 229',
+  surface: '255 255 255',
+  'surface-800': '255 255 255',
+  'surface-700': '236 234 229',
+  border: '226 224 217',
+  outline: '226 224 217',
+  'outline-variant': '214 211 203',
+  input: '128 125 118',
+  'text-primary': '26 26 26',
+  'on-surface': '26 26 26',
+  'on-background': '26 26 26',
+  'text-muted': '94 91 85',
+  'on-surface-variant': '94 91 85',
+  accent: '194 65 12',
+  primary: '194 65 12',
+  'primary-container': '194 65 12',
+  ring: '194 65 12',
+  'on-primary': '255 255 255',
+  error: '185 28 28',
+  destructive: '185 28 28',
+  'on-error': '255 255 255',
+  success: '22 128 61',
+};
+
+function themeBlock(theme: 'light' | 'dark'): string {
+  return css.match(new RegExp(`:root\\[data-theme="${theme}"\\]\\s*\\{([^}]*)\\}`))?.[1] ?? '';
+}
+
+function luminance(channels: string): number {
+  const [r, g, b] = channels.split(/\s+/).map(Number).map((v) => {
+    const c = v / 255;
+    return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+function ratio(a: string, b: string): number {
+  const [hi, lo] = [luminance(a), luminance(b)].sort((x, y) => y - x);
+  return (hi + 0.05) / (lo + 0.05);
+}
+
+describe('D2 — valores destino por tema', () => {
+  it.each([
+    ['dark', D2_DARK],
+    ['light', D2_LIGHT],
+  ] as const)('tema %s coincide con la tabla de DESIGN.md', (theme, expected) => {
+    const vars = palette(theme);
+    for (const [name, value] of Object.entries(expected)) {
+      expect(vars[name], `${theme} --c-${name}`).toBe(value);
+    }
+  });
+});
+
+describe('D2 — radio unico', () => {
+  it('--radius es 1rem en ambos temas', () => {
+    for (const theme of ['dark', 'light'] as const) {
+      expect(themeBlock(theme), `${theme} sin --radius: 1rem`).toMatch(/--radius:\s*1rem/);
+    }
+  });
+
+  it('tailwind remapea DEFAULT/sm/md/lg/xl/2xl a var(--radius)', async () => {
+    const mod = await import(resolve(root, 'tailwind.config.ts'));
+    const cfg = mod.default ?? mod;
+    const radius = cfg.theme?.extend?.borderRadius ?? {};
+    for (const key of ['DEFAULT', 'sm', 'md', 'lg', 'xl', '2xl']) {
+      expect(radius[key], `borderRadius.${key}`).toBe('var(--radius)');
+    }
+    expect(radius.full).toBeUndefined();
+    expect(radius.none).toBeUndefined();
+  });
+});
+
+describe('D2 — THEME_COLORS y script previo al pintado', () => {
+  it('THEME_COLORS sigue a --c-background en ambos temas', async () => {
+    const { THEME_COLORS } = await import('@/lib/theme');
+    expect(THEME_COLORS.dark).toBe('#101113');
+    expect(THEME_COLORS.light).toBe('#f4f3f0');
+  });
+
+  it('THEME_INIT_SCRIPT incluye los hex destino', async () => {
+    const { THEME_INIT_SCRIPT } = await import('@/lib/theme');
+    expect(THEME_INIT_SCRIPT).toContain('#101113');
+    expect(THEME_INIT_SCRIPT).toContain('#f4f3f0');
+  });
+});
+
+describe('D2 — escala tipografica', () => {
+  const EXPECTED: Record<string, [string, string, string, string]> = {
+    'display-lg': ['56px', '1', '-0.02em', '700'],
+    'headline-lg': ['28px', '1.2', '-0.02em', '700'],
+    'headline-lg-mobile': ['24px', '1.2', '-0.02em', '700'],
+    'headline-md': ['22px', '1.25', '0em', '600'],
+    title: ['18px', '1.3', '0em', '600'],
+    'body-lg': ['18px', '1.5', '0em', '400'],
+    'body-md': ['16px', '1.5', '0em', '400'],
+    'label-sm': ['14px', '1.2', '0em', '500'],
+    'label-bold': ['14px', '1.2', '0em', '600'],
+    'mono-data': ['16px', '1.2', '0em', '600'],
+  };
+
+  it('cada rol tiene tamano, interlineado, tracking y peso destino', async () => {
+    const mod = await import(resolve(root, 'tailwind.config.ts'));
+    const cfg = mod.default ?? mod;
+    const sizes = cfg.theme?.extend?.fontSize ?? {};
+    for (const [token, [size, lineHeight, letterSpacing, fontWeight]] of Object.entries(EXPECTED)) {
+      expect(sizes[token], `fontSize.${token}`).toEqual([size, { lineHeight, letterSpacing, fontWeight }]);
+    }
+  });
+
+  it('ningun token tipografico pasa de peso 700', async () => {
+    const mod = await import(resolve(root, 'tailwind.config.ts'));
+    const cfg = mod.default ?? mod;
+    const sizes = cfg.theme?.extend?.fontSize ?? {};
+    for (const [token, value] of Object.entries(sizes)) {
+      const weight = Number((value as [string, { fontWeight?: string }])[1]?.fontWeight ?? 0);
+      expect(weight, `fontSize.${token} peso ${weight}`).toBeLessThanOrEqual(700);
+    }
+  });
+});
+
+describe('D2 — contraste calculado desde globals.css', () => {
+  const TEXT_PAIRS: [string, string][] = [
+    ['text-primary', 'background'],
+    ['text-primary', 'surface'],
+    ['text-muted', 'background'],
+    ['text-muted', 'surface'],
+    ['accent', 'background'],
+    ['on-primary', 'accent'],
+    ['error', 'background'],
+    ['on-error', 'error'],
+    ['success', 'background'],
+  ];
+
+  it.each(['dark', 'light'] as const)('texto >= 4.5:1 en %s', (theme) => {
+    const vars = palette(theme);
+    for (const [fg, bg] of TEXT_PAIRS) {
+      expect(ratio(vars[fg], vars[bg]), `${theme} ${fg}/${bg}`).toBeGreaterThanOrEqual(4.5);
+    }
+  });
+
+  it.each(['dark', 'light'] as const)('borde de control >= 3:1 en %s', (theme) => {
+    const vars = palette(theme);
+    expect(ratio(vars.input, vars.background), `${theme} input/background`).toBeGreaterThanOrEqual(3);
   });
 });

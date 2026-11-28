@@ -59,7 +59,7 @@ describe('Slice v2-14 — indicador, días y botones', () => {
   it('Button primario: fondo acento, texto oscuro y alto mínimo 56 px', () => {
     const html = renderToStaticMarkup(<Button>Hola</Button>);
     expect(html).toContain('bg-accent');
-    expect(html).toContain('text-surface-900');
+    expect(html).toContain('text-on-primary');
     expect(html).toContain('min-h-[56px]');
   });
 

@@ -114,3 +114,4 @@ Registro de slices ejecutados en Modo PowerShell (Director → Programador). Una
 
 - 2026-11-27: D1a (bc95ac3) y D1b: colores en duro a tokens, sin cambio visual; verificar verde (980 tests), diseno=OK; commits locales sin push. Programador deep. Siguiente: D2 (aplicar valores C) tras confirmar navegacion.
 
+- 2026-11-27: D2 aplicada (direccion C): paleta destino en ambos temas, radio unico 16px, escala tipografica, on-error oscuro 16 17 19 (AA), THEME_COLORS #101113/#f4f3f0. Verificar verde (992 tests), diseno=OK; revision visual del Director movil/escritorio oscuro/claro OK. Commit local sin push. Programador deep. Navegacion de 4 pestanas confirmada por Pablo. Siguiente: ciclo Hoy + navegacion.
