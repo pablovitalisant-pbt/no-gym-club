@@ -4,15 +4,13 @@ import { Dumbbell } from 'lucide-react';
 import { resolveExerciseMedia } from '@/lib/exercises/resolve-media';
 import { displayExerciseName } from '@/lib/exercises/display-name';
 import BackButton from '@/components/ui/BackButton';
+import { Button } from '@/components/ui/Button';
 import type { Database } from '@/lib/supabase/types';
 
 type ExerciseRow = Database['public']['Tables']['exercises']['Row'];
 
-const diffColors: Record<string, string> = {
-  beginner: 'border-positive/50 bg-positive/10 text-positive',
-  intermediate: 'border-caution/50 bg-caution/10 text-caution',
-  advanced: 'border-negative/50 bg-negative/10 text-negative',
-};
+const badge = 'border border-outline-variant bg-surface-700 px-2 py-0.5 font-mono-data text-label-sm text-on-surface-variant';
+const metaLabel = 'mb-1 font-label-bold text-label-bold text-on-surface-variant';
 
 export default async function ExerciseDetailPage({
   params: { locale, slug },
@@ -31,8 +29,10 @@ export default async function ExerciseDetailPage({
 
   if (!exercise) {
     return (
-      <div className="flex items-center justify-center py-24">
-        <p className="font-body-md text-on-surface-variant">Exercise not found</p>
+      <div className="mx-auto max-w-2xl space-y-sm border border-outline-variant bg-surface-800 p-md text-center">
+        <h1 className="font-headline-md text-headline-md text-on-surface">{t('notFoundTitle')}</h1>
+        <p className="font-body-md text-on-surface-variant">{t('notFoundBody')}</p>
+        <Button as="a" href={`/${locale}/exercises`}>{t('notFoundCta')}</Button>
       </div>
     );
   }
@@ -43,48 +43,41 @@ export default async function ExerciseDetailPage({
     ? exercise.instructions_en
     : exercise.instructions_es;
   const media = resolveExerciseMedia(exercise);
+
   return (
-    <div className="max-w-2xl mx-auto space-y-lg">
-      {/* Back link */}
+    <div className="mx-auto max-w-2xl space-y-lg">
       <BackButton
         fallbackHref={`/${locale}/exercises`}
-        className="font-label-bold text-label-sm uppercase text-on-surface-variant hover:text-primary transition-colors inline-flex items-center gap-1"
+        className="inline-flex min-h-[48px] items-center gap-1 font-label-bold text-label-bold text-on-surface-variant transition-colors hover:text-primary"
       >
         ← {t('backToCatalog')}
       </BackButton>
 
-      {/* Image */}
-      <div className="aspect-video bg-surface-800 border border-outline-variant overflow-hidden flex items-center justify-center">
+      <div className="aspect-video overflow-hidden border border-outline-variant bg-surface-800">
         {media.src ? (
-          <img src={media.src} alt={name} className="w-full h-full object-contain" />
+          <img src={media.src} alt={name} loading="lazy" className="h-full w-full object-contain" />
         ) : (
-          <span className="text-4xl">💪</span>
+          <div className="flex h-full w-full items-center justify-center text-on-surface-variant">
+            <Dumbbell size={32} aria-hidden="true" />
+          </div>
         )}
       </div>
 
-      {/* Title + badges */}
       <div className="space-y-sm">
-        <h1 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+        <h1 className="font-headline-lg-mobile text-headline-lg-mobile text-on-surface md:font-headline-lg md:text-headline-lg">
           {name}
         </h1>
-        <div className="flex items-center gap-2 flex-wrap">
-          <span className="font-mono-data text-label-sm uppercase border border-primary-container/30 bg-primary-container/10 text-primary-container px-2 py-0.5">
-            {exercise.category}
-          </span>
-          <span className={`font-mono-data text-label-sm uppercase border px-2 py-0.5 ${diffColors[exercise.difficulty]}`}>
-            {exercise.difficulty}
-          </span>
+        <div className="flex flex-wrap items-center gap-2">
+          <span className={badge}>{t(`categories.${exercise.category}`)}</span>
+          <span className={badge}>{t(`difficulties.${exercise.difficulty}`)}</span>
         </div>
-        {description && (
-          <p className="font-body-md text-on-surface-variant leading-relaxed">{description}</p>
-        )}
+        {description && <p className="font-body-md leading-relaxed text-on-surface-variant">{description}</p>}
       </div>
 
-      {/* Instructions */}
       {instructions && instructions.length > 0 && (
         <div className="space-y-sm">
-          <h2 className="font-label-bold text-label-sm uppercase text-primary-container">{t('instructions')}</h2>
-          <ol className="list-decimal list-inside space-y-1">
+          <h2 className="font-label-bold text-label-bold text-on-surface">{t('instructions')}</h2>
+          <ol className="list-inside list-decimal space-y-1">
             {instructions.map((step: string, i: number) => (
               <li key={i} className="font-body-md text-on-surface-variant">{step}</li>
             ))}
@@ -92,34 +85,37 @@ export default async function ExerciseDetailPage({
         </div>
       )}
 
-      {/* Muscles / Equipment grid */}
-      <div className="brutalist-border bg-surface-800 p-sm grid grid-cols-2 gap-sm">
+      <div className="space-y-1 border border-outline-variant bg-surface-800 p-sm">
+        <h2 className="font-label-bold text-label-bold text-on-surface">{t('safetyTitle')}</h2>
+        <p className="font-body-md text-on-surface-variant">{t('safetyBody')}</p>
+      </div>
+
+      <div className="grid grid-cols-2 gap-sm border border-outline-variant bg-surface-800 p-sm">
         <div>
-          <p className="font-label-bold text-label-sm uppercase text-on-surface-variant mb-1">{t('muscles')}</p>
+          <p className={metaLabel}>{t('muscles')}</p>
           <p className="font-body-md text-on-surface">{(exercise.muscle_groups || []).join(', ') || '—'}</p>
         </div>
         <div>
-          <p className="font-label-bold text-label-sm uppercase text-on-surface-variant mb-1">{t('secondaryMuscles')}</p>
+          <p className={metaLabel}>{t('secondaryMuscles')}</p>
           <p className="font-body-md text-on-surface">{(exercise.secondary_muscles || []).join(', ') || '—'}</p>
         </div>
         <div className="col-span-2">
-          <p className="font-label-bold text-label-sm uppercase text-on-surface-variant mb-1">{t('equipment')}</p>
-          <p className="font-body-md text-on-surface">{(exercise.equipment_required || []).join(', ') || t('bodyweight') || 'Bodyweight'}</p>
+          <p className={metaLabel}>{t('equipment')}</p>
+          <p className="font-body-md text-on-surface">{(exercise.equipment_required || []).join(', ') || t('bodyweight')}</p>
         </div>
       </div>
 
-      {/* Progressions / Regressions (count only — fields are ID arrays, not slugs) */}
       {(exercise.progression_ids?.length > 0 || exercise.regression_ids?.length > 0) && (
-        <div className="brutalist-border bg-surface-800 p-sm space-y-xs">
+        <div className="space-y-xs border border-outline-variant bg-surface-800 p-sm">
           {exercise.progression_ids?.length > 0 && (
-            <p className="font-body-md text-on-surface-variant flex items-center gap-1">
-              <span className="font-label-bold text-label-sm uppercase text-primary-container">{t('progression')}:</span>
+            <p className="flex items-center gap-1 font-body-md text-on-surface-variant">
+              <span className="font-label-bold text-label-bold text-on-surface">{t('progression')}:</span>
               {t('linkedExercises', { count: exercise.progression_ids.length })}
             </p>
           )}
           {exercise.regression_ids?.length > 0 && (
-            <p className="font-body-md text-on-surface-variant flex items-center gap-1">
-              <span className="font-label-bold text-label-sm uppercase text-primary-container">{t('regression')}:</span>
+            <p className="flex items-center gap-1 font-body-md text-on-surface-variant">
+              <span className="font-label-bold text-label-bold text-on-surface">{t('regression')}:</span>
               {t('linkedExercises', { count: exercise.regression_ids.length })}
             </p>
           )}
