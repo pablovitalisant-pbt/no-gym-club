@@ -130,3 +130,14 @@ Registro: `BUGS.md` en la raiz del proyecto
 - Cuentas sintéticas: `qa.extremo@nogym.test` (52 años, limitaciones knees/lower_back, plan activo fase 0 desde `.pbravot/fixtures/fase0-extremo.json`), `qa.intermedio@nogym.test` (30 años, focus chest/shoulders, plan activo fase 0 desde `.pbravot/fixtures/fase0-intermedio.json`) y `qa.nuevo@nogym.test` (sin perfil ni plan). Las contraseñas se regeneran y escriben en `cuentas.json`, nunca se imprimen.
 - Reiniciar datos: ejecutar el preparador; borra únicamente filas de esas cuentas filtradas por `user_id` y recrea sus perfiles/resultados/planes. Cada plan queda en `current_day_index 0`, sin días completados y con `start_level` fijo (`untrained_extreme` / `intermediate`); el fixture se valida (7 días, al menos 1 rest) antes de insertarlo.
 - Excepción aprobada por Pablo el 2026-11-21: no existe base de pruebas; Fase E usa la base Supabase compartida con cuentas sintéticas. `guardas: []` y `QA_EXCEPCION_PRODUCCION=pablo-2026-11-21`.
+
+---
+
+## Rollback y flags
+
+- Los flags de config/feature-flags.json se leen del bundle desplegado; cambiarlos (o FEATURE_<KEY> en Vercel) exige redeploy. No hay kill switch en caliente.
+- Rollback = redeploy del commit anterior en Vercel (o git revert del slice y push a main).
+
+## Correos de autenticacion
+
+- El registro y el reset dependen del SMTP de Supabase Auth. El SMTP por defecto solo envia a miembros del equipo y esta limitado a 2 correos por hora; produccion requiere SMTP propio (Resend) con dominio verificado.

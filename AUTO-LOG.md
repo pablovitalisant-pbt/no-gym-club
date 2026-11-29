@@ -152,3 +152,5 @@ Registro de slices ejecutados en Modo PowerShell (Director → Programador). Una
 - 2026-11-28 c12: lint con cero warnings (runner con latest-ref, 1 eslint-disable justificado), saveTestResults idempotente (reuso de fila <60 s), startPlanSession maneja 23505, migracion 0016 (indice unico de sesion abierta por dia de plan) escrita y NO aplicada. Verificado: tsc/lint/test(1373)/build=0, diseno=OK.
 
 - 2026-11-29 c13: maxDuration 60->300 en rutas LLM (medido 59 s en preview; Vercel con Fluid compute permite 300 s). Verificado: tsc/lint/test(1373)/build=0.
+
+- 2026-11-29 limpieza post-release: rama preview borrada, 3 cuentas qa.* borradas de la DB compartida, CLAUDE.md externo obsoleto archivado en _dt\archivo, CLAUDE.md del repo documenta rollback y requisito de SMTP propio.
