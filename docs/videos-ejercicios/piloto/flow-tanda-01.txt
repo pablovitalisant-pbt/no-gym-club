@@ -1,0 +1,25 @@
+Generate one image for each scene below, in order. Use the first scene as the visual reference and keep exactly the same person, the same clothing, the same studio and the same lighting in every image of this series.
+
+IMAGE TITLES: title each image EXACTLY with its scene code and nothing else. The first is E1A, the second E1B, then E2A, E2B, E3A, E3B, E4A, E4B, E5A, E5B. The title is only that code: no description, no words, nothing else.
+
+FIXED FOR ALL IMAGES: 1 image per scene, x1, Nano Banana Pro model, vertical 9:16. Ultra realistic photograph that looks like a real frame from a smartphone video, natural skin texture, no retouching, no plastic or waxy skin. The same person in every image: a woman about 30 years old, athletic build, dark brown hair tied in a low ponytail, wearing a fitted solid charcoal-gray short-sleeve t-shirt, black leggings and plain white sneakers. No jewelry, no watch, no tattoos, no scars, no logos, no text. Studio: plain light warm-gray wall, light wood floor, soft even daylight from the front, no props except where a scene says so, no mirrors, no windows, no other person. Camera: fixed, full body visible from head to feet with a margin around it, lens at hip height. Exactly two arms, two legs, five fingers on each hand, natural proportions.
+
+Scene E1A: side view in profile, the woman holds the top of a push-up: high plank on the floor, hands flat under the shoulders but slightly wider than shoulder width, arms fully straight, feet together on the toes, body in one straight line from head to heels, hips not sagging and not raised, head neutral looking at the floor slightly ahead.
+
+Scene E1B: same side view and same woman, the bottom of the push-up: elbows bent about 90 degrees and angled back about 45 degrees from the body, chest just above the floor, feet together on the toes, body still in one straight line from head to heels, hips not sagging, head neutral.
+
+Scene E2A: front view, the woman at the bottom of a bodyweight squat: feet shoulder width apart with the toes turned out slightly, hips pushed back and down, thighs about parallel to the floor, knees pointing the same way as the toes and not collapsing inward, heels flat on the floor, chest up, back straight, arms extended forward at shoulder height for balance.
+
+Scene E2B: same front view and same woman, standing tall at the top of the movement: feet shoulder width apart with the toes turned out slightly, legs straight, both arms extended straight overhead reaching toward the ceiling, palms facing each other, ribs down and back straight.
+
+Scene E3A: side view in profile, the woman standing tall at the start of an inchworm: feet hip width apart, legs straight, arms relaxed at the sides, shoulders over the hips, looking straight ahead.
+
+Scene E3B: same side view and same woman, the extended position of the inchworm: legs straight, hands flat on the floor far in front of the feet, body in one straight line from head to heels in a high plank, arms straight, hands under the shoulders, head neutral.
+
+Scene E4A: side view in profile, the woman at the bottom of an inverted row. A plain horizontal metal bar is fixed at waist height on two plain black upright stands, no weights, no plates, no text. She lies underneath the bar facing up with an overhand grip slightly wider than shoulder width, arms fully straight, body in one straight line from head to heels at an incline, heels on the floor, legs straight, head neutral.
+
+Scene E4B: same side view, same woman, same bar and stands, the top of the inverted row: her chest is pulled up to the bar, elbows bent and pointing back, shoulder blades squeezed together, body still in one straight line from head to heels, heels on the floor, overhand grip.
+
+Scene E5A: three-quarter front view from slightly above, the woman in a high plank with hands directly under the shoulders: arms straight, body in one straight line from head to toes, feet hip width apart on the toes, core and glutes tight, head neutral.
+
+Scene E5B: same view and same woman, the twist of the plank: hips and legs stay square and stable facing the floor, the torso rotates open to her right, her right arm is lifted and extended straight toward the ceiling, the left hand stays flat on the floor under the left shoulder, eyes follow the raised hand.

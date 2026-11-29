@@ -156,3 +156,5 @@ Registro de slices ejecutados en Modo PowerShell (Director → Programador). Una
 - 2026-11-29 limpieza post-release: rama preview borrada, 3 cuentas qa.* borradas de la DB compartida, CLAUDE.md externo obsoleto archivado en _dt\archivo, CLAUDE.md del repo documenta rollback y requisito de SMTP propio.
 
 - 2026-11-29 c14 medios de auditoria: paridad i18n anidada (0 faltantes), cabeceras de seguridad (nosniff, X-Frame DENY, Referrer-Policy, Permissions-Policy, HSTS; CSP pendiente), 33 sitios de error.message crudo saneados (lib/errors/generic.ts). Verificado: tsc/lint/test(1387)/build=0, diseno=OK.
+
+- 2026-11-29 videos de ejercicios con IA: tecnica de consistencia de icm-contenido (hallazgos 25/29/30) adaptada en docs/videos-ejercicios (README, piloto de 5 ejercicios: push-up, squat-to-overhead-reach, inchworm, inverted-row, front-plank-with-twist). Pendiente: Pablo lanza Flow y Vibes; revision de clips.
