@@ -76,4 +76,22 @@ Diseño: dirección C "Marcador" aprobada por Pablo 2026-11-27; tokens, mapa de 
 - Clave NVIDIA caduca 2027-01-01 (Pablo decidio dejarla).
 - 23 flags en true sin kill switch en caliente (rollback = redeploy).
 - Medios sin tocar: ver _dt\logs\senal3-audit.md.
-- Nuevo: gifs/videos de ejercicios con IA (Google Flow, Vibes de Meta).
+- Videos de ejercicios con IA: ver "Traspaso" abajo.
+
+## Traspaso a otra cuenta de Claude (2026-11-29 06:45 Chile)
+
+**Rol:** el Director Tecnico opera al Programador en Modo PowerShell (deep.ps1 / verificar.ps1; prompts en ..\_dt\prompts, logs en ..\_dt\logs). No escribe codigo de producto. Commits solo del Director, tras verificacion propia en verde. DeepSeek NO en 01-04 y 06-10 UTC lun-vie (fin de semana ok).
+
+**Produccion:** main = 8c010c5 + 2 commits de docs locales sin subir (7b1db8a, 81786d6). Prod: https://no-gym-club.vercel.app. Vercel despliega main a produccion por la integracion con GitHub: NO empujar a main sin decision de Pablo (docs-only tambien redeploya). Para previews: subir una rama distinta (el preview queda tras el login de Vercel de pablos-projects; la CLI de Vercel de este PC esta con otra cuenta, mbatarce-4667, sin acceso al proyecto).
+
+**Base de datos:** Supabase jvfwnddijgwgokmjagpi (compartida; el conector MCP de Supabase solo ve el proyecto santo-tiago: NO usar). Para tocar la DB: service role en .env.local via scripts node. Migracion 0016 aplicada (verificada). Cuentas de prueba qa.*@nogym.test: se crean con .pbravot/qa-preparar.mjs (exige PBRAVOT_QA_DIR y QA_EXCEPCION_PRODUCCION=pablo-2026-11-21) y se BORRAN al terminar (hoy no existe ninguna). Hoy hay 5 usuarios reales.
+
+**Registro de usuarios:** "Confirm email" esta APAGADO en Supabase (parche temporal; el SMTP por defecto solo envia a miembros del equipo, 2/hora). Pablo decidira el dominio mas adelante ("no hoy ni manana"): entonces Resend como SMTP + encender Confirm email + probar registro. No insistir antes.
+
+**Hecho (c9-c14 y release):** rediseno C completo, Senal 3 hecha (ponytail-audit en _dt\logs\senal3-audit.md), maxDuration 300 (generate-phase medido 59 s), CAS en generate-phase, cabeceras de seguridad, errores genericos al cliente, i18n anidada, lint con cero warnings, EN y escritorio oscuro revisados.
+
+**Pendientes abiertos:** zona horaria del usuario (migracion + captura; decision de Pablo; SQL lo aplica Pablo en el SQL Editor), CSP (necesita QA visual), recuperacion de contrasena (depende del dominio), comparar variables de entorno de Vercel (sin acceso), clave NVIDIA caduca 2027-01-01 (Pablo la deja asi), 23 flags en true sin kill switch (rollback = redeploy), datos flojos del catalogo (muscle_groups de push-up=triceps, inverted-row=biceps).
+
+**En curso: videos de ejercicios con IA (Flow + Vibes).** Material en docs\videos-ejercicios\ (README, piloto\flow-tanda-01.txt, prompts-animacion.txt, revision.md). Tecnica: icm-contenido CALIBRACION hallazgos 25/29/30 (una instruccion en Flow, primera imagen como referencia; plan B Personaje de Flow). Catalogo: 319 ejercicios activos, solo 21 con gif. Piloto de 5: push-up, squat-to-overhead-reach, inchworm, inverted-row, front-plank-with-twist (10 imagenes A/B). SIGUIENTE: Pablo pega flow-tanda-01.txt en un proyecto nuevo de Flow (9:16, x1, Nano Banana Pro) y deja el ZIP en Documents\no-gym-club\_dt\videos-ejercicios\flow\; luego revisar consistencia (cuadros E1A..E5B), preparar la tanda de Vibes (5 imagenes A, modo Marco a Video, 720p, 4 variantes en _dt\videos-ejercicios\vibes\), revisar clips con revision.md y recien despues un slice pBravoT para subir gifs a Storage y exercises.gif_url (con aprobacion de Pablo). Ningun clip entra a la app sin visto bueno de Pablo.
+
+**Comunicacion con Pablo:** espanol, directo, sin verborrea; cuando pide pasos, solo los pasos exactos; no usar el widget ask_user_input.
