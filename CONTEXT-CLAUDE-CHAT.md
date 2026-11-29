@@ -63,3 +63,17 @@ Diseño: dirección C "Marcador" aprobada por Pablo 2026-11-27; tokens, mapa de 
 - Sin feature flags nuevas ni ramas legacy; rollback = revertir el slice.
 - Verificacion: 1360 tests, build y diseno OK.
 - Pendiente: revisar EN y escritorio oscuro; para publicar, Senal 3 (ponytail audit, humo, diff de env, UAT de Pablo).
+
+## Estado 2026-11-29 (en produccion)
+- Rediseno C, Senal 3 y c9-c14 desplegados en main (8c010c5). Migracion 0016 aplicada. maxDuration 300 (generate-phase medido 59 s). Cabeceras de seguridad activas. EN y escritorio oscuro revisados.
+- Registro: Confirm email APAGADO en Supabase (temporal) porque el SMTP por defecto solo envia a miembros del equipo (2/hora). Reabrir cuando Pablo defina dominio: Resend + SMTP en Supabase + encender Confirm email + probar registro. Pablo lo vera en el futuro (no hoy ni manana).
+
+## Pendientes abiertos
+- Zona horaria del usuario (requiere migracion y captura del dato; atribucion de dia mal en Chile).
+- Content-Security-Policy (necesita QA visual completo).
+- Recuperacion de contrasena (depende de dominio/SMTP).
+- Comparar variables de entorno de Vercel (la CLI no accede al proyecto).
+- Clave NVIDIA caduca 2027-01-01 (Pablo decidio dejarla).
+- 23 flags en true sin kill switch en caliente (rollback = redeploy).
+- Medios sin tocar: ver _dt\logs\senal3-audit.md.
+- Nuevo: gifs/videos de ejercicios con IA (Google Flow, Vibes de Meta).
