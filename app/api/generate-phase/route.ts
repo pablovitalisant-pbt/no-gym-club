@@ -60,8 +60,8 @@ function parseAndValidate(raw: string, categoryByName: CategoryMap) {
   return validatePhase(json, categoryByName);
 }
 
-// Vercel corta la funcion al llegar al limite por defecto (10s Hobby / 15s Pro).
-export const maxDuration = 60;
+// Medido 59 s en preview con 60 s: sin margen. Vercel admite 300 s con Fluid compute.
+export const maxDuration = 300;
 
 export async function POST(request: NextRequest) {
   const supabase = createClient();

@@ -6,14 +6,14 @@ import { join, resolve } from 'path';
 const root = resolve(__dirname, '..');
 
 describe('c11 Senal 3 — maxDuration en rutas LLM', () => {
-  it('generate-phase declara maxDuration = 60', () => {
+  it('generate-phase declara maxDuration = 300', () => {
     const raw = readFileSync(resolve(root, 'app/api/generate-phase/route.ts'), 'utf-8');
-    expect(raw).toMatch(/export const maxDuration\s*=\s*60\s*;/);
+    expect(raw).toMatch(/export const maxDuration\s*=\s*300\s*;/);
   });
 
-  it('generate-session declara maxDuration = 60', () => {
+  it('generate-session declara maxDuration = 300', () => {
     const raw = readFileSync(resolve(root, 'app/api/generate-session/route.ts'), 'utf-8');
-    expect(raw).toMatch(/export const maxDuration\s*=\s*60\s*;/);
+    expect(raw).toMatch(/export const maxDuration\s*=\s*300\s*;/);
   });
 });
 
