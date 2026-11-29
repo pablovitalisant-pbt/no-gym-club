@@ -1,6 +1,7 @@
 'use server';
 
 import { createClient } from '@/lib/supabase/server';
+import { GENERIC_ERROR, logServerError } from '@/lib/errors/generic';
 import { getFlag } from '@/lib/flags';
 import { normalizeMessageBody } from '@/lib/community/validate';
 import type {
@@ -48,7 +49,10 @@ export async function requestConnection(targetId: string): Promise<ConnectionAct
   }
 
   const { error } = await auth.supabase.rpc('request_connection', { target: targetId });
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.requestConnection', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   return { success: true };
 }
 
@@ -67,7 +71,10 @@ export async function respondConnection(
     connection_id: connectionId,
     accept,
   });
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.respondConnection', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   return { success: true };
 }
 
@@ -78,7 +85,10 @@ export async function cancelConnection(connectionId: string): Promise<Connection
   if (!isUuid(connectionId)) return { success: false, error: 'invalid_connection' };
 
   const { error } = await auth.supabase.rpc('cancel_connection', { connection_id: connectionId });
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.cancelConnection', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   return { success: true };
 }
 
@@ -99,7 +109,10 @@ export async function sendMessage(
     sender_id: auth.user.id,
     body: body.value,
   });
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.sendMessage', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   return { success: true };
 }
 
@@ -112,7 +125,10 @@ export async function markRead(connectionId: string): Promise<ConnectionActionRe
   const { error } = await auth.supabase.rpc('mark_messages_read', {
     connection_id: connectionId,
   });
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.markRead', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   return { success: true };
 }
 
@@ -127,7 +143,10 @@ export async function listConnections(): Promise<ConnectionsResult> {
     .in('status', ['pending', 'accepted'])
     .order('created_at', { ascending: false });
 
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.listConnections', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
 
   const me = auth.user.id;
   const connections = (data ?? []) as CommunityConnection[];
@@ -190,7 +209,10 @@ export async function listMessages(
   if (before) query = query.lt('created_at', before);
 
   const { data, error } = await query;
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.listMessages', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
 
   return {
     success: true,

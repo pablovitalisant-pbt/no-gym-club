@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/Button';
 import { Progress } from '@/components/shadcn/progress';
 import { saveTestResults } from '@/app/[locale]/(app)/assessment/test/actions';
 import { buildTestResults } from '@/lib/assessment/test-flow';
+import { errorText } from '@/lib/errors/generic';
 import { useStopwatch } from './useStopwatch';
 import { TestStepBody, type Answers } from './TestStepBody';
 
@@ -80,7 +81,7 @@ export function TestWizard({ hasBar }: { hasBar: boolean }) {
       walk: answers.walk,
     }));
     if (!result.success) {
-      setError(result.error || t('error'));
+      setError(errorText(result.error, t('error')));
       setLoading(false);
       return;
     }

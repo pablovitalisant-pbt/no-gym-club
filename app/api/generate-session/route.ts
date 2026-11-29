@@ -9,6 +9,7 @@ import { buildSessionPrompt } from '@/lib/prompts/build-session-prompt';
 import type { CorpusDoc } from '@/lib/prompts/build-session-prompt';
 import type { SessionHistory } from '@/lib/prompts/build-session-prompt';
 import { getFlag } from '@/lib/flags';
+import { GENERIC_ERROR, logServerError } from '@/lib/errors/generic';
 
 
 // Medido 59 s en preview con 60 s: sin margen. Vercel admite 300 s con Fluid compute.
@@ -147,10 +148,8 @@ export async function POST(request: NextRequest) {
     );
 
     if (corpusError) {
-      return NextResponse.json(
-        { error: `Corpus search failed: ${corpusError.message}` },
-        { status: 500 },
-      );
+      logServerError('generate-session.corpusSearch', corpusError);
+      return NextResponse.json({ error: GENERIC_ERROR }, { status: 500 });
     }
 
     const corpusDocs: CorpusDoc[] = (corpusResults || []).map(
@@ -268,10 +267,9 @@ export async function POST(request: NextRequest) {
               .single();
 
             if (insertError) {
+              logServerError('generate-session.insertStream', insertError);
               controller.enqueue(
-                encoder.encode(
-                  `\nSESSION_ID:error:${insertError.message}`,
-                ),
+                encoder.encode(`\nSESSION_ID:error:${GENERIC_ERROR}`),
               );
             } else {
               controller.enqueue(
@@ -280,10 +278,9 @@ export async function POST(request: NextRequest) {
             }
             controller.close();
           } catch (err) {
-            const msg =
-              err instanceof Error ? err.message : 'stream error';
+            logServerError('generate-session.stream', err);
             controller.enqueue(
-              encoder.encode(`\nSESSION_ID:error:${msg}`),
+              encoder.encode(`\nSESSION_ID:error:${GENERIC_ERROR}`),
             );
             controller.close();
           }
@@ -329,10 +326,8 @@ export async function POST(request: NextRequest) {
       .single();
 
     if (insertError) {
-      return NextResponse.json(
-        { error: `Failed to save session: ${insertError.message}` },
-        { status: 500 },
-      );
+      logServerError('generate-session.insert', insertError);
+      return NextResponse.json({ error: GENERIC_ERROR }, { status: 500 });
     }
 
     // 11. Return session
@@ -342,8 +337,7 @@ export async function POST(request: NextRequest) {
       session: sessionData,
     });
   } catch (err) {
-    const message =
-      err instanceof Error ? err.message : 'Internal server error';
-    return NextResponse.json({ error: message }, { status: 500 });
+    logServerError('generate-session.unhandled', err);
+    return NextResponse.json({ error: GENERIC_ERROR }, { status: 500 });
   }
 }

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { saveProfile } from './actions';
+import { errorText } from '@/lib/errors/generic';
 import { Progress } from '@/components/shadcn/progress';
 import { AboutStep } from '@/components/assessment/AboutStep';
 import { ExperienceStep } from '@/components/assessment/ExperienceStep';
@@ -109,7 +110,7 @@ export function AssessmentForm() {
     });
 
     if (!result.success) {
-      setError(result.error || t('errorSave'));
+      setError(errorText(result.error, t('errorSave')));
       setLoading(false);
       return;
     }

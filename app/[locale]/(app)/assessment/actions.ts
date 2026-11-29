@@ -1,6 +1,7 @@
 'use server';
 
 import { createClient } from '@/lib/supabase/server';
+import { GENERIC_ERROR, logServerError } from '@/lib/errors/generic';
 import { type Database } from '@/lib/supabase/types';
 import { validateProfileV2, profileRangeError } from '@/lib/assessment/validate';
 import { normalizeDisplayName } from '@/lib/settings/validate';
@@ -99,7 +100,8 @@ export async function saveProfile(data: ProfileData) {
     .upsert(profile);
 
   if (insertError) {
-    return { success: false, error: insertError.message };
+    logServerError('assessment.saveProfile', insertError);
+    return { success: false, error: GENERIC_ERROR };
   }
 
   return { success: true, par_q_cleared: data.par_q_cleared };

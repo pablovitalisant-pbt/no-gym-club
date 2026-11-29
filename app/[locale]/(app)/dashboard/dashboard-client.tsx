@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/Button';
 import { Play, Brain } from 'lucide-react';
 import type { SessionData } from '@/lib/types/session';
 import { displayExerciseName } from '@/lib/exercises/display-name';
+import { errorText } from '@/lib/errors/generic';
 
 // ─── Types ───
 
@@ -189,7 +190,7 @@ export default function DashboardClient({
 
       if (!res.ok) {
         const data = await res.json().catch(() => ({ error: 'Unknown error' }));
-        setErrorMsg(data.error || `HTTP ${res.status}`);
+        setErrorMsg(errorText(data.error, t('error')));
         setViewState('error');
         return;
       }

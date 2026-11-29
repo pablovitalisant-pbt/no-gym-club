@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/Button';
 import { saveSessionLog } from './actions';
+import { errorText } from '@/lib/errors/generic';
 import type { SessionData } from '@/lib/types/session';
 
 const RPE_DESCRIPTORS = [
@@ -43,7 +44,7 @@ export default function LogForm({ sessionId, session, onSaved }: LogFormProps) {
     const result = await saveSessionLog(sessionId, rpe, notes || undefined);
 
     if (!result.success) {
-      setErrorMsg(result.error || t('logSaveError'));
+      setErrorMsg(errorText(result.error, t('logSaveError')));
       setFormState('error');
       return;
     }

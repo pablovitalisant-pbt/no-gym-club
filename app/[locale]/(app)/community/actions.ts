@@ -2,6 +2,7 @@
 
 import { revalidatePath } from 'next/cache';
 import { createClient } from '@/lib/supabase/server';
+import { GENERIC_ERROR, logServerError } from '@/lib/errors/generic';
 import {
   isAdult,
   normalizeBio,
@@ -72,7 +73,10 @@ export async function saveCommunityProfile(
     { onConflict: 'user_id' },
   );
 
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.saveCommunityProfile', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   revalidatePath('/', 'layout');
   return { success: true };
 }
@@ -86,7 +90,10 @@ export async function deactivateCommunityProfile(): Promise<CommunityActionResul
     .update({ is_public: false, updated_at: new Date().toISOString() })
     .eq('user_id', auth.user.id);
 
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.deactivateCommunityProfile', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   revalidatePath('/', 'layout');
   return { success: true };
 }
@@ -107,7 +114,10 @@ export async function blockCommunityUser(targetId: string): Promise<CommunityAct
     .insert({ blocker_id: auth.user.id, blocked_id: targetId });
 
   // 23505 = ya bloqueado; el resultado visible es el mismo.
-  if (error && error.code !== '23505') return { success: false, error: error.message };
+  if (error && error.code !== '23505') {
+    logServerError('community.blockCommunityUser', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   revalidatePath('/', 'layout');
   return { success: true };
 }
@@ -123,7 +133,10 @@ export async function unblockCommunityUser(targetId: string): Promise<CommunityA
     .eq('blocker_id', auth.user.id)
     .eq('blocked_id', targetId);
 
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.unblockCommunityUser', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   revalidatePath('/', 'layout');
   return { success: true };
 }
@@ -147,6 +160,9 @@ export async function reportCommunityUser(
     reason: normalized.value,
   });
 
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('community.reportCommunityUser', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   return { success: true };
 }

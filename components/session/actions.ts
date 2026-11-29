@@ -1,6 +1,7 @@
 'use server';
 
 import { createClient } from '@/lib/supabase/server';
+import { GENERIC_ERROR, logServerError } from '@/lib/errors/generic';
 import { completePlanDay } from '@/app/[locale]/(app)/dashboard/plan-actions';
 
 export async function saveSessionLog(
@@ -45,7 +46,8 @@ export async function saveSessionLog(
     .eq('user_id', user.id);
 
   if (updateError) {
-    return { success: false, error: updateError.message };
+    logServerError('session.saveSessionLog', updateError);
+    return { success: false, error: GENERIC_ERROR };
   }
 
   // Sesión de plan v2: marcar el día completado (mismo efecto que "Completar día").

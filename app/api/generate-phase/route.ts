@@ -6,6 +6,7 @@ import { deriveStartLevel, type StartLevel } from '@/lib/assessment/level';
 import { validatePhase, type CategoryMap } from '@/lib/plan/validate-phase';
 import { summarizePhaseLog, type PhaseLogSession } from '@/lib/plan/phase-log';
 import { getFlag } from '@/lib/flags';
+import { GENERIC_ERROR, logServerError } from '@/lib/errors/generic';
 import {
   buildPhasePrompt,
   type CorpusDoc,
@@ -150,10 +151,8 @@ export async function POST(request: NextRequest) {
         .select('*')
         .single();
       if (createError || !created) {
-        return NextResponse.json(
-          { error: `Failed to create plan: ${createError?.message ?? 'unknown'}` },
-          { status: 500 },
-        );
+        logServerError('generate-phase.createPlan', createError);
+        return NextResponse.json({ error: GENERIC_ERROR }, { status: 500 });
       }
       planId = created.id as string;
       planUpdatedAt = created.updated_at as string;
@@ -208,10 +207,8 @@ export async function POST(request: NextRequest) {
       { query_embedding: embedding, match_count: 6, filter_category: null },
     );
     if (corpusError) {
-      return NextResponse.json(
-        { error: `Corpus search failed: ${corpusError.message}` },
-        { status: 500 },
-      );
+      logServerError('generate-phase.corpusSearch', corpusError);
+      return NextResponse.json({ error: GENERIC_ERROR }, { status: 500 });
     }
 
     let corpusRows = corpusPrimary ?? [];
@@ -225,10 +222,8 @@ export async function POST(request: NextRequest) {
         { query_embedding: beginnerEmbedding, match_count: 6, filter_category: null },
       );
       if (beginnerError) {
-        return NextResponse.json(
-          { error: `Corpus search failed: ${beginnerError.message}` },
-          { status: 500 },
-        );
+        logServerError('generate-phase.corpusSearchBeginner', beginnerError);
+        return NextResponse.json({ error: GENERIC_ERROR }, { status: 500 });
       }
       corpusRows = [...corpusRows, ...(corpusBeginner ?? [])];
     }
@@ -366,10 +361,8 @@ export async function POST(request: NextRequest) {
       .eq('updated_at', planUpdatedAt)
       .select('id');
     if (saveError) {
-      return NextResponse.json(
-        { error: `Failed to save phase: ${saveError.message}` },
-        { status: 500 },
-      );
+      logServerError('generate-phase.savePhase', saveError);
+      return NextResponse.json({ error: GENERIC_ERROR }, { status: 500 });
     }
     if (Array.isArray(updatedRows) && updatedRows.length === 0) {
       return NextResponse.json(

@@ -154,3 +154,5 @@ Registro de slices ejecutados en Modo PowerShell (Director → Programador). Una
 - 2026-11-29 c13: maxDuration 60->300 en rutas LLM (medido 59 s en preview; Vercel con Fluid compute permite 300 s). Verificado: tsc/lint/test(1373)/build=0.
 
 - 2026-11-29 limpieza post-release: rama preview borrada, 3 cuentas qa.* borradas de la DB compartida, CLAUDE.md externo obsoleto archivado en _dt\archivo, CLAUDE.md del repo documenta rollback y requisito de SMTP propio.
+
+- 2026-11-29 c14 medios de auditoria: paridad i18n anidada (0 faltantes), cabeceras de seguridad (nosniff, X-Frame DENY, Referrer-Policy, Permissions-Policy, HSTS; CSP pendiente), 33 sitios de error.message crudo saneados (lib/errors/generic.ts). Verificado: tsc/lint/test(1387)/build=0, diseno=OK.

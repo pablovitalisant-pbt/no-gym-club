@@ -1,6 +1,7 @@
 'use server';
 
 import { createClient } from '@/lib/supabase/server';
+import { GENERIC_ERROR, logServerError } from '@/lib/errors/generic';
 
 export interface RestTimeEntry {
   exerciseIndex: number;
@@ -70,7 +71,8 @@ export async function saveSessionTimes(
   const error = await mergeLogData(sessionId, user.id, updates);
 
   if (error) {
-    return { success: false, error: error.message };
+    logServerError('session.saveSessionTimes', error);
+    return { success: false, error: GENERIC_ERROR };
   }
 
   return { success: true };
@@ -96,7 +98,8 @@ export async function saveExerciseReps(
   });
 
   if (error) {
-    return { success: false, error: error.message };
+    logServerError('session.saveExerciseReps', error);
+    return { success: false, error: GENERIC_ERROR };
   }
 
   return { success: true };

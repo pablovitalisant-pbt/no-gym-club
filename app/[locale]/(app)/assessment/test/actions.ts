@@ -1,6 +1,7 @@
 'use server';
 
 import { createClient } from '@/lib/supabase/server';
+import { GENERIC_ERROR, logServerError } from '@/lib/errors/generic';
 import { validateTestResultsV2 } from '@/lib/assessment/validate';
 import type { PushupVariant } from '@/lib/assessment/validate';
 
@@ -72,7 +73,8 @@ export async function saveTestResults(data: TestResults) {
       });
 
     if (insertError) {
-      return { success: false, error: insertError.message };
+      logServerError('assessment.saveTestResults', insertError);
+      return { success: false, error: GENERIC_ERROR };
     }
   }
 

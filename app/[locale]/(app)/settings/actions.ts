@@ -3,6 +3,7 @@
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
+import { GENERIC_ERROR, logServerError } from '@/lib/errors/generic';
 import {
   isTheme,
   normalizeDisplayName,
@@ -32,7 +33,10 @@ export async function saveDisplayName(raw: string): Promise<ActionResult> {
     .update({ display_name: name.value })
     .eq('id', auth.user.id);
 
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('settings.saveDisplayName', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   revalidatePath('/', 'layout');
   return { success: true };
 }
@@ -51,7 +55,10 @@ export async function saveAvatarUrl(url: string): Promise<ActionResult> {
     .update({ avatar_url: url })
     .eq('id', auth.user.id);
 
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('settings.saveAvatarUrl', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   revalidatePath('/', 'layout');
   return { success: true };
 }
@@ -66,7 +73,10 @@ export async function saveThemePreference(theme: string): Promise<ActionResult> 
     .update({ theme_preference: theme })
     .eq('id', auth.user.id);
 
-  if (error) return { success: false, error: error.message };
+  if (error) {
+    logServerError('settings.saveThemePreference', error);
+    return { success: false, error: GENERIC_ERROR };
+  }
   revalidatePath('/', 'layout');
   return { success: true };
 }

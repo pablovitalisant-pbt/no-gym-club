@@ -1,6 +1,7 @@
 'use server';
 
 import { createClient } from '@/lib/supabase/server';
+import { GENERIC_ERROR, logServerError } from '@/lib/errors/generic';
 import { completeDay, getPlanDay, TOTAL_DAYS } from '@/lib/plan/plan';
 import type { PlanData } from '@/lib/types/plan';
 
@@ -53,7 +54,10 @@ export async function completePlanDay(planId: string, dayIndex: number) {
     })
     .eq('id', planId)
     .eq('user_id', user.id);
-  if (error) return { success: false as const, error: error.message };
+  if (error) {
+    logServerError('plan.completePlanDay', error);
+    return { success: false as const, error: GENERIC_ERROR };
+  }
 
   return { success: true as const, ...next };
 }
@@ -107,7 +111,8 @@ export async function startPlanSession(planId: string, dayIndex: number) {
         .maybeSingle();
       if (existing) return { success: true as const, sessionId: existing.id as string };
     }
-    return { success: false as const, error: insertError?.message ?? 'Insert failed' };
+    logServerError('plan.startPlanSession', insertError);
+    return { success: false as const, error: GENERIC_ERROR };
   }
 
   return { success: true as const, sessionId: inserted.id as string };
@@ -129,7 +134,10 @@ export async function abandonActivePlan(planId: string) {
     .update({ is_active: false, status: 'abandoned' })
     .eq('id', planId)
     .eq('user_id', user.id);
-  if (error) return { success: false as const, error: error.message };
+  if (error) {
+    logServerError('plan.abandonActivePlan', error);
+    return { success: false as const, error: GENERIC_ERROR };
+  }
 
   return { success: true as const };
 }
@@ -151,7 +159,10 @@ export async function setCurrentPlanDay(planId: string, dayIndex: number) {
     .update({ current_day_index: dayIndex })
     .eq('id', planId)
     .eq('user_id', user.id);
-  if (error) return { success: false as const, error: error.message };
+  if (error) {
+    logServerError('plan.setCurrentPlanDay', error);
+    return { success: false as const, error: GENERIC_ERROR };
+  }
 
   return { success: true as const, current_day_index: dayIndex };
 }
