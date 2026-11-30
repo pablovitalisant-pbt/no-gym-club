@@ -1,0 +1,2912 @@
+{
+  "createdAt": "2026-11-30T12:23:00.560Z",
+  "rows": {
+    "3-4-sit-up": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower back"
+      ]
+    },
+    "45-side-bend": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ]
+    },
+    "air-bike": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "all-fours-squad-stretch": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "alternate-heel-touchers": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ]
+    },
+    "ankle-circles": {
+      "muscle_groups": [
+        "ankle stabilizers"
+      ],
+      "secondary_muscles": [
+        "ankle stabilizers"
+      ]
+    },
+    "archer-pull-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "archer-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders",
+        "core"
+      ]
+    },
+    "arm-slingers-hanging-bent-knee-legs": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "back"
+      ]
+    },
+    "arm-slingers-hanging-straight-legs": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "back"
+      ]
+    },
+    "arms-apart-circular-toe-touch-male": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps",
+        "calves"
+      ]
+    },
+    "arms-overhead-full-sit-up-male": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower back"
+      ]
+    },
+    "astride-jumps-male": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "back-and-forth-step": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "glutes",
+        "calves"
+      ]
+    },
+    "back-lever": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms",
+        "core"
+      ]
+    },
+    "back-pec-stretch": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest"
+      ]
+    },
+    "backward-jump": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes",
+        "calves"
+      ]
+    },
+    "basic-toe-touch-male": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "bear-crawl": {
+      "muscle_groups": [
+        "core"
+      ],
+      "secondary_muscles": [
+        "core",
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "bench-dip-knees-bent": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "bench-dip-on-floor": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "bench-hip-extension": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ]
+    },
+    "bench-pull-ups": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "bent-knee-lying-twist-male": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "hip flexors"
+      ]
+    },
+    "biceps-leg-concentration-curl": {
+      "muscle_groups": [
+        "forearms"
+      ],
+      "secondary_muscles": [
+        "forearms"
+      ]
+    },
+    "biceps-narrow-pull-ups": {
+      "muscle_groups": [
+        "forearms"
+      ],
+      "secondary_muscles": [
+        "forearms",
+        "shoulders"
+      ]
+    },
+    "biceps-pull-up": {
+      "muscle_groups": [
+        "forearms"
+      ],
+      "secondary_muscles": [
+        "forearms",
+        "shoulders"
+      ]
+    },
+    "body-up": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "bodyweight-drop-jump-squat": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "bodyweight-incline-side-plank": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "shoulders"
+      ]
+    },
+    "bodyweight-kneeling-triceps-extension": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest"
+      ]
+    },
+    "bodyweight-side-lying-biceps-curl": {
+      "muscle_groups": [
+        "forearms"
+      ],
+      "secondary_muscles": [
+        "forearms"
+      ]
+    },
+    "bodyweight-squatting-row": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "shoulders"
+      ]
+    },
+    "bodyweight-squatting-row-with-towel": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "shoulders"
+      ]
+    },
+    "bodyweight-standing-calf-raise": {
+      "muscle_groups": [
+        "ankles"
+      ],
+      "secondary_muscles": [
+        "ankles",
+        "feet"
+      ]
+    },
+    "bodyweight-standing-close-grip-one-arm-row": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "bodyweight-standing-close-grip-row": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "bodyweight-standing-one-arm-row": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "bodyweight-standing-one-arm-row-with-towel": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "bodyweight-standing-row": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "shoulders"
+      ]
+    },
+    "bodyweight-standing-row-with-towel": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "shoulders"
+      ]
+    },
+    "bottoms-up": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "hip flexors"
+      ]
+    },
+    "box-jump-down-with-one-leg-stabilization": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "bridge-mountain-climber-cross-body": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "quadriceps",
+        "hamstrings",
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "burpee": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves",
+        "shoulders",
+        "chest"
+      ]
+    },
+    "butt-ups": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower back"
+      ]
+    },
+    "butterfly-yoga-pose": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "groin"
+      ]
+    },
+    "calf-push-stretch-with-hands-against-wall": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ]
+    },
+    "calf-stretch-with-hands-against-wall": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ]
+    },
+    "chair-leg-extended-stretch": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "chest-and-front-of-shoulder-stretch": {
+      "muscle_groups": [
+        "deltoids"
+      ],
+      "secondary_muscles": [
+        "deltoids"
+      ]
+    },
+    "chest-dip": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "chest-dip-on-dip-pull-up-cage": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "chest-dip-on-straight-bar": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "chest-tap-push-up-male": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "chin-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "chin-ups-narrow-parallel-grip": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "circles-knee-stretch": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps"
+      ]
+    },
+    "clap-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "clock-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders",
+        "core"
+      ]
+    },
+    "close-grip-chin-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "close-grip-push-up": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "close-grip-push-up-on-knees": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "cocoons": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower back"
+      ]
+    },
+    "crab-twist-toe-touch": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "hip flexors"
+      ]
+    },
+    "cross-body-crunch": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ]
+    },
+    "crunch-floor": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "crunch-hands-overhead": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "curl-up": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "curtsey-squat": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "dead-bug": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower back"
+      ]
+    },
+    "decline-crunch": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "decline-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "decline-sit-up": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower back"
+      ]
+    },
+    "diamond-push-up": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "donkey-calf-raise": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "drop-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "dynamic-chest-stretch-male": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "elbow-dips": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "elbow-lift-reverse-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "elbow-to-knee": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ]
+    },
+    "elevator": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "trapezius"
+      ]
+    },
+    "flag": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "shoulders"
+      ]
+    },
+    "flexion-leg-sit-up-bent-knee": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "flexion-leg-sit-up-straight-arm": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "quadriceps"
+      ]
+    },
+    "flutter-kicks": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower abs"
+      ]
+    },
+    "forward-jump": {
+      "muscle_groups": [
+        "calves"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "forward-lunge-male": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "frog-crunch": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "frog-planche": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest",
+        "triceps"
+      ]
+    },
+    "front-lever": {
+      "muscle_groups": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "lats",
+        "shoulders",
+        "forearms"
+      ]
+    },
+    "front-lever-reps": {
+      "muscle_groups": [
+        "core"
+      ],
+      "secondary_muscles": [
+        "core",
+        "shoulders"
+      ]
+    },
+    "front-plank-with-twist": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "shoulders"
+      ]
+    },
+    "full-maltese": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest"
+      ]
+    },
+    "full-planche": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest",
+        "triceps"
+      ]
+    },
+    "full-planche-push-up": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps",
+        "core"
+      ]
+    },
+    "gironda-sternum-chin": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "rhomboids",
+        "rear deltoids"
+      ]
+    },
+    "glute-bridge-march": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps"
+      ]
+    },
+    "glute-bridge-two-legs-on-bench-male": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "core"
+      ]
+    },
+    "glute-ham-raise": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "lower back"
+      ]
+    },
+    "gorilla-chin": {
+      "muscle_groups": [
+        "forearms"
+      ],
+      "secondary_muscles": [
+        "forearms",
+        "biceps"
+      ]
+    },
+    "groin-crunch": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "inner thighs"
+      ]
+    },
+    "half-knee-bends-male": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "half-sit-up-male": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "hamstring-stretch": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes"
+      ]
+    },
+    "hands-clasped-circular-toe-touch-male": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps",
+        "calves"
+      ]
+    },
+    "hands-reversed-clasped-circular-toe-touch-male": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps",
+        "calves"
+      ]
+    },
+    "handstand": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "core"
+      ]
+    },
+    "handstand-push-up": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest",
+        "core"
+      ]
+    },
+    "hanging-leg-hip-raise": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower back"
+      ]
+    },
+    "hanging-leg-raise": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "hanging-oblique-knee-raise": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ]
+    },
+    "hanging-pike": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "shoulders"
+      ]
+    },
+    "hanging-straight-leg-hip-raise": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "hanging-straight-leg-raise": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "hanging-straight-twisting-leg-hip-raise": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "hip flexors"
+      ]
+    },
+    "high-knee-against-wall": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "glutes",
+        "calves"
+      ]
+    },
+    "hip-raise-bent-knee": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    "hug-keens-to-chest": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps"
+      ]
+    },
+    "hyperextension": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    "hyperextension-on-bench": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    "impossible-dips": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "inchworm": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "hamstrings"
+      ]
+    },
+    "inchworm-v-2": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "hamstrings"
+      ]
+    },
+    "incline-close-grip-push-up": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "incline-leg-hip-raise-leg-straight": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "incline-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "incline-push-up-depth-jump": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders",
+        "core"
+      ]
+    },
+    "incline-push-up-on-box": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "incline-reverse-grip-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "incline-scapula-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "incline-twisting-sit-up": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ]
+    },
+    "inverse-leg-curl-bench-support": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "calves"
+      ]
+    },
+    "inverted-row": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "inverted-row-bent-knees": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "inverted-row-on-bench": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "inverted-row-v-2": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "inverted-row-with-straps": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "iron-cross-stretch": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps"
+      ]
+    },
+    "isometric-chest-squeeze": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "isometric-wipers": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps",
+        "core"
+      ]
+    },
+    "jack-burpee": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves",
+        "shoulders",
+        "triceps",
+        "core"
+      ]
+    },
+    "jack-jump-male": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "calves"
+      ]
+    },
+    "jackknife-sit-up": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "janda-sit-up": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower back"
+      ]
+    },
+    "jump-squat": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "jump-squat-v-2": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "kick-out-sit": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    "kipping-muscle-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "triceps",
+        "shoulders",
+        "core"
+      ]
+    },
+    "knee-touch-crunch": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "kneeling-lat-stretch": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "kneeling-plank-tap-shoulder-male": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "kneeling-push-up-male": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "korean-dips": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "l-pull-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "l-sit-on-floor": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "lean-planche": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest",
+        "triceps"
+      ]
+    },
+    "left-hook-boxing": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "triceps",
+        "forearms"
+      ]
+    },
+    "leg-pull-in-flat-bench": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower back"
+      ]
+    },
+    "leg-up-hamstring-stretch": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes"
+      ]
+    },
+    "low-glute-bridge-on-floor": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "core"
+      ]
+    },
+    "lower-back-curl": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    "lunge-with-jump": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "lunge-with-twist": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    "lying-elbow-to-knee": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors",
+        "lower back"
+      ]
+    },
+    "lying-leg-hip-raise": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "lying-leg-raise-flat-bench": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "lying-side-quads-stretch": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ]
+    },
+    "march-sit-wall": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "mixed-grip-chin-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "modified-hindu-push-up-male": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders",
+        "core"
+      ]
+    },
+    "modified-push-up-to-lower-arms": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "chest",
+        "shoulders"
+      ]
+    },
+    "monster-walk": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps"
+      ]
+    },
+    "mountain-climber": {
+      "muscle_groups": [
+        "core"
+      ],
+      "secondary_muscles": [
+        "core",
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "muscle-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "triceps",
+        "shoulders",
+        "chest"
+      ]
+    },
+    "muscle-up-on-vertical-bar": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "triceps",
+        "forearms"
+      ]
+    },
+    "neck-side-stretch": {
+      "muscle_groups": [
+        "trapezius"
+      ],
+      "secondary_muscles": [
+        "trapezius",
+        "sternocleidomastoid"
+      ]
+    },
+    "negative-crunch": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "oblique-crunch-v-2": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ]
+    },
+    "oblique-crunches-floor": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ]
+    },
+    "one-arm-against-wall": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "one-arm-chin-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "one-arm-dip": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "one-arm-towel-row": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "one-leg-donkey-calf-raise": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "one-leg-floor-calf-raise": {
+      "muscle_groups": [
+        "ankles"
+      ],
+      "secondary_muscles": [
+        "ankles",
+        "feet"
+      ]
+    },
+    "one-leg-squat": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "outside-leg-kick-push-up": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "overhead-triceps-stretch": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders"
+      ]
+    },
+    "pelvic-tilt": {
+      "muscle_groups": [
+        "lower back"
+      ],
+      "secondary_muscles": [
+        "lower back"
+      ]
+    },
+    "pelvic-tilt-into-bridge": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "core"
+      ]
+    },
+    "pike-to-cobra-push-up": {
+      "muscle_groups": [
+        "core"
+      ],
+      "secondary_muscles": [
+        "core",
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "plyo-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders",
+        "core"
+      ]
+    },
+    "posterior-step-to-overhead-reach": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings",
+        "quadriceps",
+        "shoulders"
+      ]
+    },
+    "potty-squat": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    "potty-squat-with-support": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "power-point-plank": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps",
+        "glutes"
+      ]
+    },
+    "prisoner-half-sit-up-male": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "pull-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "pull-up-neutral-grip": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "push-and-pull-bodyweight": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "deltoids"
+      ]
+    },
+    "push-to-run": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "deltoids",
+        "core"
+      ]
+    },
+    "push-up-inside-leg-kick": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves",
+        "core"
+      ]
+    },
+    "push-up-on-lower-arms": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "push-up-plus": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "push-up-to-side-plank": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest",
+        "triceps"
+      ]
+    },
+    "push-up-wall": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "deltoids"
+      ]
+    },
+    "push-up-wall-v-2": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "quads": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "quarter-sit-up": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "quick-feet-v-2": {
+      "muscle_groups": [
+        "calves"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings"
+      ]
+    },
+    "raise-single-arm-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders",
+        "core"
+      ]
+    },
+    "rear-decline-bridge": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "lower back"
+      ]
+    },
+    "rear-deltoid-stretch": {
+      "muscle_groups": [
+        "trapezius"
+      ],
+      "secondary_muscles": [
+        "trapezius",
+        "rhomboids"
+      ]
+    },
+    "rear-pull-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "reverse-crunch": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "reverse-dip": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "reverse-grip-pull-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "reverse-hyper-on-flat-bench": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "lower back"
+      ]
+    },
+    "reverse-plank-with-leg-lift": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings",
+        "shoulders"
+      ]
+    },
+    "ring-dips": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "rocking-frog-stretch": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps"
+      ]
+    },
+    "rocky-pull-up-pulldown": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "run": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "runners-stretch": {
+      "muscle_groups": [
+        "calves"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "quadriceps"
+      ]
+    },
+    "russian-twist": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ]
+    },
+    "scapula-dips": {
+      "muscle_groups": [
+        "rhomboids"
+      ],
+      "secondary_muscles": [
+        "rhomboids",
+        "deltoids"
+      ]
+    },
+    "scapula-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "scapular-pull-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "rhomboids",
+        "rear deltoids"
+      ]
+    },
+    "scissor-jumps-male": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "seated-calf-stretch-male": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ]
+    },
+    "seated-glute-stretch": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ]
+    },
+    "seated-leg-raise": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "seated-lower-back-stretch": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    "seated-piriformis-stretch": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ]
+    },
+    "seated-side-crunch-wall": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ]
+    },
+    "seated-wide-angle-pose-sequence": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "calves"
+      ]
+    },
+    "self-assisted-inverse-leg-curl": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "calves"
+      ]
+    },
+    "self-assisted-inverse-leg-curl-on-floor": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "calves"
+      ]
+    },
+    "semi-squat-jump-male": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "short-stride-run": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "shoulder-grip-pull-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "shoulder-tap": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "shoulder-tap-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "core"
+      ]
+    },
+    "side-bridge-hip-abduction": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "obliques"
+      ]
+    },
+    "side-bridge-v-2": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "glutes"
+      ]
+    },
+    "side-hip-abduction": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "quadriceps"
+      ]
+    },
+    "side-hip-on-parallel-bars": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "hip flexors"
+      ]
+    },
+    "side-lying-floor-stretch": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "glutes"
+      ]
+    },
+    "side-lying-hip-adduction-male": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    "side-plank-hip-adduction": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "glutes"
+      ]
+    },
+    "side-push-neck-stretch": {
+      "muscle_groups": [
+        "trapezius"
+      ],
+      "secondary_muscles": [
+        "trapezius",
+        "sternocleidomastoid"
+      ]
+    },
+    "side-push-up": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest",
+        "core"
+      ]
+    },
+    "side-to-side-chin": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "side-to-side-toe-touch-male": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "hip flexors"
+      ]
+    },
+    "side-wrist-pull-stretch": {
+      "muscle_groups": [
+        "wrists"
+      ],
+      "secondary_muscles": [
+        "wrists",
+        "hands"
+      ]
+    },
+    "single-arm-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders",
+        "core"
+      ]
+    },
+    "single-leg-bridge-with-outstretched-leg": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps"
+      ]
+    },
+    "single-leg-platform-slide": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "quadriceps"
+      ]
+    },
+    "single-leg-squat-pistol-male": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "sissy-squat": {
+      "muscle_groups": [
+        "calves"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "glutes"
+      ]
+    },
+    "sit-up-v-2": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "sit-up-with-arms-on-chest": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "skater-hops": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "glutes",
+        "calves"
+      ]
+    },
+    "ski-step": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "glutes",
+        "calves"
+      ]
+    },
+    "skin-the-cat": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "core"
+      ]
+    },
+    "sphinx": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    "spider-crawl-push-up": {
+      "muscle_groups": [
+        "core"
+      ],
+      "secondary_muscles": [
+        "core",
+        "chest",
+        "shoulders"
+      ]
+    },
+    "spine-stretch": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "spine-twist": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "lower back"
+      ]
+    },
+    "split-squats": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "squat-to-overhead-reach": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings",
+        "core"
+      ]
+    },
+    "squat-to-overhead-reach-with-twist": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings",
+        "core"
+      ]
+    },
+    "stalder-press": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "core"
+      ]
+    },
+    "standing-archer": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "biceps",
+        "forearms"
+      ]
+    },
+    "standing-calf-raise-on-a-staircase": {
+      "muscle_groups": [
+        "ankles"
+      ],
+      "secondary_muscles": [
+        "ankles",
+        "feet"
+      ]
+    },
+    "standing-calves": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "standing-calves-calf-stretch": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "standing-lateral-stretch": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "obliques"
+      ]
+    },
+    "standing-pelvic-tilt": {
+      "muscle_groups": [
+        "abdominals"
+      ],
+      "secondary_muscles": [
+        "abdominals"
+      ]
+    },
+    "standing-single-leg-curl": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes"
+      ]
+    },
+    "star-jump-male": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "straddle-maltese": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest"
+      ]
+    },
+    "straddle-planche": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps",
+        "chest"
+      ]
+    },
+    "straight-leg-outer-hip-abductor": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    "superman-push-up": {
+      "muscle_groups": [
+        "core"
+      ],
+      "secondary_muscles": [
+        "core",
+        "shoulders"
+      ]
+    },
+    "suspended-abdominal-fallout": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "hip flexors"
+      ]
+    },
+    "suspended-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders",
+        "core"
+      ]
+    },
+    "suspended-reverse-crunch": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "suspended-row": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "shoulders"
+      ]
+    },
+    "suspended-split-squat": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "swimmer-kicks-v-2-male": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps",
+        "calves"
+      ]
+    },
+    "swing-360": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "core"
+      ]
+    },
+    "three-bench-dip": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "triceps-dip": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "triceps-dip-bench-leg": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "triceps-dip-between-benches": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "triceps-dips-floor": {
+      "muscle_groups": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "triceps-press": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders"
+      ]
+    },
+    "triceps-stretch": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders"
+      ]
+    },
+    "tuck-crunch": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "twist-hip-lift": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "hamstrings"
+      ]
+    },
+    "twisted-leg-raise": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "hip flexors"
+      ]
+    },
+    "twisted-leg-raise-female": {
+      "muscle_groups": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "hip flexors"
+      ]
+    },
+    "two-toe-touch-male": {
+      "muscle_groups": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "upper-back-stretch": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders"
+      ]
+    },
+    "upward-facing-dog": {
+      "muscle_groups": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "chest"
+      ]
+    },
+    "v-sit-on-floor": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "vertical-leg-raise-on-parallel-bars": {
+      "muscle_groups": [
+        "hip flexors"
+      ],
+      "secondary_muscles": [
+        "hip flexors"
+      ]
+    },
+    "walking-high-knees-lunge": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "glutes",
+        "calves"
+      ]
+    },
+    "walking-lunge": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "wide-grip-chest-dip-on-high-parallel-bars": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "wide-grip-pull-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "wide-grip-rear-pull-up": {
+      "muscle_groups": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    "wide-hand-push-up": {
+      "muscle_groups": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "wind-sprints": {
+      "muscle_groups": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "world-greatest-stretch": {
+      "muscle_groups": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "quadriceps",
+        "calves"
+      ]
+    },
+    "wrist-circles": {
+      "muscle_groups": [
+        "hands"
+      ],
+      "secondary_muscles": [
+        "hands",
+        "wrists"
+      ]
+    }
+  }
+}

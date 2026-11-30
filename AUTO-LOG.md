@@ -160,3 +160,5 @@ Registro de slices ejecutados en Modo PowerShell (Director → Programador). Una
 - 2026-11-29 videos de ejercicios con IA: tecnica de consistencia de icm-contenido (hallazgos 25/29/30) adaptada en docs/videos-ejercicios (README, piloto de 5 ejercicios: push-up, squat-to-overhead-reach, inchworm, inverted-row, front-plank-with-twist). Pendiente: Pablo lanza Flow y Vibes; revision de clips.
 
 - 2026-11-29 traspaso: CONTEXT-CLAUDE-CHAT.md actualizado para continuar con otra cuenta de Claude (estado de produccion, DB, registro, pendientes, piloto de videos).
+
+- 2026-11-30 c15 musculos del catalogo: scripts/exercise-muscles (propose/apply/restore, dry-run por defecto, backup de 319 filas) + reglas con tests. Propuesta: 273 alta, 40 media, 6 baja; 313 cambios. NO aplicado a la DB (espera visto bueno de Pablo; aplicar = CONFIRMA_APLICAR_MUSCULOS=si y --apply; restore.ts repone). Verificado: tsc/lint/test(1444)/build=0. Comparadas variables de entorno Vercel vs codigo: todas las usadas existen en Production y Preview.

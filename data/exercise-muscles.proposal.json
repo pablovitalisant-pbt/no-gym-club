@@ -1,0 +1,7154 @@
+{
+  "generatedAt": "2026-11-30T12:22:52.945Z",
+  "counts": {
+    "alta": 273,
+    "media": 40,
+    "baja": 6
+  },
+  "exercises": {
+    "3-4-sit-up": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "45-side-bend": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "air-bike": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "bicicleta: abdomen y rotacion"
+    },
+    "all-fours-squad-stretch": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de isquios"
+    },
+    "alternate-heel-touchers": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "ankle-circles": {
+      "current": {
+        "primary": [
+          "ankle stabilizers"
+        ],
+        "secondary": [
+          "ankle stabilizers"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "ankles"
+        ],
+        "secondary": [
+          "ankle stabilizers",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "movilidad de tobillo"
+    },
+    "archer-pull-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "archer-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "arm-slingers-hanging-bent-knee-legs": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core",
+          "shoulders"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "media",
+      "reason": "colgado con elevacion de rodillas"
+    },
+    "arm-slingers-hanging-straight-legs": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core",
+          "shoulders"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "media",
+      "reason": "colgado con elevacion de rodillas"
+    },
+    "arms-apart-circular-toe-touch-male": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de isquios"
+    },
+    "arms-overhead-full-sit-up-male": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "astride-jumps-male": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "back-and-forth-step": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "glutes",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "media",
+      "reason": "patron de paso: piernas"
+    },
+    "back-lever": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats",
+          "shoulders"
+        ],
+        "secondary": [
+          "core",
+          "biceps"
+        ]
+      },
+      "confidence": "media",
+      "reason": "palanca trasera: dorsal y hombros"
+    },
+    "back-pec-stretch": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "deltoids",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de pectoral"
+    },
+    "backward-jump": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "glutes",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "basic-toe-touch-male": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de isquios"
+    },
+    "bear-crawl": {
+      "current": {
+        "primary": [
+          "core"
+        ],
+        "secondary": [
+          "core",
+          "shoulders",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core",
+          "shoulders"
+        ],
+        "secondary": [
+          "hip flexors",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "apoyo en cuadrupedia: core y hombros"
+    },
+    "bench-dip-knees-bent": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "bench-dip-on-floor": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "bench-hip-extension": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de cadera"
+    },
+    "bench-pull-ups": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "bent-knee-lying-twist-male": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "biceps-leg-concentration-curl": {
+      "current": {
+        "primary": [
+          "forearms"
+        ],
+        "secondary": [
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de codo: biceps"
+    },
+    "biceps-narrow-pull-ups": {
+      "current": {
+        "primary": [
+          "forearms"
+        ],
+        "secondary": [
+          "forearms",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats",
+          "biceps"
+        ],
+        "secondary": [
+          "forearms",
+          "rhomboids"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominada con agarre supino"
+    },
+    "biceps-pull-up": {
+      "current": {
+        "primary": [
+          "forearms"
+        ],
+        "secondary": [
+          "forearms",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats",
+          "biceps"
+        ],
+        "secondary": [
+          "forearms",
+          "rhomboids"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominada con agarre supino"
+    },
+    "body-up": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "media",
+      "reason": "fondos en banco (instrucciones)"
+    },
+    "bodyweight-drop-jump-squat": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "bodyweight-incline-side-plank": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques",
+          "core"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "plancha lateral: oblicuos"
+    },
+    "bodyweight-kneeling-triceps-extension": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de codo"
+    },
+    "bodyweight-side-lying-biceps-curl": {
+      "current": {
+        "primary": [
+          "forearms"
+        ],
+        "secondary": [
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de codo: biceps"
+    },
+    "bodyweight-squatting-row": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "quadriceps",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "remo en sentadilla: dorsal con piernas"
+    },
+    "bodyweight-squatting-row-with-towel": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "quadriceps",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "remo en sentadilla: dorsal con piernas"
+    },
+    "bodyweight-standing-calf-raise": {
+      "current": {
+        "primary": [
+          "ankles"
+        ],
+        "secondary": [
+          "ankles",
+          "feet"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "ankles"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion plantar: gemelos"
+    },
+    "bodyweight-standing-close-grip-one-arm-row": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "bodyweight-standing-close-grip-row": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "bodyweight-standing-one-arm-row": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "bodyweight-standing-one-arm-row-with-towel": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "bodyweight-standing-row": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "bodyweight-standing-row-with-towel": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "bottoms-up": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "rodillas al pecho desde supino"
+    },
+    "box-jump-down-with-one-leg-stabilization": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "bridge-mountain-climber-cross-body": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "quadriceps",
+          "hamstrings",
+          "shoulders",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [],
+        "secondary": []
+      },
+      "confidence": "baja",
+      "reason": "conflicto: puente de gluteos y mountain climber"
+    },
+    "burpee": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves",
+          "shoulders",
+          "chest"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "chest"
+        ],
+        "secondary": [
+          "core",
+          "shoulders",
+          "glutes"
+        ]
+      },
+      "confidence": "media",
+      "reason": "burpee: cuerpo completo"
+    },
+    "butt-ups": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "core"
+        ],
+        "secondary": [
+          "lower back"
+        ]
+      },
+      "confidence": "media",
+      "reason": "elevacion de cadera desde supino"
+    },
+    "butterfly-yoga-pose": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "groin"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "inner thighs",
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "apertura de cadera: aductores"
+    },
+    "calf-push-stretch-with-hands-against-wall": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "ankles",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de gemelos"
+    },
+    "calf-stretch-with-hands-against-wall": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "ankles",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de gemelos"
+    },
+    "chair-leg-extended-stretch": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "confidence": "media",
+      "reason": "extension de rodilla en silla"
+    },
+    "chest-and-front-of-shoulder-stretch": {
+      "current": {
+        "primary": [
+          "deltoids"
+        ],
+        "secondary": [
+          "deltoids"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "deltoids",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de pectoral"
+    },
+    "chest-dip": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "chest-dip-on-dip-pull-up-cage": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "chest-dip-on-straight-bar": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "chest-tap-push-up-male": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "chin-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "chin-ups-narrow-parallel-grip": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "circles-knee-stretch": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes"
+        ]
+      },
+      "confidence": "media",
+      "reason": "movilidad de rodilla"
+    },
+    "clap-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "clock-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "close-grip-chin-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "close-grip-push-up": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "triceps",
+          "chest"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "agarre cerrado desplaza el trabajo al triceps"
+    },
+    "close-grip-push-up-on-knees": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "triceps",
+          "chest"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "agarre cerrado desplaza el trabajo al triceps"
+    },
+    "cocoons": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "crab-twist-toe-touch": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "cross-body-crunch": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion cruzada: oblicuos"
+    },
+    "crunch-floor": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "crunch-hands-overhead": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "curl-up": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [],
+        "secondary": []
+      },
+      "confidence": "baja",
+      "reason": "sin regla para \"curl-up\" (categoria core)"
+    },
+    "curtsey-squat": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominante de rodilla: cuadriceps y gluteos"
+    },
+    "dead-bug": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core",
+          "abdominals"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "anti-extension con control"
+    },
+    "decline-crunch": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "decline-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "decline-sit-up": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "diamond-push-up": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "triceps",
+          "chest"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "agarre cerrado desplaza el trabajo al triceps"
+    },
+    "donkey-calf-raise": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "ankles"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion plantar: gemelos"
+    },
+    "drop-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "dynamic-chest-stretch-male": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "deltoids",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de pectoral"
+    },
+    "elbow-dips": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "elbow-lift-reverse-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "triceps",
+          "chest"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "media",
+      "reason": "empuje invertido: triceps protagonista"
+    },
+    "elbow-to-knee": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "elevator": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "trapezius"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "deltoids",
+          "trapezius"
+        ]
+      },
+      "confidence": "media",
+      "reason": "circulos/alcances de hombro"
+    },
+    "flag": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques",
+          "shoulders"
+        ],
+        "secondary": [
+          "core",
+          "lats"
+        ]
+      },
+      "confidence": "media",
+      "reason": "bandera humana: oblicuos y hombros"
+    },
+    "flexion-leg-sit-up-bent-knee": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "flexion-leg-sit-up-straight-arm": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "flutter-kicks": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower abs"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hip flexors",
+          "core"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patada alterna supina: flexores de cadera"
+    },
+    "forward-jump": {
+      "current": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "forward-lunge-male": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominante de rodilla: cuadriceps y gluteos"
+    },
+    "frog-crunch": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "frog-planche": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "planche: hombros y pecho en isometria"
+    },
+    "front-lever": {
+      "current": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "lats",
+          "shoulders",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats",
+          "core"
+        ],
+        "secondary": [
+          "abdominals",
+          "shoulders"
+        ]
+      },
+      "confidence": "media",
+      "reason": "palanca frontal: dorsal y core"
+    },
+    "front-lever-reps": {
+      "current": {
+        "primary": [
+          "core"
+        ],
+        "secondary": [
+          "core",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats",
+          "core"
+        ],
+        "secondary": [
+          "abdominals",
+          "shoulders"
+        ]
+      },
+      "confidence": "media",
+      "reason": "palanca frontal: dorsal y core"
+    },
+    "front-plank-with-twist": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "plancha frontal con rotacion"
+    },
+    "full-maltese": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "isometria de empuje en anillas"
+    },
+    "full-planche": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "planche: hombros y pecho en isometria"
+    },
+    "full-planche-push-up": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "triceps",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "planche: hombros y pecho en isometria"
+    },
+    "gironda-sternum-chin": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "rear deltoids"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats",
+          "chest"
+        ],
+        "secondary": [
+          "biceps"
+        ]
+      },
+      "confidence": "media",
+      "reason": "dominada al esternon: dorsal y pecho"
+    },
+    "glute-bridge-march": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "hamstrings"
+        ],
+        "secondary": [
+          "core",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de cadera: gluteos"
+    },
+    "glute-bridge-two-legs-on-bench-male": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "hamstrings"
+        ],
+        "secondary": [
+          "core",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de cadera: gluteos"
+    },
+    "glute-ham-raise": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "hamstrings"
+        ],
+        "secondary": [
+          "calves",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de rodilla con cadera extendida"
+    },
+    "gorilla-chin": {
+      "current": {
+        "primary": [
+          "forearms"
+        ],
+        "secondary": [
+          "forearms",
+          "biceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "groin-crunch": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "inner thighs"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals"
+        ],
+        "secondary": [
+          "hip flexors",
+          "inner thighs"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "crunch con aduccion"
+    },
+    "half-knee-bends-male": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [],
+        "secondary": []
+      },
+      "confidence": "baja",
+      "reason": "sin regla para \"half knee bends (male)\" (categoria legs)"
+    },
+    "half-sit-up-male": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "hamstring-stretch": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de isquios"
+    },
+    "hands-clasped-circular-toe-touch-male": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de isquios"
+    },
+    "hands-reversed-clasped-circular-toe-touch-male": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de isquios"
+    },
+    "handstand": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "core"
+        ],
+        "secondary": [
+          "triceps",
+          "chest"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "equilibrio invertido: hombros y core"
+    },
+    "handstand-push-up": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "triceps"
+        ],
+        "secondary": [
+          "chest"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "empuje vertical invertido: hombros y triceps"
+    },
+    "hanging-leg-hip-raise": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "lower abs"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas: abdomen y flexores de cadera"
+    },
+    "hanging-leg-raise": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "lower abs"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas: abdomen y flexores de cadera"
+    },
+    "hanging-oblique-knee-raise": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "hanging-pike": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "pike colgado: flexion de cadera y abdomen"
+    },
+    "hanging-straight-leg-hip-raise": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "lower abs"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas: abdomen y flexores de cadera"
+    },
+    "hanging-straight-leg-raise": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "lower abs"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas: abdomen y flexores de cadera"
+    },
+    "hanging-straight-twisting-leg-hip-raise": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques",
+          "abdominals"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas con rotacion"
+    },
+    "high-knee-against-wall": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "glutes",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hip flexors",
+          "quadriceps"
+        ],
+        "secondary": [
+          "core",
+          "glutes"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de rodilla: flexores de cadera"
+    },
+    "hip-raise-bent-knee": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "hamstrings"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de cadera"
+    },
+    "hug-keens-to-chest": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "confidence": "media",
+      "reason": "instrucciones describen sentadilla"
+    },
+    "hyperextension": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lower back"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension lumbar"
+    },
+    "hyperextension-on-bench": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lower back"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension lumbar"
+    },
+    "impossible-dips": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "inchworm": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings",
+          "shoulders"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "media",
+      "reason": "flexion profunda + apoyo de manos"
+    },
+    "inchworm-v-2": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings",
+          "shoulders"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "media",
+      "reason": "flexion profunda + apoyo de manos"
+    },
+    "incline-close-grip-push-up": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "triceps",
+          "chest"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "agarre cerrado desplaza el trabajo al triceps"
+    },
+    "incline-leg-hip-raise-leg-straight": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "lower abs"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas: abdomen y flexores de cadera"
+    },
+    "incline-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "incline-push-up-depth-jump": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "incline-push-up-on-box": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "incline-reverse-grip-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "incline-scapula-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "rhomboids"
+        ],
+        "secondary": [
+          "chest"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "movilidad escapular: trapecio inferior y romboides"
+    },
+    "incline-twisting-sit-up": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "rotacion de tronco: oblicuos"
+    },
+    "inverse-leg-curl-bench-support": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de rodilla: isquios"
+    },
+    "inverted-row": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "inverted-row-bent-knees": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "inverted-row-on-bench": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "inverted-row-v-2": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "inverted-row-with-straps": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "iron-cross-stretch": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de isquios"
+    },
+    "isometric-chest-squeeze": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "shoulders"
+        ],
+        "secondary": [
+          "triceps"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "isometria de pectoral"
+    },
+    "isometric-wipers": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "triceps",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "jack-burpee": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves",
+          "shoulders",
+          "triceps",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "chest"
+        ],
+        "secondary": [
+          "core",
+          "shoulders",
+          "glutes"
+        ]
+      },
+      "confidence": "media",
+      "reason": "burpee: cuerpo completo"
+    },
+    "jack-jump-male": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "jackknife-sit-up": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "janda-sit-up": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "jump-squat": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "jump-squat-v-2": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "kick-out-sit": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "confidence": "media",
+      "reason": "extension de rodilla sentado (instrucciones)"
+    },
+    "kipping-muscle-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "triceps",
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats",
+          "chest"
+        ],
+        "secondary": [
+          "biceps",
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "media",
+      "reason": "transicion traccion+empuje: variado"
+    },
+    "knee-touch-crunch": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "kneeling-lat-stretch": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "rhomboids",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de dorsal"
+    },
+    "kneeling-plank-tap-shoulder-male": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core",
+          "shoulders"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "plancha con toque de hombro"
+    },
+    "kneeling-push-up-male": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "korean-dips": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "l-pull-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats",
+          "core"
+        ],
+        "secondary": [
+          "biceps",
+          "abdominals"
+        ]
+      },
+      "confidence": "media",
+      "reason": "dominada en L: dorsal y core"
+    },
+    "l-sit-on-floor": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core",
+          "abdominals"
+        ],
+        "secondary": [
+          "hip flexors",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "isometria en L: core y flexores de cadera"
+    },
+    "lean-planche": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "planche: hombros y pecho en isometria"
+    },
+    "left-hook-boxing": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "triceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "chest"
+        ]
+      },
+      "confidence": "media",
+      "reason": "gancho de boxeo: hombro y rotacion"
+    },
+    "leg-pull-in-flat-bench": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "lower abs"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas: abdomen y flexores de cadera"
+    },
+    "leg-up-hamstring-stretch": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de isquios"
+    },
+    "low-glute-bridge-on-floor": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "hamstrings"
+        ],
+        "secondary": [
+          "core",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de cadera: gluteos"
+    },
+    "lower-back-curl": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lower back"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion lumbar controlada"
+    },
+    "lunge-with-jump": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "lunge-with-twist": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "obliques",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "zancada con rotacion"
+    },
+    "lying-elbow-to-knee": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "lying-leg-hip-raise": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "lower abs"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas: abdomen y flexores de cadera"
+    },
+    "lying-leg-raise-flat-bench": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "lower abs"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas: abdomen y flexores de cadera"
+    },
+    "lying-side-quads-stretch": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de cuadriceps"
+    },
+    "march-sit-wall": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "isometria de sentadilla en pared"
+    },
+    "mixed-grip-chin-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "modified-hindu-push-up-male": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "modified-push-up-to-lower-arms": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core"
+        ],
+        "secondary": [
+          "abdominals",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "variante de plancha sobre antebrazos"
+    },
+    "monster-walk": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "caminata lateral con banda: gluteo medio"
+    },
+    "mountain-climber": {
+      "current": {
+        "primary": [
+          "core"
+        ],
+        "secondary": [
+          "core",
+          "shoulders",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core",
+          "shoulders"
+        ],
+        "secondary": [
+          "hip flexors",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "apoyo en cuadrupedia: core y hombros"
+    },
+    "muscle-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "triceps",
+          "shoulders",
+          "chest"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats",
+          "chest"
+        ],
+        "secondary": [
+          "biceps",
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "media",
+      "reason": "transicion traccion+empuje: variado"
+    },
+    "muscle-up-on-vertical-bar": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "triceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats",
+          "chest"
+        ],
+        "secondary": [
+          "biceps",
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "media",
+      "reason": "transicion traccion+empuje: variado"
+    },
+    "neck-side-stretch": {
+      "current": {
+        "primary": [
+          "trapezius"
+        ],
+        "secondary": [
+          "trapezius",
+          "sternocleidomastoid"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "sternocleidomastoid"
+        ],
+        "secondary": [
+          "trapezius",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de cuello"
+    },
+    "negative-crunch": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "oblique-crunch-v-2": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "oblique-crunches-floor": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "one-arm-against-wall": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "shoulders"
+        ],
+        "secondary": [
+          "deltoids"
+        ]
+      },
+      "confidence": "media",
+      "reason": "apertura de pecho contra pared"
+    },
+    "one-arm-chin-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "one-arm-dip": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "one-arm-towel-row": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "one-leg-donkey-calf-raise": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "ankles"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion plantar: gemelos"
+    },
+    "one-leg-floor-calf-raise": {
+      "current": {
+        "primary": [
+          "ankles"
+        ],
+        "secondary": [
+          "ankles",
+          "feet"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "ankles"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion plantar: gemelos"
+    },
+    "one-leg-squat": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominante de rodilla: cuadriceps y gluteos"
+    },
+    "outside-leg-kick-push-up": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "overhead-triceps-stretch": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de triceps"
+    },
+    "pelvic-tilt": {
+      "current": {
+        "primary": [
+          "lower back"
+        ],
+        "secondary": [
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lower back",
+          "core"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "media",
+      "reason": "control lumbopelvico"
+    },
+    "pelvic-tilt-into-bridge": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "core"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "puente de gluteos con control pelvico"
+    },
+    "pike-to-cobra-push-up": {
+      "current": {
+        "primary": [
+          "core"
+        ],
+        "secondary": [
+          "core",
+          "shoulders",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "shoulders"
+        ],
+        "secondary": [
+          "triceps",
+          "core"
+        ]
+      },
+      "confidence": "media",
+      "reason": "transicion pike a cobra: empuje + core"
+    },
+    "plyo-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "posterior-step-to-overhead-reach": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings",
+          "quadriceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "quadriceps"
+        ],
+        "secondary": [
+          "shoulders",
+          "core"
+        ]
+      },
+      "confidence": "media",
+      "reason": "paso posterior con alcance overhead"
+    },
+    "potty-squat": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominante de rodilla: cuadriceps y gluteos"
+    },
+    "potty-squat-with-support": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominante de rodilla: cuadriceps y gluteos"
+    },
+    "power-point-plank": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "triceps",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core",
+          "shoulders"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "plancha con protraccion escapular"
+    },
+    "prisoner-half-sit-up-male": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "pull-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "pull-up-neutral-grip": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "push-and-pull-bodyweight": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "deltoids"
+        ]
+      },
+      "proposed": {
+        "primary": [],
+        "secondary": []
+      },
+      "confidence": "baja",
+      "reason": "conflicto: empuje y traccion en el mismo nombre"
+    },
+    "push-to-run": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [],
+        "secondary": []
+      },
+      "confidence": "baja",
+      "reason": "conflicto: empuje y carrera en el mismo nombre"
+    },
+    "push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "deltoids",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "push-up-inside-leg-kick": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "push-up-on-lower-arms": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core"
+        ],
+        "secondary": [
+          "abdominals",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "variante de plancha sobre antebrazos"
+    },
+    "push-up-plus": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "push-up-to-side-plank": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [],
+        "secondary": []
+      },
+      "confidence": "baja",
+      "reason": "conflicto: empuje (push-up) y plancha lateral en el mismo movimiento"
+    },
+    "push-up-wall": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "deltoids"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "push-up-wall-v-2": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "quads": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "confidence": "media",
+      "reason": "instrucciones describen sentadilla"
+    },
+    "quarter-sit-up": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "quick-feet-v-2": {
+      "current": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves",
+          "quadriceps"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "carrera en el sitio: piernas"
+    },
+    "raise-single-arm-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "rear-decline-bridge": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "hamstrings"
+        ],
+        "secondary": [
+          "core",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de cadera: gluteos"
+    },
+    "rear-deltoid-stretch": {
+      "current": {
+        "primary": [
+          "trapezius"
+        ],
+        "secondary": [
+          "trapezius",
+          "rhomboids"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "rear deltoids"
+        ],
+        "secondary": [
+          "trapezius",
+          "rhomboids"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de deltoide posterior"
+    },
+    "rear-pull-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "rear deltoids",
+          "rhomboids",
+          "biceps"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominada trasera: dorsal y deltoide posterior"
+    },
+    "reverse-crunch": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "reverse-dip": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "reverse-grip-pull-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "reverse-hyper-on-flat-bench": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "lower back",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de cadera en banco"
+    },
+    "reverse-plank-with-leg-lift": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "lower back"
+        ],
+        "secondary": [
+          "hamstrings",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "plancha invertida: gluteos y lumbar"
+    },
+    "ring-dips": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "rocking-frog-stretch": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de isquios"
+    },
+    "rocky-pull-up-pulldown": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "run": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "hamstrings"
+        ],
+        "secondary": [
+          "calves",
+          "glutes"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "carrera: piernas"
+    },
+    "runners-stretch": {
+      "current": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "calves",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento tipo corredor"
+    },
+    "russian-twist": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "scapula-dips": {
+      "current": {
+        "primary": [
+          "rhomboids"
+        ],
+        "secondary": [
+          "rhomboids",
+          "deltoids"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "rhomboids",
+          "shoulders"
+        ],
+        "secondary": [
+          "trapezius"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "depresion escapular en barra"
+    },
+    "scapula-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "rhomboids"
+        ],
+        "secondary": [
+          "chest"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "movilidad escapular: trapecio inferior y romboides"
+    },
+    "scapular-pull-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "rear deltoids"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "scissor-jumps-male": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "seated-calf-stretch-male": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "ankles",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de gemelos"
+    },
+    "seated-glute-stretch": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de gluteo"
+    },
+    "seated-leg-raise": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hip flexors",
+          "quadriceps"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de rodilla sentado: cuadriceps"
+    },
+    "seated-lower-back-stretch": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lower back"
+        ],
+        "secondary": [
+          "glutes",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento lumbar"
+    },
+    "seated-piriformis-stretch": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de gluteo"
+    },
+    "seated-side-crunch-wall": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion lateral: oblicuos"
+    },
+    "seated-wide-angle-pose-sequence": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "inner thighs",
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "apertura de cadera: aductores"
+    },
+    "self-assisted-inverse-leg-curl": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de rodilla: isquios"
+    },
+    "self-assisted-inverse-leg-curl-on-floor": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de rodilla: isquios"
+    },
+    "semi-squat-jump-male": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "short-stride-run": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "hamstrings"
+        ],
+        "secondary": [
+          "calves",
+          "glutes"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "carrera: piernas"
+    },
+    "shoulder-grip-pull-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "shoulder-tap": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "triceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core",
+          "shoulders"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "plancha con toque de hombro"
+    },
+    "shoulder-tap-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "side-bridge-hip-abduction": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "hamstrings"
+        ],
+        "secondary": [
+          "core",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de cadera: gluteos"
+    },
+    "side-bridge-v-2": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques",
+          "core"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "plancha lateral: oblicuos"
+    },
+    "side-hip-abduction": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "abduccion de cadera: gluteo medio"
+    },
+    "side-hip-on-parallel-bars": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques",
+          "core"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion lateral de cadera en barras"
+    },
+    "side-lying-floor-stretch": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "lats",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento lateral de tronco"
+    },
+    "side-lying-hip-adduction-male": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "inner thighs"
+        ],
+        "secondary": [
+          "glutes"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "aduccion de cadera: aductores"
+    },
+    "side-plank-hip-adduction": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "glutes"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "plancha lateral + aduccion"
+    },
+    "side-push-neck-stretch": {
+      "current": {
+        "primary": [
+          "trapezius"
+        ],
+        "secondary": [
+          "trapezius",
+          "sternocleidomastoid"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "sternocleidomastoid"
+        ],
+        "secondary": [
+          "trapezius",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de cuello"
+    },
+    "side-push-up": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "triceps"
+        ],
+        "secondary": [
+          "chest"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "empuje lateral sobre un brazo"
+    },
+    "side-to-side-chin": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "side-to-side-toe-touch-male": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion/rotacion lateral: oblicuos"
+    },
+    "side-wrist-pull-stretch": {
+      "current": {
+        "primary": [
+          "wrists"
+        ],
+        "secondary": [
+          "wrists",
+          "hands"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "wrists"
+        ],
+        "secondary": [
+          "hands",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "movilidad de muneca"
+    },
+    "single-arm-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "single-leg-bridge-with-outstretched-leg": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "hamstrings"
+        ],
+        "secondary": [
+          "core",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "extension de cadera: gluteos"
+    },
+    "single-leg-platform-slide": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "quadriceps"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "quadriceps"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "confidence": "media",
+      "reason": "deslizamiento unipodal: gluteo y cuadriceps"
+    },
+    "single-leg-squat-pistol-male": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominante de rodilla: cuadriceps y gluteos"
+    },
+    "sissy-squat": {
+      "current": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "calves",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "calves",
+          "glutes"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "sentadilla con rodillas adelante: cuadriceps"
+    },
+    "sit-up-v-2": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "sit-up-with-arms-on-chest": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "skater-hops": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "glutes",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "ski-step": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "glutes",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves"
+        ]
+      },
+      "confidence": "media",
+      "reason": "paso tipo esqui: piernas"
+    },
+    "skin-the-cat": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "lats"
+        ],
+        "secondary": [
+          "core",
+          "triceps"
+        ]
+      },
+      "confidence": "media",
+      "reason": "rotacion colgada: hombros y dorsal"
+    },
+    "sphinx": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lower back",
+          "core"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "postura sphinx: lumbar y core"
+    },
+    "spider-crawl-push-up": {
+      "current": {
+        "primary": [
+          "core"
+        ],
+        "secondary": [
+          "core",
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "spine-stretch": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lower back",
+          "core"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de columna"
+    },
+    "spine-twist": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "lower back"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "core",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "rotacion de columna"
+    },
+    "split-squats": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominante de rodilla: cuadriceps y gluteos"
+    },
+    "squat-to-overhead-reach": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "shoulders",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "sentadilla con alcance overhead"
+    },
+    "squat-to-overhead-reach-with-twist": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "shoulders",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "sentadilla con alcance overhead"
+    },
+    "stalder-press": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "triceps"
+        ],
+        "secondary": [
+          "chest",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "press de hombro en anillas"
+    },
+    "standing-archer": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "deltoids",
+          "trapezius"
+        ]
+      },
+      "confidence": "media",
+      "reason": "circulos/alcances de hombro"
+    },
+    "standing-calf-raise-on-a-staircase": {
+      "current": {
+        "primary": [
+          "ankles"
+        ],
+        "secondary": [
+          "ankles",
+          "feet"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "ankles"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion plantar: gemelos"
+    },
+    "standing-calves": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "ankles"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion plantar: gemelos"
+    },
+    "standing-calves-calf-stretch": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "calves"
+        ],
+        "secondary": [
+          "ankles",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de gemelos"
+    },
+    "standing-lateral-stretch": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "obliques"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "rhomboids",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de dorsal"
+    },
+    "standing-pelvic-tilt": {
+      "current": {
+        "primary": [
+          "abdominals"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lower back",
+          "core"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "media",
+      "reason": "control lumbopelvico"
+    },
+    "standing-single-leg-curl": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de rodilla: isquios"
+    },
+    "star-jump-male": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "calves",
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "salto: extension de rodilla y cadera"
+    },
+    "straddle-maltese": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "isometria de empuje en anillas"
+    },
+    "straddle-planche": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "triceps",
+          "chest"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders",
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "planche: hombros y pecho en isometria"
+    },
+    "straight-leg-outer-hip-abductor": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "abduccion de cadera: gluteo medio"
+    },
+    "superman-push-up": {
+      "current": {
+        "primary": [
+          "core"
+        ],
+        "secondary": [
+          "core",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders",
+          "lower back"
+        ]
+      },
+      "confidence": "media",
+      "reason": "push-up con extension de espalda"
+    },
+    "suspended-abdominal-fallout": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "core",
+          "abdominals"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "anti-extension en TRX"
+    },
+    "suspended-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "suspended-reverse-crunch": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "suspended-row": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion horizontal: dorsal"
+    },
+    "suspended-split-squat": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominante de rodilla: cuadriceps y gluteos"
+    },
+    "swimmer-kicks-v-2-male": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "quadriceps",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lower back",
+          "glutes"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "media",
+      "reason": "patada alterna en extension: lumbar y gluteos"
+    },
+    "swing-360": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "core"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "deltoids",
+          "trapezius"
+        ]
+      },
+      "confidence": "media",
+      "reason": "circulos/alcances de hombro"
+    },
+    "three-bench-dip": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "triceps-dip": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "triceps-dip-bench-leg": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "triceps-dip-between-benches": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "triceps-dips-floor": {
+      "current": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "chest",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "triceps-press": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de triceps"
+    },
+    "triceps-stretch": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de triceps"
+    },
+    "tuck-crunch": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "obliques"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "flexion de tronco: abdomen"
+    },
+    "twist-hip-lift": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "hamstrings"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques",
+          "glutes"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "rotacion de cadera con oblicuos"
+    },
+    "twisted-leg-raise": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques",
+          "abdominals"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas con rotacion"
+    },
+    "twisted-leg-raise-female": {
+      "current": {
+        "primary": [
+          "obliques"
+        ],
+        "secondary": [
+          "obliques",
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "obliques",
+          "abdominals"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas con rotacion"
+    },
+    "two-toe-touch-male": {
+      "current": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "hamstrings",
+          "glutes"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "hamstrings"
+        ],
+        "secondary": [
+          "glutes",
+          "lower back"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de isquios"
+    },
+    "upper-back-stretch": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "rhomboids"
+        ],
+        "secondary": [
+          "trapezius",
+          "lats"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "estiramiento de espalda alta"
+    },
+    "upward-facing-dog": {
+      "current": {
+        "primary": [
+          "shoulders"
+        ],
+        "secondary": [
+          "shoulders",
+          "chest"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lower back",
+          "chest"
+        ],
+        "secondary": [
+          "abdominals"
+        ]
+      },
+      "confidence": "media",
+      "reason": "extension de columna"
+    },
+    "v-sit-on-floor": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "compresion abdominal sentado"
+    },
+    "vertical-leg-raise-on-parallel-bars": {
+      "current": {
+        "primary": [
+          "hip flexors"
+        ],
+        "secondary": [
+          "hip flexors"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "abdominals",
+          "hip flexors"
+        ],
+        "secondary": [
+          "core",
+          "lower abs"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "elevacion de piernas: abdomen y flexores de cadera"
+    },
+    "walking-high-knees-lunge": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "glutes",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hip flexors",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "zancada con rodilla alta"
+    },
+    "walking-lunge": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "glutes"
+        ],
+        "secondary": [
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominante de rodilla: cuadriceps y gluteos"
+    },
+    "wide-grip-chest-dip-on-high-parallel-bars": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest",
+          "triceps"
+        ],
+        "secondary": [
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "fondo: pecho inferior y triceps"
+    },
+    "wide-grip-pull-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "biceps",
+          "rhomboids",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "traccion vertical: dorsal"
+    },
+    "wide-grip-rear-pull-up": {
+      "current": {
+        "primary": [
+          "biceps"
+        ],
+        "secondary": [
+          "biceps",
+          "forearms"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "lats"
+        ],
+        "secondary": [
+          "rear deltoids",
+          "rhomboids",
+          "biceps"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "dominada trasera: dorsal y deltoide posterior"
+    },
+    "wide-hand-push-up": {
+      "current": {
+        "primary": [
+          "triceps"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "chest"
+        ],
+        "secondary": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "patron de empuje horizontal: pectoral principal"
+    },
+    "wind-sprints": {
+      "current": {
+        "primary": [
+          "quadriceps"
+        ],
+        "secondary": [
+          "quadriceps",
+          "hamstrings",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "quadriceps",
+          "hamstrings"
+        ],
+        "secondary": [
+          "calves",
+          "glutes"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "carrera: piernas"
+    },
+    "world-greatest-stretch": {
+      "current": {
+        "primary": [
+          "glutes"
+        ],
+        "secondary": [
+          "glutes",
+          "quadriceps",
+          "calves"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "glutes",
+          "hamstrings"
+        ],
+        "secondary": [
+          "core",
+          "shoulders"
+        ]
+      },
+      "confidence": "media",
+      "reason": "secuencia global de cadera"
+    },
+    "wrist-circles": {
+      "current": {
+        "primary": [
+          "hands"
+        ],
+        "secondary": [
+          "hands",
+          "wrists"
+        ]
+      },
+      "proposed": {
+        "primary": [
+          "wrists"
+        ],
+        "secondary": [
+          "hands",
+          "forearms"
+        ]
+      },
+      "confidence": "alta",
+      "reason": "movilidad de muneca"
+    }
+  }
+}
