@@ -162,3 +162,6 @@ Registro de slices ejecutados en Modo PowerShell (Director → Programador). Una
 - 2026-11-29 traspaso: CONTEXT-CLAUDE-CHAT.md actualizado para continuar con otra cuenta de Claude (estado de produccion, DB, registro, pendientes, piloto de videos).
 
 - 2026-11-30 c15 musculos del catalogo: scripts/exercise-muscles (propose/apply/restore, dry-run por defecto, backup de 319 filas) + reglas con tests. Propuesta: 273 alta, 40 media, 6 baja; 313 cambios. NO aplicado a la DB (espera visto bueno de Pablo; aplicar = CONFIRMA_APLICAR_MUSCULOS=si y --apply; restore.ts repone). Verificado: tsc/lint/test(1444)/build=0. Comparadas variables de entorno Vercel vs codigo: todas las usadas existen en Production y Preview.
+
+## 2026-11-30 - c16/c16b: re-embedding del catalogo
+scripts/reembed-exercises.ts recalcula los embeddings con los musculos corregidos (313 filas de musculos aplicadas en prod, respaldo en data/exercise-muscles.backup.json). Primer intento fallo 401 (clave sin cargar desde .env.local); c16b la carga y corta al primer 401/403. Ejecutado --apply: 319 actualizados, 0 fallidos. verificar: typecheck/lint/test(1453)/build=0, diseno=OK.
